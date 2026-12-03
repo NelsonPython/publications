@@ -19,5 +19,5 @@
 
 ---
 
-*\[Content related to manuals would be placed here]*
+*\[List of manuals to be added here]*
 ***
