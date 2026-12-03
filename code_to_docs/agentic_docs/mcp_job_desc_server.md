@@ -1,6 +1,6 @@
 # mcp_job_desc_server.py
 
-This script is a FastMCP server designed to handle various job-related inquiries. The server includes tools for keyword clearance search, semantic clearance evaluation using Ollama, and summarizing job requirements into streamlined categories.  This script is run as a subprocess of [mcp_job_desc_client.py](mcp_job_desc_client.md)
+This script features a FastMCP server designed to handle various job-related inquiries. The server includes tools for keyword search and semantic evaluation to determine whether the job requires a security clearance.  It uses an Ollama model to summarize job requirements into categories defined in JSON.  This script is run as a subprocess of [mcp_job_desc_client.py](mcp_job_desc_client.md)
 
 ## Tools
 
@@ -31,7 +31,7 @@ def keyword_clearance_search(job_text: str) -> str:
 
 ### semantic_clearance_search
 
-This tool performs a semantic LLM-based evaluation using Ollama to check if a security clearance is required.
+This tool performs a semantic evaluation to check whether a security clearance is required.
 
 ```python
 mcp.tool()
@@ -86,7 +86,7 @@ NOW EVALUATE THIS JOB DESCRIPTION:
 
 ### summarize_job_requirements
 
-This tool summarizes key job requirements and skills into streamlined categories.
+This tool summarizes key job requirements and skills into target categories.
 
 ```python
 mcp.tool()
@@ -113,7 +113,6 @@ Format requirements:
 2. Do not invent new category keys outside of this list.
 3. Keep summaries clear, concise, and deduplicated.
     """
-
     payload = {
         "model": model,
         "messages": [
@@ -121,8 +120,8 @@ Format requirements:
             {"role": "user", "content": job_text},
         ],
         "options": {
-            "num_ctx": 2048,
-            "num_predict": 2048,
+            "num_ctx": 4096,
+            "num_predict": 4096,
             "num_thread": 4,
         },
         "format": "json",
