@@ -19,6 +19,5 @@
 
 ---
 
-## Overview
 *\[Content related to manuals would be placed here]*
 ***
