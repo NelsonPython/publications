@@ -1,4 +1,4 @@
-# Master Test Plan
+# Section 4.5.5.5 Master Test Plan
 
 **Project Name:** Operation and Maintenance of NYC Automated Traffic Enforcement Programs  
 **Agency PIN:** 84124MBTR648 | **E-PIN:** 84124P0012  
@@ -18,9 +18,6 @@
 | City Project Manager | [Insert Name] | [Insert Title] | | [Insert Date] |
 
 ---
-
-
-# Section 4.5.5.5 Master Test Plan
 
 
 ## 1. Master Test Plan Submission and Scope
