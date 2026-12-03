@@ -19,7 +19,7 @@
 
 ---
 
-**Section 4.5.6.4 Document Index/References**
+**Section 4.5.6.4 Requirements**
 
 4217 Prior to the City’s Final Acceptance of the RSE and System and along with the Training Plan, the Contractor must provide an Auditor Manual to the City for review and Approval. 
 
