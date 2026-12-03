@@ -30,12 +30,29 @@
 ### 4134 Quality Program Procedures and Methodology
 The Quality program’s procedures and methodology address the following areas:
 
-* **4134 a. Monitoring & Rights/Safety:** [Insert monitoring degradation of the AI’s functionality and detecting changes in impact on rights and safety here.]
-* **4134 b. Incremental Scaling:** [Insert incremental scaling strategy for new or updated AI features here.]
-* **4134 c. Real-World Performance & Demographic Testing:** [Insert periodic real-world performance testing and demographic disparity evaluation methodology here.]
-* **4134 d. Independent Evaluation:** [Insert independent evaluation protocols ensuring the system works as intended here.]
-* **4134 e. Operator Training and Human-Machine Teaming:** [Insert operator training, assessment, oversight, and automation bias mitigation strategies here.]
-* **4134 f. Ongoing Public & Community Feedback:** [Insert community and public feedback collection mechanisms here.]
+* **4134 a. Monitoring & Rights/Safety:**
+
+[Insert monitoring degradation of the AI’s functionality and detecting changes in impact on rights and safety here.]
+
+* **4134 b. Incremental Scaling:** 
+
+[Insert incremental scaling strategy for new or updated AI features here.]
+
+* **4134 c. Real-World Performance & Demographic Testing:** 
+
+[Insert periodic real-world performance testing and demographic disparity evaluation methodology here.]
+
+* **4134 d. Independent Evaluation:** 
+
+[Insert independent evaluation protocols ensuring the system works as intended here.]
+
+* **4134 e. Operator Training and Human-Machine Teaming:** 
+
+[Insert operator training, assessment, oversight, and automation bias mitigation strategies here.]
+
+* **4134 f. Ongoing Public & Community Feedback:** 
+
+[Insert community and public feedback collection mechanisms here.]
 
 ### 4135 AI Systems Inventory and Impact Assessment Schedule
 [Insert coordinated detailed schedule for completing or updating AI Systems Inventory and Impact Assessments on an annual basis and after significant modifications, including required resources and City personnel.]
