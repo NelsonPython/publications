@@ -1,4 +1,4 @@
-# Quality Plan
+# Section 4.5.5.3 Quality Plan
 
 **Project Name:** Operation and Maintenance of NYC Automated Traffic Enforcement Programs  
 **Agency PIN:** 84124MBTR648 | **E-PIN:** 84124P0012  
@@ -20,21 +20,22 @@
 ---
 
 
-**1. Scope and Submission**
+**4139. Scope and Submission**
 The Contractor must develop and submit a Quality Plan to the City for review and approval within thirty (30) Days of the Notice to Proceed.
 
-**2. Program Detail and Coverage**
+**4140. Program Detail and Coverage**
 The Quality Plan must detail the Contractor’s Quality program for both the Implementation Phase and the Operations and Maintenance Phase. This plan must cover all RSE, the entire System, and the Project, including all elements, components, and Deliverables provided under this Contract. The scope of coverage includes, but is not limited to: design, procurement, development, fabrication, processing, assembly, inspection, testing, maintenance, reporting, repair, packaging, shipping, storage, site preparation, installation, and cleaning.
 
-**3. Quality Program Description**
+**4141. Quality Program Description**
 The Quality Plan must describe the Contractor’s complete Quality program for all Work and each type of Work, respectively. This description must include all associated procedures, processes, tools, means and methods, organization, training programs, personnel functions, and responsibilities.
 
-**4. System and Software Verification**
-The Quality Plan must describe in detail:
-*   The process the Contractor will follow to verify that the System is operating correctly and accurately capturing, collecting, processing, and reporting information about observed events.
-*   The Software development Quality Assurance process, procedures, methodology, and approach. This Quality Assurance Plan must be integrated with the Software Development Plan and address activities during both the Implementation Phase and the Operations and Maintenance Phase.
+**4142. System and Software Verification**
+The Quality Plan must describe in detail the process the Contractor will follow to verify that the System is operating correctly and accurately capturing, collecting, processing, and reporting information about observed events.
 
-**5. Required Plan Components (Minimum Requirements)**
+**4143. Process, Procedures, Methodology, and Approach** 
+The Quality Plan must describe in detail the software development Quality Assurance process, procedures, methodology, and approach. This Quality Assurance Plan must be integrated with the Software Development Plan and address activities during both the Implementation Phase and the Operations and Maintenance Phase.
+
+**4144. Required Plan Components (Minimum Requirements)**
 The Quality Plan must include, at minimum:
 a. Quality program resources and responsibilities.
 b. Quality program management and organizational structure.
