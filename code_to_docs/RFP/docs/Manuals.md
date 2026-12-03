@@ -1,4 +1,4 @@
-# Manuals
+# Section 4.5.6: Manuals
 
 **Project Name:** Operation and Maintenance of NYC Automated Traffic Enforcement Programs  
 **Agency PIN:** 84124MBTR648 | **E-PIN:** 84124P0012  
@@ -18,9 +18,6 @@
 | City Project Manager | [Insert Name] | [Insert Title] | | [Insert Date] |
 
 ---
-
-***
-# Project Section 4.5.6: Manuals
 
 ## Overview
 *\[Content related to manuals would be placed here]*
