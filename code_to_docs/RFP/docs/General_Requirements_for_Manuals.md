@@ -1,4 +1,4 @@
-# General Requirements for Manuals
+# Section 4.5.6.1 General Requirements for Manuals
 
 **Project Name:** Operation and Maintenance of NYC Automated Traffic Enforcement Programs  
 **Agency PIN:** 84124MBTR648 | **E-PIN:** 84124P0012  
@@ -19,11 +19,6 @@
 
 ---
 
+## REQUIREMENTS
 
-**SECTION ID:** 4.5.6.1
-
-**REFERENCE IDs:** 4205 / 4206
-
-**REQUIREMENTS:**
-
-Manuals must provide information and data in a clearly accessible form, including being provided in grammatically correct English. Information descriptions and methods must be thorough and sufficiently detailed to provide consistent, repeatable results. Examples must be given to allow a clear understanding of the written descriptions being conveyed.
+Manuals must provide information and data in a clearly accessible form, including being provided in grammatically correct English. Information descriptions and methods must be thorough and sufficiently detailed to provide consistent, repeatable results. Examples must be given to allow a clear understanding of the written descriptions being conveyed.  Reference 4205 and 4206.
