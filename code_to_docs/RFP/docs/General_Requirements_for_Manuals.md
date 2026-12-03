@@ -24,8 +24,6 @@
 
 **REFERENCE IDs:** 4205 / 4206
 
-**TYPE:** Requirement
-
-**REQUIREMENT DESCRIPTION:**
+**REQUIREMENTS:**
 
 Manuals must provide information and data in a clearly accessible form, including being provided in grammatically correct English. Information descriptions and methods must be thorough and sufficiently detailed to provide consistent, repeatable results. Examples must be given to allow a clear understanding of the written descriptions being conveyed.
