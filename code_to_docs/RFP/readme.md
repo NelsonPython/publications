@@ -2,7 +2,8 @@
 
 Agency PIN: 84124MBTR648 | E-PIN: 84124P0012 | Release Date:  July 15, 2024
 
-Templates for deliverables outlined in Appendix F of *Request For Proposals For Operation And Maintenance Of The New York City Automated Traffic Enforcement Programs (PDF)*.  
+## Task:  Draft Templates for Deliverables
+Draft templates for deliverables outlined in Appendix F of *Request For Proposals For Operation And Maintenance Of The New York City Automated Traffic Enforcement Programs (PDF)*.  After extracting text from the PDF file, a Technical Documentation AI Agent organized the first draft of these templates.  Template review is in progress.
 
 - [Auditor Manual](docs/Auditor_Manual.md)
 - [Contract Succession Plan](docs/Contract_Succession_Plan.md)
@@ -27,4 +28,3 @@ Templates for deliverables outlined in Appendix F of *Request For Proposals For 
 - [Training Plan](docs/Training_Plan.md)
 - [Transition and Data Migration Plan](docs/Transition_and_Data_Migration_Plan.md)
 
-After extracting text from the PDF file, a Technical Documentation AI Agent organized the first draft of these templates.  Template review is in progress.
