@@ -37,16 +37,25 @@ The Quality Plan must describe in detail the software development Quality Assura
 
 **4144. Required Plan Components (Minimum Requirements)**
 The Quality Plan must include, at minimum:
-a. Quality program resources and responsibilities.
-b. Quality program management and organizational structure.
-c. Quality program review and verification processes.
-d. The Contractor’s approach to stopping Work that does not conform with the Quality standards of these Requirements.
-e. Procedures for elevating and notifying a Quality issue (internally and to the City).
-f. Quality program reporting and metrics.
-g. The Contractor’s internal Quality program process for Document review cycles, including how the Contractor will review Documents prior to submission to the City for review and approval.
+
+4144 a. Quality program resources and responsibilities.
+
+4144 b. Quality program management and organizational structure.
+
+4144 c. Quality program review and verification processes.
+
+4144 d. The Contractor’s approach to stopping Work that does not conform with the Quality standards of 
+these Requirements.
+
+4144 e. Procedures for elevating and notifying a Quality issue (internally and to the City).
+
+4144 f. Quality program reporting and metrics.
+
+4144 g. The Contractor’s internal Quality program process for Document review cycles, including how the Contractor will review Documents prior to submission to the City for review and approval.
+
 h. The Contractor’s internal Quality program testing process, including how often the testing is conducted and how results and corrective actions are provided to the City.
 
-**6. Specific Program Methodologies**
+**4145. Specific Program Methodologies**
 The Quality Plan must describe the Quality program’s procedures and methodology for the following, at minimum:
 a. Complete System Design, including Hardware, Equipment, Software, and network.
 b. Software development.
@@ -58,5 +67,5 @@ g. System and RSE Maintenance.
 h. Software Maintenance.
 i. Configuration management.
 
-**7. Technical Justification**
+**4146. Technical Justification**
 The Quality Plan must include any block diagrams, data flow diagrams, schematics, or any other graphic illustrations to provide clear and convincing justification of the technical adequacy of the Quality program’s approach to verify RSE and System compliance to the Conformed Scope of Work and Requirements Documents (CSWRD).
