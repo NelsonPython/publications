@@ -1,4 +1,4 @@
-# Section 4.5.5.3 Ongoing Artificial Intelligence Assessment Plan
+# Section 4.5.5.2 Ongoing Artificial Intelligence Assessment Plan
 
 **Project Name:** Operation and Maintenance of NYC Automated Traffic Enforcement Programs  
 **Agency PIN:** 84124MBTR648 | **E-PIN:** 84124P0012  
@@ -19,11 +19,11 @@
 
 ---
 
-## 1. Submittal Timeline and Requirement (Item 4131)
+## 4131. Submittal Timeline and Requirement
 
 The Contractor must develop and submit an Ongoing Artificial Intelligence (AI) Assessment Plan to the City for review and approval within thirty (30) Days of the Notice to Proceed.
 
-## 2. Plan Requirements
+## Plan Requirements
 
 ### 2.1 Comprehensive Risk Management Plan (Item 4132)
 [Using NIST AI RMF as a guide, insert narrative detailing the comprehensive risk management framework applied across all lifecycle stages of the AI system, including design, development, deployment, evaluation, and use.]
