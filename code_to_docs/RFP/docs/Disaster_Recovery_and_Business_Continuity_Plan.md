@@ -19,10 +19,10 @@
 
 ---
 
-**4179. Plan Submission**
+## 4179. Plan Submission**
 At least sixty (60) days prior to the start of Disaster Recovery and Business Continuity Testing, the Contractor must provide a Disaster Recovery and Business Continuity Plan to the City for review and approval.
 
-**4180. Plan Scope and Objectives**
+## 4180. Plan Scope and Objectives**
 The Disaster Recovery and Business Continuity Plan must detail the Contractor’s approach to accommodating the personnel, hardware, equipment, software, and systems required to ensure the resumption and continuity of critical AEU processes after unplanned disruptions. This Plan must be developed based on the City’s staffing approach and capabilities.
 
 The Plan must describe the Contractor’s approach to recovering from a disaster, including, but not limited to:
