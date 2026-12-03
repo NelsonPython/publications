@@ -1,4 +1,4 @@
-# Disaster Recovery and Business Continuity Plan
+# Section 4.5.5.10 Disaster Recovery and Business Continuity Plan
 
 **Project Name:** Operation and Maintenance of NYC Automated Traffic Enforcement Programs  
 **Agency PIN:** 84124MBTR648 | **E-PIN:** 84124P0012  
@@ -18,9 +18,6 @@
 | City Project Manager | [Insert Name] | [Insert Title] | | [Insert Date] |
 
 ---
-
-
-### **Section 4.5.5.10: Disaster Recovery and Business Continuity Plan Requirements**
 
 **4179. Plan Submission**
 At least sixty (60) days prior to the start of Disaster Recovery and Business Continuity Testing, the Contractor must provide a Disaster Recovery and Business Continuity Plan to the City for review and approval.
