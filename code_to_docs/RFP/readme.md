@@ -27,4 +27,4 @@ Templates for deliverables outlined in Appendix F of *Request For Proposals For 
 - [Training Plan](docs/Training_Plan.md)
 - [Transition and Data Migration Plan](docs/Transition_and_Data_Migration_Plan.md)
 
-After extracting text from the PDF file, a Technical Documentation AI Agent organized the first draft of templates.  Template review is in progress.
+After extracting text from the PDF file, a Technical Documentation AI Agent organized the first draft of these templates.  Template review is in progress.
