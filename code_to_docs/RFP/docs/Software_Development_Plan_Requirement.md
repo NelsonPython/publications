@@ -49,18 +49,12 @@ j. Problem reporting and defect tracking during the Implementation Phase and Ope
 
 k. Development resources and responsibilities, including but not limited to:
 
-    * Software developers
-
-    * System engineers
-
-    * Test engineers
-
-    * Quality Assurance and control personnel
-
-    * Configuration management administrators
-
-    * Documentation specialists
-
-    * Project management staff
+- Software developers
+- System engineers
+- Test engineers
+- Quality Assurance and control personnel
+- Configuration management administrators
+- Documentation specialists
+- Project management staff
 
 l. An organization chart for all development resources.
