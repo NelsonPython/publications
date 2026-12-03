@@ -27,7 +27,7 @@ The Disaster Recovery and Business Continuity Plan must detail the Contractor’
 
 The Plan must describe the Contractor’s approach to recovering from a disaster, including, but not limited to:
 
-## 1. Mandatory Plan Details (Requirement 4181)
+## 4181. Mandatory Plan Details
 
 ### a. Disaster Risk Assessments
 - **Risk Assessment & Mitigations:**
@@ -75,14 +75,14 @@ The Plan must describe the Contractor’s approach to recovering from a disaster
 
 ---
 
-## 2. Documentation and Physical Layout (Requirement 4182)
+## 4182. Documentation and Physical Layout
 
 - **Disaster Recovery Sites, Hardware, and Equipment Layout:**
   > [Insert graphic illustrations, diagrams, or links showing the location of Disaster Recovery Sites, Hardware, and Equipment]
 
 ---
 
-## 3. Detailed Procedures and Logistics (Requirement 4183)
+## 4183. Detailed Procedures and Logistics
 
 ### a. Initiating the Plan
 - **Logistics, Technical, & Operational Procedures:**
