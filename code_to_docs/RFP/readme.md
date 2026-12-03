@@ -1,3 +1,8 @@
+# Project Name: Operation and Maintenance of NYC Automated Traffic Enforcement Programs
+
+Agency PIN: 84124MBTR648 | E-PIN: 84124P0012 | Release Date:  July 15, 2024
+
+Templates for deliverables in Appendix F of *Request For Proposals For Operation And Maintenance Of The New York City Automated Traffic Enforcement Programs*
 
 - [Auditor Manual](docs/Auditor_Manual.md)
 - [Contract Succession Plan](docs/Contract_Succession_Plan.md)
