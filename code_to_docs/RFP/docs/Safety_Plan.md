@@ -18,34 +18,48 @@
 | City Project Manager | [Insert Name] | [Insert Title] | | [Insert Date] |
 
 ---
+ 
+## 4147: Plan Submission Deadline
+[Safety Plan The Contractor must develop and submit a Safety Plan to the City for review and Approval within thirty (30) Days of the Notice to Proceed. Requirement]
 
-***
+## 4148: Comprehensive Safety Approach
+[The Safety Plan must describe the Contractor’s comprehensive approach to ensuring the safety of the public, Contractor’s personnel, and City personnel during the Implementation Phase and Operations and Maintenance phase in accordance with all applicable laws and safety standards. The Contractor is always responsible for the safety of all its personnel.]
 
-**Safety Plan Requirements**
+## 4149: Regulatory Compliance
+[The Safety Plan must describe how the Contractor’s personnel will comply with all applicable laws, rules, regulations, and authorities having jurisdiction, including OSHA, NECA, FHWA.]
 
-The Contractor must develop and submit a Safety Plan to the City for review and Approval within thirty (30) Days of the Notice to Proceed.
+## 4150: Personnel Training
+[The Safety Plan must describe the Contractor’s approach to training all its personnel on the necessary Safety practices and procedures prior to beginning any Work.]
 
-**Requirements:**
+## 4151: Minimum Plan Components
+[The Safety Plan must, at minimum:]
 
-*   **Scope and Responsibility:** The Safety Plan must describe the Contractor’s comprehensive approach to ensuring the safety of the public, Contractor’s personnel, and City personnel during the Implementation Phase and Operations and Maintenance phase in accordance with all applicable laws and safety standards. The Contractor is always responsible for the safety of all its personnel.
-*   **Compliance:** The Safety Plan must describe how the Contractor’s personnel will comply with all applicable laws, rules, regulations, and authorities having jurisdiction, including OSHA, NECA, FHWA.
-*   **Training:** The Safety Plan must describe the Contractor’s approach to training all its personnel on the necessary Safety practices and procedures prior to beginning any Work.
-*   **Minimum Contents:** The Safety Plan must, at minimum:
+### 4151 a: Personnel and Public Safety
+[ensure the safety of all its personnel and maintain the safety required and provide safety equipment and procedures for the protection of its personnel, City personnel, and the public throughout the Work area(s).]
 
-    *   a. Ensure the safety of all its personnel and maintain the required safety and provide safety equipment and procedures for the protection of its personnel, City personnel, and the public throughout the Work area(s).
+### 4151 b: Equipment Maintenance
+[ensure that all equipment used must be maintained in a safe and efficient manner in accordance with all Laws, safety organizations, regulations, and guidelines pertaining to the Work;]
 
-    *   b. Ensure that all equipment used is maintained in a safe and efficient manner in accordance with all Laws, safety organizations, regulations, and guidelines pertaining to the Work.
+### 4151 c: Pandemic Precautions
+[ensure, in the event of a pandemic, that all its personnel take the proper considerations including, but not limited to, use of face masks and gloves, and]
 
-    *   c. Ensure, in the event of a pandemic, that all its personnel take proper considerations, including, but not limited to, use of face masks and gloves.
+### 4151 d: Small Cell Attachment Precautions
+[ensure adequate precautions are taken to ensure no Work is conducted near an active small cell attachment;]
 
-    *   d. Ensure adequate precautions are taken to ensure no Work is conducted near an active small cell attachment.
+### 4151 e: Maintenance of Traffic (MOT)
+[ensure all personnel adhere to the Maintenance of Traffic requirements of these Requirements;]
 
-    *   e. Ensure all personnel adhere to the Maintenance of Traffic requirements of these Requirements.
+### 4151 f: High Voltage Precautions
+[ensure adequate precautions are taken to avoid high voltage catenary wires;]
 
-    *   f. Ensure adequate precautions are taken to avoid high voltage catenary wires.
+### 4151 g: Safety Procedures Detail
+[describe in detail, all Contractor procedures for ensuring safety; and]
 
-    *   g. Describe in detail all Contractor procedures for ensuring safety.
+### 4151 h: Regulatory References
+[reference all applicable Federal, State, and Local Codes and Regulations, including any OSHA, ANSI, NFA, and any other codes or regulations applicable to the work being performed.]
 
-    *   h. Reference all applicable Federal, State, and Local Codes and Regulations, including any OSHA, ANSI, NFA, and any other codes or regulations applicable to the work being performed.
+## 4152: Plan Review and Updates
+[The Contractor must notify the City when conditions affecting the Safety Plan change and update the Safety Plan within fourteen (14) Days to reflect any changes. At a minimum, the Safety Plan must be reviewed and updated every year for review and Approval by the City.]
+
 
 *   **Updates:** The Contractor must notify the City when conditions affecting the Safety Plan change and update the Safety Plan within fourteen (14) Days to reflect any changes. At a minimum, the Safety Plan must be reviewed and updated every year for review and Approval by the City.
