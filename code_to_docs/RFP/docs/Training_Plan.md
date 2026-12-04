@@ -18,43 +18,57 @@
 | City Project Manager | [Insert Name] | [Insert Title] | | [Insert Date] |
 
 ---
+## 4169: Schedule
+\
+[ Prior to the City’s Final Acceptance of the RSE and System, the Contractor must provide a Training Plan to the City for review and Approval. Requirement ]
 
-**4169 Requirement**
+## 4170: Training Scope and Audience
+\
+[ The Training Plan must describe the approach to training all Authorized Users based on their role at different levels, Operations and Maintenance Phase personnel, and Support personnel, including but not limited to: ]
 
-Prior to the City’s Final Acceptance of the RSE and System, the Contractor must provide a Training Plan to the City for review and Approval.
+### 4170.a Overall Description of Program
+The Training Plan must include an overall description of the training program.
 
-**4170 Training Plan Scope**
+### 4170.b Contractor Approach
+The Training Plan must describe the Contractor’s overall approach to training.
 
-The Training Plan must describe the approach to training all Authorized Users based on their role at different levels, Operations and Maintenance Phase personnel, and Support personnel, including but not limited to:
+### 4170.c Training Course Index
+The Training Plan must include an index with a logical division of all training courses.
 
-a. Overall description of the training program;
+### 4170.d Delivery Schedule Details
+The Training Plan must specify the training delivery schedule, including duration, location, and format for the training.
 
-b. Description of the Contractor’s overall approach to training;
+### 4170.e Trainer Program Methods
+The Training Plan must outline training methods for the “Train the Trainer” program for the City’s staff.
 
-c. An index with a logical division of all training courses;
+### 4170.f Personnel Listing
+The Training Plan must include a list of all necessary personnel, including City personnel.
 
-d. Training delivery schedule, including duration, location, and format for the training;
+## 4171: Course Content Requirements
+\
+[ The Training Plan must include, at minimum, the following for each of the training courses: ]
 
-e. Training methods for the “Train the Trainer” program for the City’s staff; and
+### 4171.a Course Goals
+For each course, the Training Plan must define the goals.
 
-f. List of all necessary personnel, including City personnel.
+### 4171.b Training Format
+For each course, the Training Plan must specify the format for the training.
 
-**4171 Training Course Requirements**
+### 4171.c Course Duration Estimate
+For each course, the Training Plan must provide the estimated training course duration.
 
-The Training Plan must include, at minimum, the following for each of the training courses:
+### 4171.d Training Materials
+For each course, the Training Plan must list training materials, including knowledge assessments, to be provided.
 
-a. Goals for the course;
+### 4171.e Qualifications Requirements
+For each course, the Training Plan must define the qualifications requirements for the trainer(s) and the intended audience.
 
-b. Format for the training;
+### 4171.f-h Necessary Resources
+For each course, the Training Plan must list all necessary Hardware, Equipment, or Software to conduct the training.
 
-c. Estimated training course duration;
+### 4171.i Personnel Listing
+For each course, the Training Plan must list all necessary personnel, including City personnel.
 
-d. Training materials, including knowledge assessments, to be provided;
+### 4171.j Facility Requirements
+For each course, the Training Plan must list the requirements for the training facility.
 
-e. Qualifications requirements for the trainer(s) and the intended audience;
-
-f. List of all necessary Hardware, Equipment, or Software to conduct the training;
-
-g. List of all necessary personnel, including City personnel; and
-
-h. List of requirements for the training facility.
