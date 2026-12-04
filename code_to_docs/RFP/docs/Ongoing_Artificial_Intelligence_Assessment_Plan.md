@@ -20,7 +20,7 @@
 ---
 ## 4131. Schedule
 
-[The Contractor must develop and submit an Ongoing Artificial Intelligence (AI) Assessment Plan to the City for review and approval within thirty (30) Days of the Notice to Proceed.]
+The Contractor must develop and submit an Ongoing Artificial Intelligence (AI) Assessment Plan to the City for review and approval within thirty (30) Days of the Notice to Proceed.
 
 ## Plan Requirements
 
