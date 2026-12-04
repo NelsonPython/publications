@@ -30,67 +30,66 @@
 
 [ The Transition and Data Migration Plan must include, at minimum: ]
 
-### 4163a: Analysis and Mapping of Existing Data
+### 4163 a: Analysis and Mapping of Existing Data
 
 [ comprehensive analysis and mapping of existing AEU system data; ]
 
-### 4163b: Detailed Data Mapping (Existing to New System)
+### 4163 b: Detailed Data Mapping (Existing to New System)
 
 [ detailed data mapping between the existing AEU system and the new System; ]
 
-### 4163c: Detailed Data Mapping (Existing to Data Warehouse)
+### 4163 c: Detailed Data Mapping (Existing to Data Warehouse)
 
 [ detailed data mapping between the existing AEU system and the new data warehouse; ]
 
-### 4163d: Data Migration Assessment
+### 4163 d: Data Migration Assessment
 
 [ the Contractor’s assessments of any data migration shortcomings or deficiencies, including mitigations or solutions; ]
 
-### 4163e: Data Cleansing Procedures
+### 4163 e: Data Cleansing Procedures
 
 [ detailed procedures for any cleansing, transformation, and/or pre-processing that needs to be performed on the data prior to its migration and/or after its migration; ]
 
-### 4163f: Data Protection Strategy
+### 4163 f: Data Protection Strategy
 
 [ comprehensive plans and management strategies to protect Sensitive or Restricted Data during the migration. Sensitive or Restricted Data must remain encrypted when stored within databases (at rest) and being transmitted (in-motion); ]
 
-### 4163g: Validation and Verification Processes
+### 4163 g: Validation and Verification Processes
 
 [ detailed validation and verification processes to ensure the data is migrated successfully; ]
 
-### 4163h: Checklists and Responsibilities
+### 4163 h: Checklists and Responsibilities
 
 [ detailed data migration and transition checklists, including identification of responsible persons; and ]
 
-### 4163i: Go-Live Decision Process
+### 4163 i: Go-Live Decision Process
 
 [ detailed decision process for Go-Live. ]
 
 ## 4164: Requirements Placeholder
 
-[ ]
+[The Transition and Data Migration Plan must include all trial migrations that the Contractor will conduct to validate effectiveness of the Contractor’s data migration strategy. 
 
 ## 4165: Requirements Placeholder
 
-[ ]
+[The Transition and Data Migration Plan must include coordination with the City regarding the orderly shutdown and decommissioning of the existing legacy Systems and current Operations by the City after System Go-Live. The City and the existing System contractor will perform shutdown and decommissioning activities.  ]
 
 ## 4166: Plan Scope: Trials, Decommissioning, and Scheduling
-
-[ The Transition and Data Migration Plan must include all trial migrations that the Contractor will conduct to validate effectiveness of the Contractor’s data migration strategy. The Transition and Data Migration Plan must include coordination with the City regarding the orderly shutdown and decommissioning of the existing legacy Systems and current Operations by the City after System Go-Live. The City and the existing System contractor will perform shutdown and decommissioning activities. The Transition and Data Migration Plan must include a detailed schedule for any transition or data migration activities, milestones, or tasks and sub-tasks. This schedule must include any System down time required and the expected duration of all outages, and any required resources including City personnel. ]
+[The Transition and Data Migration Plan must include a detailed schedule for any transition or data migration activities, milestones, or tasks and sub-tasks. This schedule must include any System down time required and the expected duration of all outages, and any required resources including City personnel. ]
 
 ## 4167: Detailed Rollback Plan Required
 
 [ The Transition and Data Migration Plan must include a detailed roll-back plan that will be executed should a rollback be necessary. This roll-back plan should include: ]
 
-### 4167a: Procedures to Undo Changes
+### 4167 a: Procedures to Undo Changes
 
 [ any procedures to undo the changes executed so far and stop the ongoing transition and/or data migration ]
 
-### 4167b: Rollback Indicators
+### 4167 b: Rollback Indicators
 
 [ any tests that can be used to indicate when a roll-back should be performed; ]
 
-### 4167c: Rollback Decision Point
+### 4167 c: Rollback Decision Point
 
 [ the point in the transition where roll-back will no longer be an option; ]
 
