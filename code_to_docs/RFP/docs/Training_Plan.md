@@ -1,4 +1,4 @@
-# Training Plan
+# 4.5.5.7 Training Plan
 
 **Project Name:** Operation and Maintenance of NYC Automated Traffic Enforcement Programs  
 **Agency PIN:** 84124MBTR648 | **E-PIN:** 84124P0012  
@@ -16,11 +16,6 @@
 | :--- | :--- | :--- | :--- | :--- |
 | Contractor Project Manager | [Insert Name] | [Insert Title] | | [Insert Date] |
 | City Project Manager | [Insert Name] | [Insert Title] | | [Insert Date] |
-
----
-
-
-**4.5.5.7 Training Plan**
 
 ---
 
