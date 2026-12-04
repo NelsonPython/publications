@@ -33,19 +33,19 @@ The Software Development Plan includes the following sections:
 ### 4130 b. Software Development Methodology
 An iterative development methodology such as Agile will be used with periodic reports to the City and Roadside Equipment Contractors throughout the entire life of the project. [RFP p. 331 of 790]
 
-* **Use cases:
-*
-* ** Red Light Camera Letters and Violations
-*
+**Use cases:**
+
+* Red Light Camera Letters and Violations
+
 * [add other use cases]
-*
-* **Modeling:
-*
-* ** [software modules, network diagram, AI models, communications systems...]
-*
-* **Development tools:
-*
-* ** [add tools]
+
+**Modeling:**
+
+* [software modules, network diagram, AI models, communications systems...]
+
+**Development tools:**
+
+* [add tools]
 
 ### 4130 c. Development and Integration Approach for Major Functional Modules
 [Insert development and integration approach for any major functional modules here.]
