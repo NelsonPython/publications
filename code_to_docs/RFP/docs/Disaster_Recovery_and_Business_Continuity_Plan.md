@@ -50,62 +50,60 @@ The Plan must describe the Contractor’s approach to recovering from a disaster
 [Detail the procedures for the Contractor or the City to declare a disaster and invoke the Plan]
 
 ### f. Personnel Positions, Roles, and Responsibilities
-- **Roles & Responsibilities:**
-  > [Describe Disaster Recovery and Business Continuity personnel’s positions, roles, and responsibilities]
-- **Organization Chart:**
-  > [Insert or link organization chart here]
+
+[Describe Disaster Recovery and Business Continuity personnel’s positions, roles, and responsibilities]
+
+**Organization Chart:**
+
+[Insert or link organization chart here]
 
 ### g. Personnel Notification Procedures
-- **Notification Protocol:**
-  > [Detail the procedures for notifying Disaster Recovery and Business Continuity personnel]
+
+[Detail the procedures for notifying Disaster Recovery and Business Continuity personnel]
 
 ### h. Personnel Contact Information
+
 | Position / Role | Name | Phone Number | Email Address | Backup Contact |
 | :--- | :--- | :--- | :--- | :--- |
 | [Insert Role] | [Insert Name] | [Insert Phone] | [Insert Email] | [Insert Backup] |
 | [Insert Role] | [Insert Name] | [Insert Phone] | [Insert Email] | [Insert Backup] |
 
 ### i. Ongoing System Security and Compliance
-- **Security Maintenance:**
-  > [Provide a detailed description of how System security will be maintained throughout the Plan, including compliance with all security specifications, standards, policies, laws, and Requirements of the CSWRD]
+
+[Provide a detailed description of how System security will be maintained throughout the Plan, including compliance with all security specifications, standards, policies, laws, and Requirements of the CSWRD]
 
 ### j. Software and Data Replication Processes
-- **Replication Details:**
-  > [Provide a detailed description of Software and data replication processes]
 
----
+[Provide a detailed description of Software and data replication processes]
 
-## 4182. Documentation and Physical Layout
+## 4182. Disaster Recovery Sites, Hardware, and Equipment Layout
 
-- **Disaster Recovery Sites, Hardware, and Equipment Layout:**
-  > [Insert graphic illustrations, diagrams, or links showing the location of Disaster Recovery Sites, Hardware, and Equipment]
+[Insert graphic illustrations, diagrams, or links showing the location of Disaster Recovery Sites, Hardware, and Equipment]
 
----
+## 4183. Logistics, Technical, & Operational Procedures
 
-## 4183. Detailed Procedures and Logistics
+### 4183 a. Initiating the Plan
 
-### a. Initiating the Plan
-- **Logistics, Technical, & Operational Procedures:**
-  > [Detail procedures for initiating the Plan]
+[Detail procedures for initiating the Plan]
 
-### b. Activating the Disaster Recovery Environment
-- **Logistics, Technical, & Operational Procedures:**
-  > [Detail procedures for activating the Disaster Recovery environment]
+### 4183 b. Activating the Disaster Recovery Environment
 
-### c. Maintaining the Disaster Recovery Environment
-- **Logistics, Technical, & Operational Procedures:**
-  > [Detail procedures for maintaining the Disaster Recovery environment for continued use]
+[Detail procedures for activating the Disaster Recovery environment]
 
-### d. Reactivating the Primary Production Site Environment
-- **Logistics, Technical, & Operational Procedures:**
-  > [Detail procedures for reactivating the primary production Site environment]
+### 4183 c. Maintaining the Disaster Recovery Environment
 
-### e. Deactivating the Disaster Recovery Environment
-- **Logistics, Technical, & Operational Procedures:**
-  > [Detail procedures for deactivating the Disaster Recovery environment, including preparations for restoring it to a ready state for the next invocation]
+[Detail procedures for maintaining the Disaster Recovery environment for continued use]
 
-### f. Moving to a New Primary Production Environment
-- **Logistics, Technical, & Operational Procedures:**
-  > [Detail procedures for moving to a new primary production environment if the original is destroyed or unavailable for an extended period]
+### 4183 d. Reactivating the Primary Production Site Environment
+
+[Detail procedures for reactivating the primary production Site environment]
+
+### 4183 e. Deactivating the Disaster Recovery Environment
+
+[Detail procedures for deactivating the Disaster Recovery environment, including preparations for restoring it to a ready state for the next invocation]
+
+### 4183 f. Moving to a New Primary Production Environment
+
+[Detail procedures for moving to a new primary production environment if the original is destroyed or unavailable for an extended period]
   
   
