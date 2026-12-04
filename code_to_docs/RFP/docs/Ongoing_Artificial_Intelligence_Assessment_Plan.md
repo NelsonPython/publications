@@ -18,11 +18,9 @@
 | City Project Manager | [Insert Name] | [Insert Title] | | [Insert Date] |
 
 ---
-## 4131. Schedule
+### 4131. Schedule
 
 The Contractor must develop and submit an Ongoing Artificial Intelligence (AI) Assessment Plan to the City for review and approval within thirty (30) Days of the Notice to Proceed.
-
-## Plan Requirements
 
 ### 4132 Comprehensive Risk Management Plan
 [Using NIST AI RMF as a guide, insert narrative detailing the comprehensive risk management framework applied across all lifecycle stages of the AI system, including design, development, deployment, evaluation, and use.]
