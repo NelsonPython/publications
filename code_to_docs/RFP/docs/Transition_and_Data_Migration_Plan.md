@@ -18,56 +18,83 @@
 | City Project Manager | [Insert Name] | [Insert Title] | | [Insert Date] |
 
 ---
+## 4161: Plan Submission Requirement
 
+[ After the Approval of the System Acceptance Testing, and prior to the City’s Final Acceptance of the RSE and System, the Contractor develop and submit a Transition and Data Migration Plan to the City for review and Approval. Requirement ]
 
-**1. Plan Submission and Prerequisite**
-After the approval of the System Acceptance Testing (SAT), and prior to the City’s Final Acceptance of the RSE and System, the Contractor shall develop and submit a Transition and Data Migration Plan to the City for review and approval.
+## 4162: Scope of Transition Identification
 
-**2. Scope and Involved Parties**
-The Transition and Data Migration Plan must identify all activities associated with the transition of the AEU. These activities must involve all parties executing this Contract, including:
-*   The Contractor
-*   The City
-*   Other government agencies
-*   The City’s contractors
-*   Roadside Equipment Contractors
-*   The existing System contractor
-*   Other Third-Party Service Providers
+[ The Transition and Data Migration Plan must identify all activities associated with the transition of the AEU by any parties who are involved in the execution of this Contract, including the Contractor, the City, other government agencies, the City’s contractors, Roadside Equipment Contractors, the existing System contractor, and other Third-Party Service Providers. ]
 
-**3. Required Plan Components (Minimum Inclusions)**
-The Transition and Data Migration Plan must include, at minimum, the following components:
+## 4163: Minimum Plan Contents
 
-a. **Data Analysis:** A comprehensive analysis and mapping of existing AEU system data.
+[ The Transition and Data Migration Plan must include, at minimum: ]
 
-b. **System Mapping:** Detailed data mapping between the existing AEU system and the new System.
+### 4163a: Analysis and Mapping of Existing Data
 
-c. **Warehouse Mapping:** Detailed data mapping between the existing AEU system and the new data warehouse.
+[ comprehensive analysis and mapping of existing AEU system data; ]
 
-d. **Deficiency Assessment:** The Contractor’s assessments of any data migration shortcomings or deficiencies, including proposed mitigations or solutions.
+### 4163b: Detailed Data Mapping (Existing to New System)
 
-e. **Data Pre-processing:** Detailed procedures for any cleansing, transformation, and/or pre-processing that needs to be performed on the data prior to migration and/or after migration.
+[ detailed data mapping between the existing AEU system and the new System; ]
 
-f. **Security and Protection:** Comprehensive plans and management strategies to protect Sensitive or Restricted Data during migration. Sensitive or Restricted Data must remain encrypted when stored within databases (at rest) and when being transmitted (in-motion).
+### 4163c: Detailed Data Mapping (Existing to Data Warehouse)
 
-g. **Validation:** Detailed validation and verification processes to ensure data is successfully migrated.
+[ detailed data mapping between the existing AEU system and the new data warehouse; ]
 
-h. **Checklists:** Detailed data migration and transition checklists, including identification of responsible persons.
+### 4163d: Data Migration Assessment
 
-i. **Go-Live Decision:** A detailed decision process for Go-Live.
+[ the Contractor’s assessments of any data migration shortcomings or deficiencies, including mitigations or solutions; ]
 
-**4. Execution and Operational Requirements**
+### 4163e: Data Cleansing Procedures
 
-*   **Trial Migrations:** The Plan must include all trial migrations the Contractor will conduct to validate the effectiveness of the data migration strategy.
-*   **Decommissioning Coordination:** The Plan must include coordination with the City regarding the orderly shutdown and decommissioning of existing legacy Systems and current Operations by the City after System Go-Live. (Note: The City and the existing System contractor will perform these activities.)
-*   **Detailed Scheduling:** The Plan must include a detailed schedule for any transition or data migration activities, milestones, or sub-tasks. This schedule must specify any required System downtime, the expected duration of all outages, and required resources, including City personnel.
+[ detailed procedures for any cleansing, transformation, and/or pre-processing that needs to be performed on the data prior to its migration and/or after its migration; ]
 
-**5. Roll-Back Plan**
-The Plan must include a detailed roll-back plan to be executed should a rollback be necessary. This roll-back plan must specify:
+### 4163f: Data Protection Strategy
 
-a. Procedures to undo the changes executed so far and stop the ongoing transition and/or data migration.
+[ comprehensive plans and management strategies to protect Sensitive or Restricted Data during the migration. Sensitive or Restricted Data must remain encrypted when stored within databases (at rest) and being transmitted (in-motion); ]
 
-b. Tests that can be used to indicate when a roll-back should be performed.
+### 4163g: Validation and Verification Processes
 
-c. The point in the transition where roll-back will no longer be an option.
+[ detailed validation and verification processes to ensure the data is migrated successfully; ]
 
-**6. Integration with Project Schedule**
-Along with the Transition and Data Migration Plan, the Contractor must incorporate and update all associated activities, milestones, tasks, and sub-tasks into the Approved Project Implementation Schedule.
+### 4163h: Checklists and Responsibilities
+
+[ detailed data migration and transition checklists, including identification of responsible persons; and ]
+
+### 4163i: Go-Live Decision Process
+
+[ detailed decision process for Go-Live. ]
+
+## 4164: Requirements Placeholder
+
+[ ]
+
+## 4165: Requirements Placeholder
+
+[ ]
+
+## 4166: Plan Scope: Trials, Decommissioning, and Scheduling
+
+[ The Transition and Data Migration Plan must include all trial migrations that the Contractor will conduct to validate effectiveness of the Contractor’s data migration strategy. The Transition and Data Migration Plan must include coordination with the City regarding the orderly shutdown and decommissioning of the existing legacy Systems and current Operations by the City after System Go-Live. The City and the existing System contractor will perform shutdown and decommissioning activities. The Transition and Data Migration Plan must include a detailed schedule for any transition or data migration activities, milestones, or tasks and sub-tasks. This schedule must include any System down time required and the expected duration of all outages, and any required resources including City personnel. ]
+
+## 4167: Detailed Rollback Plan Required
+
+[ The Transition and Data Migration Plan must include a detailed roll-back plan that will be executed should a rollback be necessary. This roll-back plan should include: ]
+
+### 4167a: Procedures to Undo Changes
+
+[ any procedures to undo the changes executed so far and stop the ongoing transition and/or data migration ]
+
+### 4167b: Rollback Indicators
+
+[ any tests that can be used to indicate when a roll-back should be performed; ]
+
+### 4167c: Rollback Decision Point
+
+[ the point in the transition where roll-back will no longer be an option; ]
+
+## 4168: Update Project Implementation Schedule
+
+[ update any activities, milestones, tasks, and sub-tasks into the Approved Project Implementation Schedule. ]
+
