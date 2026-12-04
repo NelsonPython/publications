@@ -19,30 +19,30 @@
 
  ---
 
-## 4184: Development Deadline
+## 4184: Schedule
 
 [ The Contractor must develop and submit a Security Plan to the City for review and Approval within forty-five (45) Days of the Notice to Proceed. Requirement ]
 
-## 4185: Scope of Plan
+## 4185: Scope
 
 [ The Security Plan must include the Contractor’s comprehensive plan for adhering to the security specifications, standards, policies, laws, requirements of the Conformed Scope of Work and Requirements Documents (CSWRD). ]
 
-## 4186: Required Components
+## 4186: Controls, Incident Response, Staffing, and Maintenance
 
-[ The Security Plan must include, at minimum: ]
+The Security Plan includes controls, incident response plans, security staffing, and maintenance guidelines. 
 
-### 4186a: Contractor Controls in Place
+### 4186 a: Contractor Controls in Place
 
 [ Description of the Contractor's current security controls and measures ]
 
-### 4186b: Incident Response Plans
+### 4186 b: Incident Response Plans
 
 [ Detailed plans for incident response in the event of a breach or discovery of vulnerabilities ]
 
-### 4186c: Security Staffing and Roles
+### 4186 c: Security Staffing and Roles
 
 [ Description of Security management staffing positions, roles, and responsibilities, including an organization chart ]
 
-### 4186d: Updates and Maintenance
+### 4186 d: Updates and Maintenance
 
 [ Plans for updates, upgrades, or patches to maintain security compliance and resilience ]
