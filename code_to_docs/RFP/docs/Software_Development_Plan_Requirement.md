@@ -19,13 +19,13 @@
 
 ---
 
-## 4129. Submittal Timeline and Requirement
+## 4129. Schedule
 
-The Contractor must develop and submit a Software Development Plan to the City for review and approval within forty-five (45) Days of the Notice to Proceed.
+[The Contractor must develop and submit a Software Development Plan to the City for review and approval within forty-five (45) Days of the Notice to Proceed.]
 
-## 4130. Minimum Plan Requirements
+## 4130. Plan
 
-The Software Development Plan includes the following detailed sections for completion:
+The Software Development Plan includes the following sections:
 
 ### 4130 a. System Structure, Behavior, Architecture, Business Processes, and Data Structures
 [Beginning on page 420 of the Request for Proposals Operation and Maintenance of the NYC ATE Programs, the Red Light Camera Letters and Violations Technical Design last updated on February 27, 2023, contains much of the information required for this section. Additionally, this document contains a network diagram. Details of the red light equipment is listed in a hardware specifications spreadsheet.]
@@ -33,9 +33,19 @@ The Software Development Plan includes the following detailed sections for compl
 ### 4130 b. Software Development Methodology
 An iterative development methodology such as Agile will be used with periodic reports to the City and Roadside Equipment Contractors throughout the entire life of the project. [RFP p. 331 of 790]
 
-* **Use cases include:** Red Light Camera Letters and Violations, [add other use cases]
-* **Modeling includes:** [software modules, network diagram, AI models, communications systems...]
-* **Development tools include:** [describe here]
+* **Use cases:
+*
+* ** Red Light Camera Letters and Violations
+*
+* [add other use cases]
+*
+* **Modeling:
+*
+* ** [software modules, network diagram, AI models, communications systems...]
+*
+* **Development tools:
+*
+* ** [add tools]
 
 ### 4130 c. Development and Integration Approach for Major Functional Modules
 [Insert development and integration approach for any major functional modules here.]
