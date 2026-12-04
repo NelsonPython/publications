@@ -31,7 +31,7 @@
 
 The Security Plan includes controls, incident response plans, security staffing, and maintenance guidelines. 
 
-### 4186 a: Contractor Controls in Place
+### 4186 a: Controls
 
 [ Description of the Contractor's current security controls and measures ]
 
