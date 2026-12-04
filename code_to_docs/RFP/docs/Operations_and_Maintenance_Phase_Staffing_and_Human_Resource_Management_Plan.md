@@ -1,4 +1,4 @@
-# Section 4.5.5.9 Operations and Maintenance Phase Staffing and Human Resource Management Plan
+# 4.5.5.9 Operations and Maintenance Phase Staffing and Human Resource Management Plan
 
 **Project Name:** Operation and Maintenance of NYC Automated Traffic Enforcement Programs  
 **Agency PIN:** 84124MBTR648 | **E-PIN:** 84124P0012  
@@ -19,15 +19,9 @@
 
 ---
 
-## 4174 Staffing and Human Resource Management Plan Submission
+## 4174 Schedule
 
-**Submittal Requirement:** Prior to the City’s Final Acceptance of System, the Contractor submits this Staffing and Human Resource Management Plan to the City for review and Approval.
-
-* **Submission Date:** [Insert Date]
-* **Target Final Acceptance Date:** [Insert Date]
-* **Document Version:** [Insert Version Number]
-
----
+Prior to the City’s Final Acceptance of System, the Contractor submits this Staffing and Human Resource Management Plan to the City for review and Approval.
 
 ## 4175 Staffing Program Description
 
@@ -46,7 +40,7 @@
 
 ---
 
-## 4177 Operational Approaches
+## 4177 Plan
 
 ### 4177 a. Staffing Adjustments and Demand Forecasting
 [Insert the Contractor’s approach to adjusting staffing levels to accommodate daily, weekly, monthly, and seasonal demands, including the specific process and metrics used for forecasting personnel needs.]
