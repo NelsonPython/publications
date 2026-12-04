@@ -19,7 +19,7 @@
 
  ---
 
-## 4184: Development Deadline
+## 4184: Schedule
 
 [ The Contractor must develop and submit a Security Plan to the City for review and Approval within forty-five (45) Days of the Notice to Proceed. Requirement ]
 
@@ -31,18 +31,18 @@
 
 [ The Security Plan must include, at minimum: ]
 
-### 4186a: Contractor Controls in Place
+### 4186 a: Contractor Controls in Place
 
 [ Description of the Contractor's current security controls and measures ]
 
-### 4186b: Incident Response Plans
+### 4186 b: Incident Response Plans
 
 [ Detailed plans for incident response in the event of a breach or discovery of vulnerabilities ]
 
-### 4186c: Security Staffing and Roles
+### 4186 c: Security Staffing and Roles
 
 [ Description of Security management staffing positions, roles, and responsibilities, including an organization chart ]
 
-### 4186d: Updates and Maintenance
+### 4186 d: Updates and Maintenance
 
 [ Plans for updates, upgrades, or patches to maintain security compliance and resilience ]
