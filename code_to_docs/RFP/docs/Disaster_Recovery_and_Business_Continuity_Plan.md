@@ -19,7 +19,7 @@
 
 ---
 
-## 4179. Plan Submission
+## 4179. Schedule 
 At least sixty (60) days prior to the start of Disaster Recovery and Business Continuity Testing, the Contractor must provide a Disaster Recovery and Business Continuity Plan to the City for review and approval.
 
 ## 4180. Plan Scope and Objectives
@@ -27,27 +27,27 @@ The Disaster Recovery and Business Continuity Plan must detail the Contractor’
 
 The Plan must describe the Contractor’s approach to recovering from a disaster, including, but not limited to:
 
-## 4181. Mandatory Plan Details
+## 4181. Plan
 
-### a. Disaster Risk Assessments
-- **Risk Assessment & Mitigations:**
-  > [Enter the Contractor’s assessments of disaster risks, including mitigations or preparations made]
+### 4181 Risk Assessment & Mitigations
 
-### b. Business Continuity Risk Assessments
-- **Risk Assessment & Mitigations:**
-  > [Enter the Contractor’s assessments of business continuity risks, including mitigations or preparations made]
+[Enter the Contractor’s assessments of disaster risks, including mitigations or preparations made]
 
-### c. Recovery Point Objective (RPO) and Recovery Time Objective (RTO) Approach
-- **RPO & RTO Compliance Approach:**
-  > [Describe the approach to ensuring the System meets the RPO and RTO Performance Requirements, referencing Section 5 Performance Measurement]
+### 4181 b. Business Continuity Risk Assessment & Mitigations
 
-### d. Required System Levels of Service
-- **Service Levels for AEU Operations:**
-  > [Describe the System’s levels of service required to sustain AEU business Operations]
+[Enter the Contractor’s assessments of business continuity risks, including mitigations or preparations made]
 
-### e. Disaster Declaration and Plan Invocation Procedures
-- **Declaration & Invocation Steps:**
-  > [Detail the procedures for the Contractor or the City to declare a disaster and invoke the Plan]
+### 4181 c. Recovery Point Objectives (RPO) and Recovery Time Objectives (RTO)
+
+[Describe the approach to ensuring the System meets the RPO and RTO Performance Requirements, referencing Section 5 Performance Measurement]
+
+### 4181 d. Service Levels for AEU Operations:
+
+[Describe the System’s levels of service required to sustain AEU business Operations]
+
+### 4181 e. Disaster Declaration and Plan Invocation Procedures
+
+[Detail the procedures for the Contractor or the City to declare a disaster and invoke the Plan]
 
 ### f. Personnel Positions, Roles, and Responsibilities
 - **Roles & Responsibilities:**
