@@ -35,7 +35,7 @@ This prompt was wrapped in a Python script called `docs_gen.py` so that it runs 
 
 ## Model Context Protocol (MCP)
 
-MCP standardizes how AI models and local or remote data sources and tools talk to each other.  Here are examples using MCP:  
+MCP standardizes how AI models and local or remote data sources and tools talk to each other.  Here are more examples of generated developer guides:  
 
 [mcp_job_desc_client.py](mcp_job_desc_client.md) - using MCP to send a job description to mcp_job_desc_server.py for processing
 
