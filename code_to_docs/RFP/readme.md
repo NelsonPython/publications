@@ -5,7 +5,8 @@ Agency PIN: 84124MBTR648 | E-PIN: 84124P0012 | Release Date:  July 15, 2024
 ## Task:  Draft Templates for Deliverables in Appendix F
 
 After extracting text from *Request For Proposals For Operation And Maintenance Of The New York City Automated Traffic Enforcement Programs, Appendix F (PDF)*, a Technical Documentation AI Agent organized the first draft of these templates.
-### System Documentation
+
+### 4.5.5 Plans
 
 [4.5.5.1 Software Development Plan](docs/4_5_5_1_Software_Development_Plan.md)
 
@@ -35,7 +36,25 @@ After extracting text from *Request For Proposals For Operation And Maintenance 
 
 [4.5.5.14 Roadside Equipment Hand-back Work Plan](docs/4_5_5_14_Roadside_Equipment_Hand-back_Work_Plan.md)
 
-### Manuals
+### 4.5.6 Manuals
+
+[4.5.6.1 General Requirements for Manuals]()
+
+[4.5.6.3 System Administrator Manual]()
+
+[4.5.6.4 Auditor Manual]()
+
+[4.5.6.5 System Maintenance and Service Manual]()
+
+[4.5.6.6 RSE Operations Manual]()
+
+[4.5.6.7 RSE Maintenance and Service Manual]()
+
+### 4.5.7 Third-Party Documentation
+
+[4.5.7 Third-Party Documentation]()
+
+### Installation Requirements
 
 [4.6 Installation](docs/4_6_Installation_Requirements.md)
 
