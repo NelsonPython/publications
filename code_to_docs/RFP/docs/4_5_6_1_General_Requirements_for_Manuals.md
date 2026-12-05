@@ -19,9 +19,9 @@
 
 ---
 
-## 4205 Text Format
+## 4205 Language
 
-Manuals must provide information and data in a clearly accessible form including being provided in grammatically correct English.
+Manuals must provide information and data in a clearly accessible form written in grammatically correct English.
 
 ## 4206 General Standards for Manuals
 
