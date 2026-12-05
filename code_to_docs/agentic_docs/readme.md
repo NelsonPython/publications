@@ -23,7 +23,7 @@ Here is the prompt given to `qwen2.5-coder:1.5b`
     )
 ```
 
-Examples:
+Here are examples of the software user guides that were generated:
 
 [formulate_cover_summary.py](formulate_cover_summary.md) - moving towards AI drafting a cover letter and summary
 
