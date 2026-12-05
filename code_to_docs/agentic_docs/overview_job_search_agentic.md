@@ -42,7 +42,7 @@ The final, polished cover letter and resume are submitted manually to ensure com
 
 ## 6. Success Rate
 
-After submitting 6 applications, I was called from an interview.
+After submitting 6 applications, I was asked to interview.
 
 ## 7. Current Horizon: Conquering Hallucinations
 
