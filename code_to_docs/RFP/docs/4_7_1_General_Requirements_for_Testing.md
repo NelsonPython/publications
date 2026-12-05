@@ -72,6 +72,8 @@
 
 ### 4253a Categorizing/Prioritizing Defects
 
+[description and links to tables]
+
 ### 4253b Logging
 
 [the date and time the defect was reported]
