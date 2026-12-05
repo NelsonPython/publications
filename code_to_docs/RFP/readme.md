@@ -91,6 +91,8 @@ After extracting text from *Request For Proposals For Operation And Maintenance 
 
 [4.9.4 Contractor’s Training Program](docs/4_9_4_Contractor’s_Training_Program.md)
 
+### Succession
+
 [4.10 Succession](docs/4_10_Succession.md)
 
 [4.10.1 Final Roadside Equipment Condition Assessment](docs/4_10_1_Final_Roadside_Equipment_Condition_Assessment.md)
