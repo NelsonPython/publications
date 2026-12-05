@@ -40,7 +40,7 @@ While human review remains essential, manually editing Word documents is time-co
 
 The final, polished cover letter and resume are submitted manually to ensure complete oversight before applications go out.  
 
-# 6. Success Rate
+## 6. Success Rate
 
 After submitting 6 applications, I was called from an interview.
 
