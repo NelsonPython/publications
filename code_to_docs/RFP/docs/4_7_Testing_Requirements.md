@@ -19,9 +19,7 @@
 
 ---
 
-This section provides a high-level overview of the required testing plans. The testing will be conducted in various phases and stages, as detailed below, to systematically and thoroughly validate System and RSE integrity, reliability, functionality, and compliance to the Conformed Scope of Work and Requirements Documents (CSWRD). 
-
-This section provides a high-level overview of the required testing plans. The testing will be conducted in various phases and stages, as detailed below, to systematically and thoroughly validate System and RSE integrity, reliability, functionality, and compliance to the Conformed Scope of Work and Requirements Documents (CSWRD). 
+This section provides an overview of the required testing plans. The testing will be conducted in various phases and stages, as detailed below, to systematically and thoroughly validate System and RSE integrity, reliability, functionality, and compliance to the Conformed Scope of Work and Requirements Documents (CSWRD). 
 
 ## Demonstration Plans
 
@@ -34,20 +32,24 @@ This section provides a high-level overview of the required testing plans. The t
 
 ### Onsite System Integration Testing
 
+[Insert here]
+
 ### Onsite System Installation and Commissioning Testing
+
+[Insert her]
 
 ### First Site Installation and Integration Test (FSIIT) 
 
-[In place of a traditional Factory Acceptance Testing, the City requires the Contractor to perform a First Site Installation and Integration Test (FSIIT) at the City-selected enforcement zone which will be the first to be transitioned to the Contractor’s RSE. The System must be installed in its final primary production environment must have completed Onsite System Integration Testing and ready prior to the start of the FSIIT. Upon completing the FSIIT, the City will approve the Contractor to install the remaining RSE. 
+[In place of a traditional Factory Acceptance Testing, the City requires the Contractor to perform a First Site Installation and Integration Test (FSIIT) at the City-selected enforcement zone which will be the first to be transitioned to the Contractor’s RSE. The System must be installed in its final primary production environment must have completed Onsite System Integration Testing and ready prior to the start of the FSIIT. Upon completing the FSIIT, the City will approve the Contractor to install the remaining RSE. ]
 
 ### Site Installation and Commissioning Test (SICT)
 
-The proper installation and operation of each will be validated during each enforcement zone’s respective Site Installation and Commissioning Test (SICT), which is anticipated to be a subset of the FSIIT. For the first enforcement zone the FSIIT will last 60 consecutive days. For the remainder of the enforcement zones, SICT will last 14 days. 
+[The proper installation and operation of each will be validated during each enforcement zone’s respective Site Installation and Commissioning Test (SICT), which is anticipated to be a subset of the FSIIT. For the first enforcement zone the FSIIT will last 60 consecutive days. For the remainder of the enforcement zones, SICT will last 14 days. ]
 
 ### System Acceptance Testing
 
-Upon completing the Onsite System Installation and Commissioning Testing, the City will Approve the Contractor to Go-Live for the primary production System environment and begin the System Acceptance Testing. During System Acceptance Testing, the Contractor will demonstrate to the City that the System functions in the primary production System environment over a period of sixty (60) consecutive Days in accordance with all functionalities, availability, accuracy, and performance Requirements. If any anomalies or defects with a high severity are discovered during the System Acceptance Testing, the System Acceptance Testing must be restarted.]
+[Upon completing the Onsite System Installation and Commissioning Testing, the City will Approve the Contractor to Go-Live for the primary production System environment and begin the System Acceptance Testing. During System Acceptance Testing, the Contractor will demonstrate to the City that the System functions in the primary production System environment over a period of sixty (60) consecutive Days in accordance with all functionalities, availability, accuracy, and performance Requirements. If any anomalies or defects with a high severity are discovered during the System Acceptance Testing, the System Acceptance Testing must be restarted.]
 
 ## Commissioning Plans 
 
-[TBD]
+[insert here]
