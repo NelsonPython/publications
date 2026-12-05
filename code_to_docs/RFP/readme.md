@@ -27,7 +27,8 @@ After extracting text from *Request For Proposals For Operation And Maintenance 
 
 - [4.5.6 Manuals](docs/Manuals.md)
 - [4.5.6.1 General Requirements for Manuals](docs/4_5_5_1_General_Requirements_for_Manuals.md)
-- [4.5.6.2 System User Manual](docs/4_5_5_2_System_User_Manual_Requirement.md)
+- [4.5.6.2 System User Manual](docs/4_5_5_2_System_User_Manual.md)
+- [4.5.6.3 System Administrators Manual](docs/4_5_5_3_System_Administrator_Manual.md)
 - [4.5.6.4 Auditor Manual](docs/Auditor_Manual.md)
 - [4.5.6.6 RSE Operations Manual](docs/RSE_Operations_Manual_Requirements.md)
 - [4.5.6.7 RSE Maintenance and Service Manual](docs/RSE_Maintenance_and_Service_Manual.md)
