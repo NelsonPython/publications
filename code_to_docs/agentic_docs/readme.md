@@ -8,7 +8,7 @@ Models that run locally have been designed to generate code.  Developers may cha
 
 This prompt is part of a code-to-docs pipeline for the **[Agentic Job Search](overview_job_search_agentic.md)** application.  The pipeline is very simple.  When a developer completes a Python script, AI reads the script and writes a user guide.  Both the new script and the user guide are stored in a local GitHub repo and pushed at the same time so pull request reviewers can check them.
 
-Here is the prompt given to the local Ollama model, `qwen2.5-coder:1.5b`  
+Here is the prompt given to `qwen2.5-coder:1.5b`  
 
 ```
     prompt = (
