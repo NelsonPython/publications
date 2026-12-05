@@ -31,7 +31,7 @@ Here are examples of the software user guides that were generated:
 
 ## Code-to-Docs Pipeline for GitHub
 
-This prompt can be wrapped in a Python script called `docs_gen.py` so that it runs when you add a new script to your local copy of a GitHub repo.  It ingests your code and outputs a step-by-step developer guide.  When you issue a pull request, it includes both code and user guide.
+This prompt was wrapped in a Python script called `docs_gen.py` so that it runs when a new script is added to the local copy of the GitHub repo.  It ingests the code and outputs a step-by-step developer guide.  When the pull request is issued, it includes both code and user guide for review.
 
 ## Model Context Protocol (MCP)
 
