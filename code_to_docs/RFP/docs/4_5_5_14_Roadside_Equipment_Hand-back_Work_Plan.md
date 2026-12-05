@@ -21,37 +21,33 @@
 
 ## 4196 Schedule
 
-[Requirement Within thirty (30) Days after the Independent Engineer submits the final condition assessment report, the Contractor must develop and submit a RSE Hand-back Work Plan to the City for review and Approval.]
+Within thirty (30) Days after the Independent Engineer submits the final condition assessment report, the Contractor must develop and submit a RSE Hand-back Work Plan to the City for review and Approval.
 
-[Team Input: Enter submission timeline, responsible leads, and internal review milestones here.]
+[Enter submission timeline, responsible leads, and internal review milestones here.]
 
 ## 4197 RSE Hand-back Performance Approach
 
 [The RSE Hand-back Work Plan must include the Contractor’s approach to ensure that all RSE meet the Performance Requirements at the time of hand-back to the City (see Section 5 Performance Measurement for more details).]
 
-[Team Input: Detail the technical approach and verification procedures to ensure all RSE meet Performance Requirements at hand-back.]
+[Detail the technical approach and verification procedures to ensure all RSE meet Performance Requirements at hand-back.]
 
-## 4198 Minimum Components of RSE Hand-back Work Plan
+## 4198 Components of RSE Hand-back Work Plan
 
-[The RSE Hand-back Work Plan must include, at minimum:]
+The RSE Hand-back Work Plan includes coverage, the results of Independent Engineer's condition assessments, and final report.
 
-### 4198a Full RSE Coverage
+### 4198 a Full RSE Coverage
 
-coverage of all RSE, without limitations;
+[Confirm scope and list all RSE asset classes and sites covered.]
 
-[Team Input: Confirm scope and list all RSE asset classes and sites covered.]
+### 4198 b Condition Assessment Results
 
-### 4198b Condition Assessment Results
+[Summarize or attach the Independent Engineer's condition assessment findings.]
 
-the results of the Independent Engineer’s condition assessments; and
+### 4198 c Updated RSE Asset Inventory
 
-[Team Input: Summarize or attach the Independent Engineer's condition assessment findings.]
+A fully updated RSE Asset Inventory with information no older than the onset of the Independent Engineer’s final condition assessment report.
 
-### 4198c Updated RSE Asset Inventory
-
-a fully updated RSE Asset Inventory with information no older than the onset of the Independent Engineer’s final condition assessment report.
-
-[Team Input: Provide the updated RSE Asset Inventory and verify data currency dates.]
+[Provide the updated RSE Asset Inventory and verify data currency dates.]
 
 ## 4199 Hand-back Work Schedule Provision
 
@@ -69,13 +65,13 @@ a fully updated RSE Asset Inventory with information no older than the onset of 
 
 [The Approved Hand-back Work Schedule must be resource loaded and include:]
 
-### 4201a Critical Path
+### 4201 a Critical Path
 
 a critical path;
 
 [Team Input: Identify and document the schedule's critical path.]
 
-### 4201b City-Required Tasks
+### 4201 b City-Required Tasks
 
 all tasks required of the City in order to complete the hand-back Work.
 
@@ -93,11 +89,7 @@ all tasks required of the City in order to complete the hand-back Work.
 
 [Team Input: Outline the formal change request process for milestone or due date modifications.]
 
-## 4206 General Standards for Manuals
 
-[Requirement Manuals must provide information and data in a clearly accessible form including being provided in grammatically correct English. Information descriptions and methods must be thorough and sufficiently detailed to provide consistent, repeatable results, examples must be given to allow a clear understanding of the written descriptions being conveyed. 4.5.6.2 System User Manual Requirement]
-
-[Team Input: Define documentation quality standards, style guidelines, and example templates.]
 
 ## 4210 System User Manual Scope and Delivery
 
