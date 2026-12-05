@@ -38,14 +38,16 @@ While human review remains essential, manually editing Word documents is time-co
 
 ## 5. Submission
 
-The final, polished cover letter and resume are submitted manually to ensure complete oversight before applications go out.
+The final, polished cover letter and resume are submitted manually to ensure complete oversight before applications go out.  
 
-## 6. Current Horizon: Conquering Hallucinations
+# 6. Success Rate
+
+After submitting 6 applications, I was called from an interview.
+
+## 7. Current Horizon: Conquering Hallucinations
 
 The first step towards full autonomy are AI prompts that consistently deliver clear, validated results. Results achieved using Approach 1 have been disappointing.  Models often hallucinate matching skills rather than accurately finding skills in the resume.  See [Part 1: Validating AI Prompts](https://github.com/NelsonPython/ai_prompts/blob/main/articles/part_1_validating_ai_prompt.md) for details.
 
 Approach 3 aims to improve accuracy by transitioning to more structured prompts. See [Part 2: Validating AI Prompts](https://github.com/NelsonPython/ai_prompts/blob/main/articles/part_2_validating_ai_prompt.md) for details.  *To be continued...*
-
-
 
 
