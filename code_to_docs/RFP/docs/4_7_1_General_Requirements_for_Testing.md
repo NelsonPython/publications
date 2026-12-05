@@ -102,9 +102,9 @@
 
 [reporting on the status of all defects]
 
-## 4254 Defects - [Table F-9 Defect priority ratings and their definitions]()
+## 4254 Defects
 
-[The Master Test Plan must include the Contractor’s approach to handling issues or defects discovered from the tests in accordance with the defect priority ratings shown in Table F - 9, at the end of this section.]
+Defects shall be assigned a defect rating of 1 - 4 as defined in [Table F-9 Defect priority ratings and their definitions]().  The Master Test Plan explains how each category of defects discovered from the tests will be repaired or resolved.
 
 ## 4255 Reviews
 
