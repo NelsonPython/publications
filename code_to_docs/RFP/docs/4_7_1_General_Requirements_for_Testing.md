@@ -70,39 +70,39 @@
 
 [The Contractor must provide a browser-based, best-in-class, and commercially available defect tracking system, that is continuously viewable by Authorized Users, to document and track all defects, issues, clarifications, or deviations from the Detailed Design Document(s) and Requirements identified as part of testing, and any subsequent actions taken to correct those defects, including but not limited to:]
 
-### 4253a Categorizing/Prioritizing Defects
+### 4253.a Categorizing/Prioritizing Defects
 
 [description and links to tables]
 
-### 4253b Logging
+### 4253.b Logging
 
 [the date and time the defect was reported]
 
-### 4253c Individual Reporting Defect
+### 4253.c Individual Reporting Defect
 
 [the name of the individual who reported the defect]
 
-### 4253d Defect Description
+### 4253.d Defect Description
 
 [description of the erroneous behavior]
 
-### 4253e Defect Details
+### 4253.e Defect Details
 
 [details on how to reproduce the defect]
 
-### 4253f Responsible Developers
+### 4253.f Responsible Developers
 
 [the developers who worked on the defect]
 
-### 4253g Life-cycle Tracking
+### 4253.g Life-cycle Tracking
 
 [defect life-cycle tracking]
 
-### 4253h Reporting
+### 4253.h Reporting
 
 [reporting on the status of all defects]
 
-## 4254 Defects - Table F-9
+## 4254 Defects - [Table F-9 Defect priority ratings and their definitions]()
 
 [The Master Test Plan must include the Contractor’s approach to handling issues or defects discovered from the tests in accordance with the defect priority ratings shown in Table F - 9, at the end of this section.]
 
