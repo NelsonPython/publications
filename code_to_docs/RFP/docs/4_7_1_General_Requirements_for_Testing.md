@@ -23,10 +23,10 @@
 
 [The Contractor must conduct a series of tests, described in the Approved Master Test Plan, to clearly and convincingly demonstrate that:]
 
-### 4245a CSWRD Functional Testing
+### 4245.a CSWRD Functional Testing
 [the System and RSE can meet all Requirements in the Conformed Scope of Work and Requirements Documents (CSWRD) (“functional testing”).]
 
-### 4245b CSWRD Commissioning
+### 4245.b CSWRD Commissioning
 
 [The installed System and RSE satisfies all Requirements in the Conformed Scope of Work and Requirements Documents (CSWRD) (“commissioning”).]
 
@@ -34,11 +34,11 @@
 
 [The Contractor’s testing strategy must include:]
 
-### 4246a Pre-functional Testing
+### 4246.a Pre-functional Testing
 
 [to validate individual equipment or component readiness to work in conjunction with the associated system as a whole]
 
-### 4246b Functional Performance Testing 
+### 4246.b Functional Performance Testing 
 
 [to evaluate equipment or component performance under operating conditions for compliance with the Approved Detailed Design Document(s) and the Conformed Scope of Work and Requirements Documents (CSWRD).]
 
