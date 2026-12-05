@@ -27,7 +27,7 @@ Within thirty (30) Days after the Independent Engineer submits the final conditi
 
 ## 4197 RSE Hand-back Performance Approach
 
-[The RSE Hand-back Work Plan must include the Contractor’s approach to ensure that all RSE meet the Performance Requirements at the time of hand-back to the City (see Section 5 Performance Measurement for more details).]
+The RSE Hand-back Work Plan outlines the approach to ensure that all RSE meet the Performance Requirements at the time of hand-back to the City (see Section 5 Performance Measurement for more details).
 
 [Detail the technical approach and verification procedures to ensure all RSE meet Performance Requirements at hand-back.]
 
@@ -51,15 +51,11 @@ A fully updated RSE Asset Inventory with information no older than the onset of 
 
 ## 4199 Hand-back Work Schedule Provision
 
-[As part of the RSE Hand-back Work Plan, the Contractor must provide and maintain a]
-
 [Reference the Hand-back Work Schedule location and version control procedures.]
 
 ## 4200 Detailed Hand-back Work Schedule and External Coordination
 
-[detailed Hand-back Work Schedule that lists all hand-back Work activities, milestones, tasks and sub-tasks, phases, and sub-phases. Upon Approval of the Hand-back Work Schedule by the City, the schedule will become the Approved Hand-back Work Schedule. The Approved Hand-back Work Schedule must include coordination activities with all external parties who are involved in the execution of this Contract, including other government agencies, the City’s contractors, MTA ACE contractor, WIM system contractor, the existing System contractor, and other Third-Party Service Providers, and must clearly document all interfacing tasks.]
-
-[Insert the detailed schedule breakdown and external party coordination matrix.]
+[Insert detailed Hand-back Work Schedule that lists all hand-back Work activities, milestones, tasks and sub-tasks, phases, and sub-phases. Upon Approval of the Hand-back Work Schedule by the City, the schedule will become the Approved Hand-back Work Schedule. The Approved Hand-back Work Schedule must include coordination activities with all external parties who are involved in the execution of this Contract, including other government agencies, the City’s contractors, MTA ACE contractor, WIM system contractor, the existing System contractor, and other Third-Party Service Providers, and must clearly document all interfacing tasks.]
 
 ## 4201 Resource-Loaded Hand-back Work Schedule Requirements
 
@@ -67,13 +63,9 @@ A fully updated RSE Asset Inventory with information no older than the onset of 
 
 ### 4201 a Critical Path
 
-a critical path;
-
 [Identify and document the schedule's critical path.]
 
 ### 4201 b City-Required Tasks
-
-all tasks required of the City in order to complete the hand-back Work.
 
 [List all tasks, dependencies, and timelines assigned to the City.]
 
