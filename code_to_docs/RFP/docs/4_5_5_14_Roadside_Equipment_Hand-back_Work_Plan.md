@@ -55,7 +55,9 @@ A fully updated RSE Asset Inventory with information no older than the onset of 
 
 ## 4200 Detailed Hand-back Work Schedule and External Coordination
 
-[Insert detailed Hand-back Work Schedule that lists all hand-back Work activities, milestones, tasks and sub-tasks, phases, and sub-phases. Upon Approval of the Hand-back Work Schedule by the City, the schedule will become the Approved Hand-back Work Schedule. The Approved Hand-back Work Schedule must include coordination activities with all external parties who are involved in the execution of this Contract, including other government agencies, the City’s contractors, MTA ACE contractor, WIM system contractor, the existing System contractor, and other Third-Party Service Providers, and must clearly document all interfacing tasks.]
+[Insert detailed Hand-back Work Schedule that lists all hand-back Work activities, milestones, tasks and sub-tasks, phases, and sub-phases.] 
+
+Upon Approval of the Hand-back Work Schedule by the City, this schedule shall become the **Approved Hand-back Work Schedule**. The Approved Hand-back Work Schedule must include coordination activities with all external parties who are involved in the execution of this Contract, including other government agencies, the City’s contractors, MTA ACE contractor, WIM system contractor, the existing System contractor, and other Third-Party Service Providers, and must clearly document all interfacing tasks.
 
 ## 4201 Resource-Loaded Hand-back Work Schedule Requirements
 
@@ -71,13 +73,11 @@ A fully updated RSE Asset Inventory with information no older than the onset of 
 
 ## 4203 City Task Differentiation and Monthly Schedule Updates
 
-[The Contractor must clearly highlight and differentiate all tasks required of the City in order to complete the hand-back Work. The Contractor must update progress against the baseline Approved Hand-back Work Schedule on a monthly basis, showing percent complete for all tasks, and identifying the actual start and finish dates against the Approved Hand-back Work Schedule.]
-
-[Describe the visual coding for City tasks and the monthly baseline tracking workflow.]
+[Insert monthly schedule with clearly defined tasks, percent complete based on actual start and finish dates]
 
 ## 4204 Schedule Change Control and Approval Protocol
 
-Once Approved, due dates and/or major milestone dates must not be changed, unless Approved by the City. The Contractor must obtain Approval from the City for all changes to the Approved Hand-back Work Schedule. No revisions can be considered Approved without the City’s approval in writing as set forth in the Contract in RFP Appendix Section I, Terms and Conditions. Additional details and tasks may be added to the schedule at any time (i.e., as a refinement of work definition). 
+Once Approved, due dates and/or major milestone dates must not be changed, unless Approved by the City. The Contractor must obtain Approval from the City for all changes to the Approved Hand-back Work Schedule. No revisions can be considered Approved without the City’s approval in writing as set forth in the Contract in *RFP Appendix Section I, Terms and Conditions*. Additional details and tasks may be added to the schedule at any time (i.e., as a refinement of work definition). 
 
 [Outline the formal change request process for milestone or due date modifications.]
 
