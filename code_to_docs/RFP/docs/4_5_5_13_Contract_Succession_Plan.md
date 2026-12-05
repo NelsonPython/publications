@@ -19,8 +19,8 @@
 
 ---
 
-## 4192 Requirement Prior to Final Acceptance
-  [Requirement Prior to the City’s Final Acceptance of the RSE and System, The Contractor must develop and submit a Contract Succession Plan to the City for review and Approval The Contract Succession Plan must identify all activities the Contractor will execute at the end of the Contract, or should the Contract end prematurely, including transition of all activities and turnover of all City-owned materials and all City data associated with the Operation of the AEU. The Contract Succession Plan must define and describe the nature and extent of the transition services anticipated. The Contract Succession Plan must be Designed to sustain uninterrupted service and ensure a smooth handoff of all operational or business processes and procedures.]
+## 4192 Contract Succession
+This Contract Succession Plan identifies all activities to be executed at the end of the Contract, or upon premature termination of the Contract, including transition of all activities and turnover of all City-owned materials and all City data associated with the Operation of the AEU in order to sustain uninterrupted service and ensure a smooth handoff of all operational or business processes and procedures.
 
 ## Project Overview
 *   **Project Name:** [Insert Project Name/Title]
@@ -38,15 +38,23 @@
 
 
 ## 4193 Identification of Assets and Artifacts
-  [The Contract Succession Plan must identify all the System or RSE assets and artifacts the Contractor will turn over to the City, or a designated third party, including but not limited to transferring appropriate licenses, ICDs, interfaces, and processes with Third-Party Service Providers and third-party Software.]
+System or RSE assets and artifacts to be turned over the the City, or a designated third party, shall include, but not be limited to transferring appropriate licenses, ICDs, interfaces, and processes with Third-Party Service Providers and third-party Software.
 
 ### Scope of Work
-*   **In Scope:** [List specific deliverables, processes, or systems covered by the plan.]
-*   **Out of Scope:** [List specific elements intentionally excluded from this plan.]
-*   **Success Criteria:** [Define what constitutes successful completion of the planning and transition phase.]
+**In Scope:** 
+
+[List specific deliverables, processes, or systems covered by the plan.]
+
+**Out of Scope:** 
+
+[List specific elements intentionally excluded from this plan.]
+
+**Success Criteria:** 
+
+[Define what constitutes successful completion of the planning and transition phase.]
 
 ## 4194 Plan Detail Parity
-  [The Contract Succession Plan must incorporate all aspects of the contract succession, in a similar level of detail to the Transition and Data Migration plan described in Section 4.5.5.6 Transition and Data Migration Plan above.]
+The Contract Succession Plan shall incorporate all aspects of the contract succession, in a similar level of detail to the Transition and Data Migration plan described in Section 4.5.5.6 Transition and Data Migration Plan.
 
 ### Phase 1: Planning and Drafting
 *   **Deliverable:** Draft Contract Succession Plan.
@@ -64,5 +72,6 @@
 *   **Verification:** [How will the handover success be measured?]
 
 ## 4195 Plan Review and Update
-  [The Contractor must review and update the Contract Succession Plan, to include all System or RSE changes, and submit the updated Plan to the City for review and Approval at least annually during the Operations and Maintenance phase.]
-  
+The record of the Contractor reviews and updates to this Contract Succession Plan at the top of this page include all System or RSE changes submitted to the City for review and Approval at least annually during the Operations and Maintenance phase. 
+
+
