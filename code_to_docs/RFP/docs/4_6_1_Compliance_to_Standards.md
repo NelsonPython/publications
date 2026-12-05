@@ -27,6 +27,6 @@
 
 [The Contractor is responsible for acquiring and maintaining all required permits, plan reviews, and inspections.]
 
-## 4239 Producing required installation documentation and drawings
+## 4239 Installation documentation and drawings
 
 [The Contractor is responsible for producing all Documentation and drawings required to install and to adhere to the required installation standards, laws, ordinances, and/or codes.]
