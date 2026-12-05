@@ -19,51 +19,49 @@
 
 ---
 
-4.5.5.14 Roadside Equipment Hand-back Work Plan
-
-4196 RSE Hand-back Work Plan Submission
+## 4196 Schedule
 
 [Requirement Within thirty (30) Days after the Independent Engineer submits the final condition assessment report, the Contractor must develop and submit a RSE Hand-back Work Plan to the City for review and Approval.]
 
 [Team Input: Provide the approach, timeline, and responsible parties for developing and submitting the RSE Hand-back Work Plan within 30 days of the Independent Engineer's final condition assessment report.]
 
-4197 Performance Requirements Approach
+## 4197 Performance Requirements
 
 [The RSE Hand-back Work Plan must include the Contractor’s approach to ensure that all RSE meet the Performance Requirements at the time of hand-back to the City (see Section 5 Performance Measurement for more details).]
 
 [Team Input: Detail the methodology and verification steps to ensure all RSE meet Section 5 Performance Requirements upon hand-back.]
 
-4198 Minimum Plan Inclusions
+## 4198 Plan
 
 [The RSE Hand-back Work Plan must include, at minimum:]
 
-4198a Coverage of All RSE
+### 4198 a Coverage of All RSE
 
 [coverage of all RSE, without limitations;]
 
 [Team Input: Document the scope confirming 100% coverage of all RSE without limitations.]
 
-4198b Condition Assessment Results
+### 4198 b Condition Assessment Results
 
 [the results of the Independent Engineer’s condition assessments; and]
 
 [Team Input: Summarize or reference the integration of the Independent Engineer's condition assessment results.]
 
-4198c Updated RSE Asset Inventory
+### 4198 c Updated RSE Asset Inventory
 
 [a fully updated RSE Asset Inventory with information no older than the onset of the Independent Engineer’s final condition assessment report.]
 
 [Team Input: Provide details on the updated RSE Asset Inventory and confirm its data currency.]
 
-4199 Hand-back Work Schedule Provision
+## 4199 Hand-back Work Schedule Provision
 
 [As part of the RSE Hand-back Work Plan, the Contractor must provide and maintain a]
 
 [Team Input: Outline the governance and maintenance process for the Hand-back Work Schedule.]
 
-4200 Detailed Hand-back Work Schedule and Coordination
+## 4200 Detailed Hand-back Work Schedule and Coordination
 
-[detailed Hand-back Work Schedule that lists all hand-back Work activities, milestones, tasks and sub-tasks, phases, and sub-phases. Upon Approval of the Hand-back Work Schedule by the City, the schedule will become the Approved Hand-back Work Schedule. The Approved Hand-back Work Schedule must include coordination activities with all external parties who are involved in the execution of this Contract, including other government agencies, the City’s contractors, MTA ACE contractor, WIM system contractor, the existing System contractor, and other Third-Party Service Providers, and must clearly document all interfacing tasks.]
+[Work activities, milestones, tasks and sub-tasks, phases, and sub-phases. Upon Approval of the Hand-back Work Schedule by the City, the schedule will become the Approved Hand-back Work Schedule. The Approved Hand-back Work Schedule must include coordination activities with all external parties who are involved in the execution of this Contract, including other government agencies, the City’s contractors, MTA ACE contractor, WIM system contractor, the existing System contractor, and other Third-Party Service Providers, and must clearly document all interfacing tasks.]
 
 [Team Input: Provide the detailed Hand-back Work Schedule structure, milestones, and external coordination matrix (MTA ACE, WIM, existing System contractor, Third-Party Service Providers, and government agencies).]
 
