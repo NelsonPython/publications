@@ -6,7 +6,9 @@ Models such as the Ollama model `qwen2.5-coder:1.5b` have been designed to gener
 
 One may argue that software user guides are obsolete now that AI can write code and interactive AI chats that can guide developers with real-time feedback.  While this is true, in regulated environments where code can impact human safety, a software user guide may still be needed for audit and certification.  Even in non-regulated environments, software user guides may still be valuable for conveying best practices and coding standards.  
 
-This example demonstrates AI Prompt Engineering as part of the code-to-docs pipeline for the **[Agentic Job Search](overview_job_search_agentic.md)**.  Docs are processed locally by `qwen2.5-coder:1.5b` with this prompt:  
+This prompt is part of a code-to-docs pipeline for the **[Agentic Job Search](overview_job_search_agentic.md)** application.  The pipeline is very simple.  When a developer completes a Python script, AI reads the script and writes a user guide.  Both the new script and the user guide are stored in a local GitHub repo and pushed at the same time so pull request reviewers can check them.
+
+Here is the prompt given to the local Ollama model, `qwen2.5-coder:1.5b`  
 
 ```
     prompt = (
