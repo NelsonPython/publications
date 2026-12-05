@@ -6,6 +6,8 @@ Agency PIN: 84124MBTR648 | E-PIN: 84124P0012 | Release Date:  July 15, 2024
 
 After extracting text from *Request For Proposals For Operation And Maintenance Of The New York City Automated Traffic Enforcement Programs, Appendix F (PDF)*, a Technical Documentation AI Agent organized the first draft of these templates.
 
+### System Documentation
+
 - [4.5.5.1 Software Development Plan](docs/4_5_5_1_Software_Development_Plan.md)
 - [4.5.5.2 Ongoing Artificial Intelligence Assessment Plan](docs/4_5_5_2_Ongoing_Artificial_Intelligence_Assessment_Plan.md)
 - [4.5.5.3 Quality Plan](docs/4_5_5_3_Quality_Plan.md)
@@ -21,6 +23,7 @@ After extracting text from *Request For Proposals For Operation And Maintenance 
 - [4.5.5.13 Contract Succession Plan](docs/4_5_5_13_Contract_Succession_Plan.md)
 - [4.5.5.14 Roadside Equipment Hand-back Work Plan](docs/Roadside_Equipment_Hand-back_Work_Plan.md)
 
+### Manuals
 
 - [4.5.6 Manuals](docs/Manuals.md)
 - [4.5.6.1 General Requirements for Manuals](docs/General_Requirements_for_Manuals.md)
