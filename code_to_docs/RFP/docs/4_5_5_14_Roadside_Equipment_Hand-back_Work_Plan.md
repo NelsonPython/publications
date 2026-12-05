@@ -77,7 +77,7 @@ A fully updated RSE Asset Inventory with information no older than the onset of 
 
 ## 4204 Schedule Change Control and Approval Protocol
 
-[Once Approved, due dates and/or major milestone dates must not be changed, unless Approved by the City. The Contractor must obtain Approval from the City for all changes to the Approved Hand-back Work Schedule. No revisions can be considered Approved without the City’s approval in writing as set forth in the Contract in RFP Appendix Section I, Terms and Conditions. Additional details and tasks may be added to the schedule at any time (i.e., as a refinement of work definition). 4.5.6 Manuals 4.5.6.1 General Requirements for Manuals]
+Once Approved, due dates and/or major milestone dates must not be changed, unless Approved by the City. The Contractor must obtain Approval from the City for all changes to the Approved Hand-back Work Schedule. No revisions can be considered Approved without the City’s approval in writing as set forth in the Contract in RFP Appendix Section I, Terms and Conditions. Additional details and tasks may be added to the schedule at any time (i.e., as a refinement of work definition). 
 
 [Outline the formal change request process for milestone or due date modifications.]
 
