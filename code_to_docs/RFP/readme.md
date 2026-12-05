@@ -37,7 +37,7 @@ After extracting text from *Request For Proposals For Operation And Maintenance 
 
 ### Manuals
 
-[4.6 Installation Requirements](docs/4_6_Installation_Requirements.md)
+[4.6 Installation](docs/4_6_Installation_Requirements.md)
 
 [4.6.1 Compliance to Standards](docs/4_6_1_Compliance_to_Standards.md)
 
