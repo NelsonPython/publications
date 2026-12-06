@@ -8,7 +8,7 @@ Agency PIN: 84124MBTR648 | E-PIN: 84124P0012 | Release Date:  July 15, 2024
 
 *Request For Proposals For Operation And Maintenance Of The New York City Automated Traffic Enforcement Programs (PDF)* contains Appendix F with 35 pages of requirements for technical documentation to support regulatory compliance, software development, and ongoing maintenance of the Automated Traffic Enforcement Program.  One approach for delivering this documentation might be to copy existing documentation from a prior program and make the necessary updates.  It may be more efficient for a technical writer to draft templates and work with Subject Matter Experts to fill in the details.  Using a Technical Documentation AI Agent can speed up delivery and improve accuracy.  As a Proof of Concept, the AI Agent parsed the PDF file to get raw text, then removed page headers and footers and converted the text into a standardized JSON format.  For each document, AI evaluated and summarized section paragraphs into a short section title then copied the requirement.  These templates contain only publicly available data and are intended for demonstration purposes.  
 
-## Plans
+## 4.5.5 Plans
 
 [4.5.5 Plans](docs/4_5_5_Plans.md)
 
@@ -40,7 +40,7 @@ Agency PIN: 84124MBTR648 | E-PIN: 84124P0012 | Release Date:  July 15, 2024
 
 [4.5.5.14 Roadside Equipment Hand-back Work Plan](docs/4_5_5_14_Roadside_Equipment_Hand-back_Work_Plan.md)
 
-## Manuals
+## 4.5.6 Manuals
 
 [4.5.6.1 General Requirements for Manuals](docs/4_5_6_1_General_Requirements_for_Manuals.md)
 
@@ -56,11 +56,11 @@ Agency PIN: 84124MBTR648 | E-PIN: 84124P0012 | Release Date:  July 15, 2024
 
 [4.5.6.7 RSE Maintenance and Service Manual](docs/4_5_6_7_RSE_Maintenance_and_Service_Manual.md)
 
-## Third-Party Documentation
+## 4.5.7 Third-Party Documentation
 
 [4.5.7 Third-Party Documentation](docs/4_5_7_Third-Party_Documentation.md)
 
-## Installation
+## 4.6 Installation
 
 [4.6 Installation Requirements](docs/4_6_Installation_Requirements.md)
 
@@ -68,9 +68,7 @@ Agency PIN: 84124MBTR648 | E-PIN: 84124P0012 | Release Date:  July 15, 2024
 
 [4.6.2 Installation Checklist Review and Check-off](docs/4_6_2_Installation_Checklist_Review_and_Check-off.md)
 
-## Testing
-
-[4.7 Testing Requirements](docs/4_7_Testing_Requirements.md)
+## 4.7 Testing
 
 [4.7.1 General Requirements for Testing](docs/4_7_1_General_Requirements_for_Testing.md)
 
@@ -94,7 +92,7 @@ Agency PIN: 84124MBTR648 | E-PIN: 84124P0012 | Release Date:  July 15, 2024
 
 [4.7.12 RSE Acceptance Testing](docs/4_7_12_RSE_Acceptance_Testing.md)
 
-## Transition
+## 4.8 Transition
 
 [4.8.1 Transition](docs/4_8_1_Transition.md)
 
@@ -102,7 +100,7 @@ Agency PIN: 84124MBTR648 | E-PIN: 84124P0012 | Release Date:  July 15, 2024
 
 [4.8.3 Operational Mobilization and Preparations for Go-Live](docs/4_8_3_Operational_Mobilization_and_Preparations_for_Go-Live.md)
 
-## Training
+## 4.9 Training
 
 [4.9.1 General Training Requirements, Classes, and Materials](docs/4_9_1_General_Training_Requirements,_Classes,_and_Materials.md)
 
@@ -112,7 +110,7 @@ Agency PIN: 84124MBTR648 | E-PIN: 84124P0012 | Release Date:  July 15, 2024
 
 [4.9.4 Contractor’s Training Program](docs/4_9_4_Contractor’s_Training_Program.md)
 
-## Succession
+## 4.10 Succession
 [4.10 Succession](docs/4_10_Succession.md)
 
 [4.10.1 Final Roadside Equipment Condition Assessment](docs.4_10_1_Final_Roadside_Equipment_Condition_Assessment.md)
