@@ -31,7 +31,7 @@
 
 [The Contractor must perform all scheduling activities and make every attempt necessary to accommodate staff at the training sessions when scheduling conflicts arise.]
 
-## 4357 Contractor Training Responsibilities and City Space Provision
+## 4357 Training Space
 
 [The Contractor must provide training for City personnel. The City will be responsible for providing space for this training. The Contractor will be responsible for:]
 
@@ -39,11 +39,11 @@
 
 [setting up the training environment]
 
-### 4357.b Preparing workstations for software training
+### 4357.b Workstation Setup
 
 [loading workstations with all Software required for the training]
 
-### 4357.c Provisioning Connectivity for System Training Environments
+### 4357.c Connectivity
 
 [provisioning all required connectivity to the System or a portable, stand-alone training environment that represents the full functionality of the applicable System components]
 
@@ -51,6 +51,6 @@
 
 [verifying the Configuration of the workstations prior to each individual training course; and]
 
-### 4357.e Workstations: Provisioning Except City Provided
+### 4357.e Provisioning Workstations
 
 [provisioning all workstations, unless provided by the City]
