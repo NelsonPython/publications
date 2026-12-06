@@ -23,31 +23,31 @@
 
 [The Contractor must develop and submit a Quality Plan to the City for review and Approval within thirty (30) Days of the Notice to Proceed.]
 
-## 4140 Contractor's Comprehensive Quality Program Scope
+## 4140 Scope
 
 [The Quality Plan must detail the Contractor’s Quality program for both the Implementation Phase and the Operations and Maintenance Phase covering all RSE, the entire System, and the Project including all elements, components and Deliverables provided under this Contract and all areas of Contract performance including but not limited to: design, procurement, development, fabrication, processing, assembly, inspection, testing, maintenance, reporting, repair, packaging, shipping, storage, site preparation, installation and cleaning.]
 
-## 4141 Comprehensive Contractor Quality Program Description
+## 4141 Quality Program Description
 
 [The Quality Plan must describe the Contractor’s complete Quality program for all Work and each type of Work, respectively, including all procedures, processes, tools, means and methods, organization, training programs, personnel functions, and responsibilities.]
 
-## 4142 Contractor Plan for System Accuracy and Information Capture
+## 4142 System Verification
 
 [The Quality Plan must describe in detail the process the Contractor will follow to verify that the System is operating correctly and accurately capturing, collecting, processing, and reporting information about observed events.]
 
-## 4143 Quality Assurance Plan for Software Development
+## 4143 Quality Assurance for Software Development
 
 [The Quality Plan must describe in detail the Software development Quality Assurance process, procedures, methodology and approach. The Quality Assurance Plan must be integrated with the Software Development Plan, and address activities during both the Implementation Phase and the Operations and Maintenance Phase.]
 
-## 4144 Essential elements of a Quality Plan
+## 4144 Quality Plan
 
 [The Quality Plan must include, at minimum:]
 
-### 4144.a Quality Program Resources and Responsibilities Defined
+### 4144.a Quality Program Resources and Responsibilities
 
 [Quality program resources and responsibilities]
 
-### 4144.b Optimizing Quality Through Structured Management
+### 4144.b Quality Program Management
 
 [Quality program management and organizational structure]
 
@@ -55,7 +55,7 @@
 
 [Quality program review and verification processes]
 
-### 4144.d Contractor Approach to Nonconforming Work
+### 4144.d Stopping Work for Nonconformance
 
 [the Contractor’s approach to stopping Work that does not conform with the Quality standards of these Requirements]
 
@@ -67,15 +67,15 @@
 
 [Quality program reporting and metrics]
 
-### 4144.g Contractor Document Review Quality Process
+### 4144.g Document Review
 
 [the Contractor’s internal Quality program process for Document review cycles, including how the Contractor will review Documents prior to submission to the City for review and Approval; and]
 
-### 4144.h Contractor Quality Program Testing and Reporting Procedures
+### 4144.h Testing and Reporting Procedures
 
 [the Contractor’s internal Quality program testing process including how often the testing is conducted and how results and corrective actions are provided to the City]
 
-## 4145 Quality Plan Procedures and Methodology Requirements
+## 4145 Quality Plan Procedures
 
 [The Quality Plan must describe the Quality program’s procedures and methodology for the following, at minimum:]
 
@@ -111,10 +111,10 @@
 
 [Software Maintenance; and]
 
-### 4145.i Configuration Management: Controlling System State
+### 4145.i Configuration Management
 
 [Configuration management]
 
-## 4146 Technical Justification Diagrams for Quality Program
+## 4146 Diagrams and Illustrations
 
 [The Quality Plan must include any block diagrams, data flow diagrams, schematics, or any other graphic illustrations to provide clear and convincing justification of the technical adequacy of the Quality program’s approach to verify RSE and System compliance to the Conformed Scope of Work and Requirements Documents (CSWRD).]
