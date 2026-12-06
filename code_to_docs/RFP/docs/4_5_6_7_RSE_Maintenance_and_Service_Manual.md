@@ -27,7 +27,7 @@
 
 [The Contractor must develop a RSE Maintenance and Service Manual for use by the Contractor’s Maintenance personnel. The RSE Maintenance and Service Manual must be sufficiently detailed to be used for training and ongoing reference for all Maintenance responsibilities by the Contractor’s Maintenance personnel in all areas of RSE functions and Maintenance operations.]
 
-## 4228 RSE Maintenance Manual Structure Requirements
+## 4228 RSE Maintenance Manual Organization
 
 [The RSE Maintenance and Service Manual must be prepared as a single manual that is logical divided into sections covering the following elements, as applicable:]
 
@@ -39,7 +39,7 @@
 
 [theory of operation for the RSE that identifies and describes the elements of the RSE along with detailed descriptions of how the RSE controls those elements to achieve the desired results; The theory of operation must describe behaviors that are implemented in software, firmware, hardware logic, and/or any other elements that contribute to the dynamic behavior of the RSE. For the avoidance of doubt, the description should function as a description of purpose rather than a description of components, that is to say, how the system functions not how it was built]
 
-### 4228.c Safety precautions, hazards, and emergency procedures
+### 4228.c Safety Precautions and Emergency Procedures
 
 [any precautions, hazard identification, safety considerations and/or criteria, including any pertinent emergency procedures or personal protective equipment (PPE) requirements]
 
@@ -47,23 +47,23 @@
 
 [description of any safety issues and mitigations]
 
-### 4228.e Hazardous Energy Control and Lockout Procedures
+### 4228.e Procedures to Control Hazardous Energy
 
 [detailed procedures to control any hazardous energy, including any lockout/tagout (LOTO) practices and procedures to safeguard Maintenance personnel from hazardous energy releases]
 
-### 4228.f RSE Functionality Detailed Descriptions
+### 4228.f RSE Functions
 
 [detailed descriptions of RSE functions]
 
-### 4228.g Integrated System Circuits, Sensors, and Locations
+### 4228.g Integrated System Circuits
 
 [detailed description of sensors and locations, interlocks, and how integrated system circuits perform]
 
-### 4228.h Logic-bearing systems responding to RSE events
+### 4228.h System Logic Responses to RSE events
 
 [detailed description of how logic-bearing (e.g., readable, writeable, and/or programmable) hardware, firmware, and software or hard-wired system logic respond to RSE events and operation]
 
-### 4228.i Routine Checks and Inspection Requirements and Recommendations
+### 4228.i Routine Inspections
 
 [detailed description of all routine checks and inspections required or recommended]
 
