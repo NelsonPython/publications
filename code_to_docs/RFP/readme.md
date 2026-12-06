@@ -115,7 +115,7 @@ Agency PIN: 84124MBTR648 | E-PIN: 84124P0012 | Release Date:  July 15, 2024
 ## 4.10 Succession
 [4.10 Succession](docs/4_10_Succession.md)
 
-[4.10.1 Final Roadside Equipment Condition Assessment](docs.4_10_1_Final_Roadside_Equipment_Condition_Assessment.md)
+[4.10.1 Final Roadside Equipment Condition Assessment](docs/4_10_1_Final_Roadside_Equipment_Condition_Assessment.md)
 
 ## Tables
 
