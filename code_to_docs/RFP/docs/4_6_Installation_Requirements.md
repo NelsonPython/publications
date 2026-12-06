@@ -1,0 +1,324 @@
+# 4.6 Installation Requirements
+
+**Project Name:** Operation and Maintenance of NYC Automated Traffic Enforcement Programs  
+**Agency PIN:** 84124MBTR648 | **E-PIN:** 84124P0012  
+
+## Document Control
+
+### Revision History
+| Revision | Date | Description of Changes | Author / Prepared By |
+| :--- | :--- | :--- | :--- |
+| 0.1 | December 1, 2026 | Initial Draft | Cy Nelson |
+| [1.0] | [Insert Date] | Baseline Submission for City Review | [Insert Author Name] |
+
+### Approvals & Signatures
+| Role | Name | Title | Signature | Date |
+| :--- | :--- | :--- | :--- | :--- |
+| Contractor Project Manager | [Insert Name] | [Insert Title] | | [Insert Date] |
+| City Project Manager | [Insert Name] | [Insert Title] | | [Insert Date] |
+
+---
+
+## 4205 Accessible, Grammatically Correct Manuals Required
+
+[Manuals must provide information and data in a clearly accessible form including being provided in grammatically correct English.]
+
+## 4206 Precise Descriptions for Repeatable Results
+
+[Information descriptions and methods must be thorough and sufficiently detailed to provide consistent, repeatable results, examples must be given to allow a clear understanding of the written descriptions being conveyed.]
+
+## 4207 Contractor Required to Submit System User Manual
+
+[Prior to the City’s Final Acceptance of the RSE and System and along with the Training Plan, the Contractor must provide a System User Manual to the City for review and Approval.]
+
+## 4208 System User Manual: Operational Guide for City Staff
+
+[The System User Manual will be used by the City’s staff to understand, access, and operate the System, run reports, and perform all necessary job functions that require use of the System, excluding System monitoring and administration tasks covered in the System Administration Manual in Section 4.5.6.3 System Administrator Manual.]
+
+## 4209 Manual Structure and Functional Area Organization
+
+[The System User Manual must be prepared as a single manual that is logical divided into sections covering each functional area of the System.]
+
+## 4210 Detailed User Manual for City System Operations
+
+[The System User Manual must be sufficiently detailed to be used for training and ongoing reference for all operational responsibilities by the City’s staff in all areas of System functions and operations.]
+
+## 4211 Required components for system user manual
+
+[The System User Manual must include the step-by-step activities to, at minimum:]
+
+### 4211.a Utilize Every System Function
+
+[use each specific function of the System; and]
+
+### 4211.b Access and Deliver Ad-Hoc or Regular Reports
+
+[access or deliver ad-hoc or regularly scheduled reports]
+
+## 4212 System Manual Must Detail All AEU Elements
+
+[The System User Manual must include descriptions of all UIs, reports, and data fields using sample formats applicable to the AEU.]
+
+## 4213 Technical Manuals Require Detailed Graphic Illustrations
+
+[The System User Manual must include any flow diagrams, schematics, images that show the contents of the UI, or any other graphic illustrations necessary to illustrate the step-by-step instructions clearly.]
+
+## 4214 Contractor Must Submit System Administrator Manual
+
+[Prior to the City’s Final Acceptance of the RSE and System and along with the Training Plan, the Contractor must provide a System Administrator Manual to the City for review and Approval.]
+
+## 4215 System Manual for City Staff and Contractor
+
+[The System Administrator Manual will be used by the City’s staff and the Contractor’s Maintenance personnel to understand and manage the System.]
+
+## 4216 Minimum Requirements for System Administrator Manual
+
+[The System Administrator Manual must include, at minimum:]
+
+### 4216.a Operational monitoring of system programs and processes
+
+[description of the programs and processes that must be monitored to ensure the System is operational]
+
+### 4216.b Task and Process Completion Validation Procedures
+
+[procedures to validate that tasks, processes, and jobs have been completed successfully, including a detailed explanation of any errors or exceptions that may be encountered]
+
+### 4216.c Validation procedures for information transfer interfaces
+
+[procedures to validate the successful transfer and receipt of information for all Interfaces, including a detailed explanation of any errors or exceptions that may be encountered]
+
+### 4216.d Database Maintenance and Operational Scheduling
+
+[all database Maintenance activities required to keep the System operational, including the schedule for such activities]
+
+### 4216.e Data Warehouse Maintenance and Operation Schedule
+
+[all data warehouse Maintenance activities required to keep the System operational, including the schedule for such activities]
+
+### 4216.f Data Warehouse Access and Usage Procedures
+
+[detailed procedures to access and use the data warehouse]
+
+### 4216.g Using ad-hoc reporting tools to generate custom reports
+
+[detailed procedures to use the ad-hoc reporting tools to generate ad-hoc reports]
+
+### 4216.h System Security Access Controls and Data Integrity
+
+[descriptions of the security access Configurations, access privileges, controls, and processes to ensure System security and maintain data integrity]
+
+### 4216.i Modifying Security Configurations and Access Privileges
+
+[detailed procedures to modify security access Configurations or access privileges; and]
+
+### 4216.j Troubleshooting Guide: Error Codes and Solutions
+
+[a comprehensive list of error codes, their meaning, and potential associated problems, along with step-by-step activities to troubleshoot and correct the problem]
+
+## 4217 Contractor Must Submit Auditor Manual to City
+
+[Prior to the City’s Final Acceptance of the RSE and System and along with the Training Plan, the Contractor must provide an Auditor Manual to the City for review and Approval.]
+
+## 4218 Auditor Manual for City System Review
+
+[The Auditor Manual will be used by the City and its designated auditors’ staff and to understand and audit the System.]
+
+## 4219 Auditor Manual Structure: Logical Sections and Areas
+
+[The Auditor Manual must be prepared as a single manual that is logical divided into sections covering each functional area of the System.]
+
+## 4220 Auditor Manual Details Operational Audit Responsibilities
+
+[The Auditor Manual must be sufficiently detailed to be used for training and ongoing reference for all operational responsibilities by the City and its designated auditors’ staff in all areas of System and RSE audit functions and operations.]
+
+## 4221 Auditor Manual must describe all AEU formats
+
+[The Auditor Manual must include descriptions of all UI, reports, and data fields using sample formats applicable to the AEU.]
+
+## 4222 Auditor Manual Must Include Visual Illustrations
+
+[The Auditor Manual must include any flow diagrams, schematics, images that show the contents of the UI, or any other graphic illustrations necessary to illustrate the step-by-step instructions clearly.]
+
+## 4223 Contractor Manual Development and City Review Rights
+
+[The Contractor must develop a System Maintenance and Service manual for use by the Contractor’s Maintenance personnel. The Manual must cover all required Maintenance activities and procedures. The Contractor is not required to submit this Manual to the City for review and Approval; however, the City reserves the right to review the manual and provide comments or require revisions if the System is not in accordance with the Performance Requirements in Section 5 Performance Measurement.]
+
+## 4224 Contractor Must Submit RSE Operations Manual for Approval
+
+[Prior to the City’s Final Acceptance of First Site Installation and Integration Test (FSIIT), the Contractor must provide a RSE Operations Manual to the City for review and Approval.]
+
+## 4225 RSE Manual Structure and Sectioning Requirements
+
+[The RSE Operations Manual must be prepared as a single manual that is logical divided into sections covering the following elements, as applicable:]
+
+### 4225.a RSE Operating Modes: Complete System Descriptions
+
+[complete descriptions of the RSE in all operating modes]
+
+### 4225.b Operational Mode Procedures and Transition Requirements
+
+[detailed systematic, start-up, shut-down, and operating procedures for each mode of operation, including any requirements and/or restrictions in transitioning from each of the various modes of operation]
+
+### 4225.c RSE Operational Monitoring and Processes
+
+[description of the programs and processes that must be monitored to ensure the RSE is operational]
+
+### 4225.d RSE Reset Procedures After Faults or Contingencies
+
+[detailed procedures for resetting RSE after a fault or a RSE -initiated contingency response]
+
+### 4225.e Fault Descriptions and Reset Requirements
+
+[detailed descriptions of all reported or indicated faults (with the corresponding cause or causes) and any specific action required to resetting RSE prior to resuming operations]
+
+### 4225.f Safety Precautions, Hazard Identification, and Procedures
+
+[any precautions, hazard identification, safety considerations and/or criteria, including any pertinent emergency procedures; and]
+
+### 4225.g Detailed description of operating controls and displays
+
+[complete descriptions of the location, style, color, and function of all operating controls, indicators, and displays]
+
+## 4226 Contractor Must Submit Maintenance and Service Manual
+
+[Prior to the City’s Final Acceptance of First Site Installation and Integration Test (FSIIT), the Contractor must provide a RSE Maintenance and Service Manual to the City for review and Approval.]
+
+## 4227 RSE Maintenance and Service Manual Requirements
+
+[The Contractor must develop a RSE Maintenance and Service Manual for use by the Contractor’s Maintenance personnel. The RSE Maintenance and Service Manual must be sufficiently detailed to be used for training and ongoing reference for all Maintenance responsibilities by the Contractor’s Maintenance personnel in all areas of RSE functions and Maintenance operations.]
+
+## 4228 RSE Maintenance Manual Structure Requirements
+
+[The RSE Maintenance and Service Manual must be prepared as a single manual that is logical divided into sections covering the following elements, as applicable:]
+
+### 4228.a Overview of the RSE framework
+
+[description of the RSE including an overview]
+
+### 4228.b Theory of Operation: Function and Dynamic Behavior
+
+[theory of operation for the RSE that identifies and describes the elements of the RSE along with detailed descriptions of how the RSE controls those elements to achieve the desired results; The theory of operation must describe behaviors that are implemented in software, firmware, hardware logic, and/or any other elements that contribute to the dynamic behavior of the RSE. For the avoidance of doubt, the description should function as a description of purpose rather than a description of components, that is to say, how the system functions not how it was built]
+
+### 4228.c Safety precautions, hazards, and emergency procedures
+
+[any precautions, hazard identification, safety considerations and/or criteria, including any pertinent emergency procedures or personal protective equipment (PPE) requirements]
+
+### 4228.d Safety Issues and Mitigation Strategies
+
+[description of any safety issues and mitigations]
+
+### 4228.e Hazardous Energy Control and Lockout Procedures
+
+[detailed procedures to control any hazardous energy, including any lockout/tagout (LOTO) practices and procedures to safeguard Maintenance personnel from hazardous energy releases]
+
+### 4228.f RSE Functionality Detailed Descriptions
+
+[detailed descriptions of RSE functions]
+
+### 4228.g Integrated System Circuits, Sensors, and Locations
+
+[detailed description of sensors and locations, interlocks, and how integrated system circuits perform]
+
+### 4228.h Logic-bearing systems responding to RSE events
+
+[detailed description of how logic-bearing (e.g., readable, writeable, and/or programmable) hardware, firmware, and software or hard-wired system logic respond to RSE events and operation]
+
+### 4228.i Routine Checks and Inspection Requirements and Recommendations
+
+[detailed description of all routine checks and inspections required or recommended]
+
+### 4228.j RSE Operational Maintenance Schedule and Procedures
+
+[a comprehensive list of scheduled maintenance activities to keep the RSE operational, including the recommended schedule for such activities and detailed corrective maintenance procedures]
+
+### 4228.k Error Code Troubleshooting Guide and Solutions
+
+[a comprehensive list of error codes or messages, their meaning, and potential associated problems, along with step-by-step activities to troubleshoot and correct the problem, both temporary and permanent]
+
+### 4228.l Diagnostic codes, meaning, and repair procedures
+
+[a comprehensive list of diagnostic codes or messages, their meaning, and probable causes, along with step-by-step activities to correct the problem, both temporary and permanent]
+
+### 4228.m Detailed Guide to Alignment Procedures
+
+[detailed description of alignment procedures]
+
+### 4228.n Industrial lifting, rigging, and moving procedures
+
+[lifting, rigging, jacking, moving and related procedures, including any safety requirements]
+
+### 4228.o Detailed procedures for calibration and adjustment
+
+[detailed calibration, test and adjustment procedures, including location on RSE, tools required, detailed instructions, expected finished results and intervals]
+
+### 4228.p Firmware and software maintenance procedures and parameters
+
+[detailed firmware and software maintenance procedures, including any set up of parameters]
+
+### 4228.q Support Services for RSE Components and Parts
+
+[location and availability of support services for all major components, subassemblies, and parts of the RSE]
+
+### 4228.r Detailed assembly and disassembly instructions with diagrams
+
+[detailed assembly and disassembly procedures with the help of any diagrams, schematics, drawings, or images, including exploded view drawings]
+
+### 4228.s Safety and Special Care Component Controls List
+
+[list of special care parts, or other safety related components that must be controlled]
+
+### 4228.t Special tools and equipment for automotive repair
+
+[list of special tools (e.g. any tool that is non-standard in an automotive garage-type toolbox), test equipment or fixtures, calibration equipment or fixtures or ancillary support equipment necessary to troubleshoot and/or perform the general service requirements; and]
+
+### 4228.u Technical and component catalogue information requirement
+
+[all component catalogue cut sheets and technical information, any reduced copies must remain legible]
+
+## 4229 RSE Manual Requirements: Parameters and Set Points
+
+[The RSE Maintenance and Service Manual must include detailed description and procedures for all configurable parameters and set points within the RSE including, but not limited to:]
+
+### 4229.a Initial settings for configurable parameters
+
+[the initial and/or intended state setting for each configurable parameters and set points]
+
+### 4229.b Parameter Adjustment Criteria for System Life
+
+[detailed criteria or other processes for changing parameters and set points that are foreseen as requiring adjustment over the projected life and use of the RSE]
+
+### 4229.c Instructions for Uploading Configurable Controller Parameters
+
+[for controllers that have the ability to upload and download configurable parameters and set-points using an electronic file transfer method, detailed step-by- step instructions of how to upload the electronic configurable parameters and set- points files including a copy of the installed configurable parameters and set-points files; and]
+
+### 4229.d Documenting hardware and physical configurations
+
+[for hardware and physical configurations (e.g. cards, modules, boards, etc.) tuning and or set-points devices (e.g. dip switches, jumpers, trim potentiometers, etc.), clearly documented final installed configurations]
+
+## 4230 Explicitly Excluding Unused RSE Parameters and Features
+
+[When a standard parameters or feature that is available on the RSE is not used and or not required, the Contractor must explicitly state the exclusion in the RSE Maintenance and Service Manual (e.g. not used or not applicable).]
+
+## 4231 Contractor Must Supply Equipment Manuals and Instructions
+
+[As part of the RSE Maintenance and Service Manual, the Contractor must provide any applicable installation, operation, adjustment, and maintenance manuals, instruction sheets, and/or overhaul and repair manuals available from the Original Equipment Manufacturer for all purchased items and components.]
+
+## 4232 Contractor Documentation Management Requirements
+
+[The Contractor must provide and maintain all third-party Documentation in a standard and organized format, with appropriate labels, tabs, and cross-references in an Approved open format on a shared drive that one or more Authorized Users can access remotely.]
+
+## 4233 Electronic Documentation for Third-Party Assets
+
+[The Contractor must provide and maintain updated Documentation for third party provided Hardware, Equipment, and Software in an electronic version on a shared drive that one or more Authorized Users can access remotely.]
+
+## 4234 Marking Non-Applicable Documentation Clearly
+
+[The Contractor must neatly encircle and crosshatch any non-applicable portions of third- party Documentation to clearly indicate that these sections are not applicable.]
+
+## 4235 Contractor Installation Meeting and Progress Reporting
+
+[The Contractor must schedule, manage, facilitate, and attend regular installation meetings during the Implementation phase of the Project and report on the progress of the installation to the City.]
+
+## 4236 Contractor Obligation: Managing Installation Issues
+
+[The Contractor must ensure that all issues that arise during the installation activities are brought to the attention of the City and addressed or placed on an action item list and scheduled for prompt resolution.]

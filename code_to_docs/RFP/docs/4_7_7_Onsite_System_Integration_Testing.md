@@ -1,0 +1,806 @@
+# 4.7.7 Onsite System Integration Testing
+
+**Project Name:** Operation and Maintenance of NYC Automated Traffic Enforcement Programs  
+**Agency PIN:** 84124MBTR648 | **E-PIN:** 84124P0012  
+
+## Document Control
+
+### Revision History
+| Revision | Date | Description of Changes | Author / Prepared By |
+| :--- | :--- | :--- | :--- |
+| 0.1 | December 1, 2026 | Initial Draft | Cy Nelson |
+| [1.0] | [Insert Date] | Baseline Submission for City Review | [Insert Author Name] |
+
+### Approvals & Signatures
+| Role | Name | Title | Signature | Date |
+| :--- | :--- | :--- | :--- | :--- |
+| Contractor Project Manager | [Insert Name] | [Insert Title] | | [Insert Date] |
+| City Project Manager | [Insert Name] | [Insert Title] | | [Insert Date] |
+
+---
+
+## 4205 Accessible, Grammatically Correct Manuals Required
+
+[Manuals must provide information and data in a clearly accessible form including being provided in grammatically correct English.]
+
+## 4206 Precise Descriptions for Repeatable Results
+
+[Information descriptions and methods must be thorough and sufficiently detailed to provide consistent, repeatable results, examples must be given to allow a clear understanding of the written descriptions being conveyed.]
+
+## 4207 Contractor Required to Submit System User Manual
+
+[Prior to the City’s Final Acceptance of the RSE and System and along with the Training Plan, the Contractor must provide a System User Manual to the City for review and Approval.]
+
+## 4208 System User Manual: Operational Guide for City Staff
+
+[The System User Manual will be used by the City’s staff to understand, access, and operate the System, run reports, and perform all necessary job functions that require use of the System, excluding System monitoring and administration tasks covered in the System Administration Manual in Section 4.5.6.3 System Administrator Manual.]
+
+## 4209 Manual Structure and Functional Area Organization
+
+[The System User Manual must be prepared as a single manual that is logical divided into sections covering each functional area of the System.]
+
+## 4210 Detailed User Manual for City System Operations
+
+[The System User Manual must be sufficiently detailed to be used for training and ongoing reference for all operational responsibilities by the City’s staff in all areas of System functions and operations.]
+
+## 4211 Required components for system user manual
+
+[The System User Manual must include the step-by-step activities to, at minimum:]
+
+### 4211.a Utilize Every System Function
+
+[use each specific function of the System; and]
+
+### 4211.b Access and Deliver Ad-Hoc or Regular Reports
+
+[access or deliver ad-hoc or regularly scheduled reports]
+
+## 4212 System Manual Must Detail All AEU Elements
+
+[The System User Manual must include descriptions of all UIs, reports, and data fields using sample formats applicable to the AEU.]
+
+## 4213 Technical Manuals Require Detailed Graphic Illustrations
+
+[The System User Manual must include any flow diagrams, schematics, images that show the contents of the UI, or any other graphic illustrations necessary to illustrate the step-by-step instructions clearly.]
+
+## 4214 Contractor Must Submit System Administrator Manual
+
+[Prior to the City’s Final Acceptance of the RSE and System and along with the Training Plan, the Contractor must provide a System Administrator Manual to the City for review and Approval.]
+
+## 4215 System Manual for City Staff and Contractor
+
+[The System Administrator Manual will be used by the City’s staff and the Contractor’s Maintenance personnel to understand and manage the System.]
+
+## 4216 Minimum Requirements for System Administrator Manual
+
+[The System Administrator Manual must include, at minimum:]
+
+### 4216.a Operational monitoring of system programs and processes
+
+[description of the programs and processes that must be monitored to ensure the System is operational]
+
+### 4216.b Task and Process Completion Validation Procedures
+
+[procedures to validate that tasks, processes, and jobs have been completed successfully, including a detailed explanation of any errors or exceptions that may be encountered]
+
+### 4216.c Validation procedures for information transfer interfaces
+
+[procedures to validate the successful transfer and receipt of information for all Interfaces, including a detailed explanation of any errors or exceptions that may be encountered]
+
+### 4216.d Database Maintenance and Operational Scheduling
+
+[all database Maintenance activities required to keep the System operational, including the schedule for such activities]
+
+### 4216.e Data Warehouse Maintenance and Operation Schedule
+
+[all data warehouse Maintenance activities required to keep the System operational, including the schedule for such activities]
+
+### 4216.f Data Warehouse Access and Usage Procedures
+
+[detailed procedures to access and use the data warehouse]
+
+### 4216.g Using ad-hoc reporting tools to generate custom reports
+
+[detailed procedures to use the ad-hoc reporting tools to generate ad-hoc reports]
+
+### 4216.h System Security Access Controls and Data Integrity
+
+[descriptions of the security access Configurations, access privileges, controls, and processes to ensure System security and maintain data integrity]
+
+### 4216.i Modifying Security Configurations and Access Privileges
+
+[detailed procedures to modify security access Configurations or access privileges; and]
+
+### 4216.j Troubleshooting Guide: Error Codes and Solutions
+
+[a comprehensive list of error codes, their meaning, and potential associated problems, along with step-by-step activities to troubleshoot and correct the problem]
+
+## 4217 Contractor Must Submit Auditor Manual to City
+
+[Prior to the City’s Final Acceptance of the RSE and System and along with the Training Plan, the Contractor must provide an Auditor Manual to the City for review and Approval.]
+
+## 4218 Auditor Manual for City System Review
+
+[The Auditor Manual will be used by the City and its designated auditors’ staff and to understand and audit the System.]
+
+## 4219 Auditor Manual Structure: Logical Sections and Areas
+
+[The Auditor Manual must be prepared as a single manual that is logical divided into sections covering each functional area of the System.]
+
+## 4220 Auditor Manual Details Operational Audit Responsibilities
+
+[The Auditor Manual must be sufficiently detailed to be used for training and ongoing reference for all operational responsibilities by the City and its designated auditors’ staff in all areas of System and RSE audit functions and operations.]
+
+## 4221 Auditor Manual must describe all AEU formats
+
+[The Auditor Manual must include descriptions of all UI, reports, and data fields using sample formats applicable to the AEU.]
+
+## 4222 Auditor Manual Must Include Visual Illustrations
+
+[The Auditor Manual must include any flow diagrams, schematics, images that show the contents of the UI, or any other graphic illustrations necessary to illustrate the step-by-step instructions clearly.]
+
+## 4223 Contractor Manual Development and City Review Rights
+
+[The Contractor must develop a System Maintenance and Service manual for use by the Contractor’s Maintenance personnel. The Manual must cover all required Maintenance activities and procedures. The Contractor is not required to submit this Manual to the City for review and Approval; however, the City reserves the right to review the manual and provide comments or require revisions if the System is not in accordance with the Performance Requirements in Section 5 Performance Measurement.]
+
+## 4224 Contractor Must Submit RSE Operations Manual for Approval
+
+[Prior to the City’s Final Acceptance of First Site Installation and Integration Test (FSIIT), the Contractor must provide a RSE Operations Manual to the City for review and Approval.]
+
+## 4225 RSE Manual Structure and Sectioning Requirements
+
+[The RSE Operations Manual must be prepared as a single manual that is logical divided into sections covering the following elements, as applicable:]
+
+### 4225.a RSE Operating Modes: Complete System Descriptions
+
+[complete descriptions of the RSE in all operating modes]
+
+### 4225.b Operational Mode Procedures and Transition Requirements
+
+[detailed systematic, start-up, shut-down, and operating procedures for each mode of operation, including any requirements and/or restrictions in transitioning from each of the various modes of operation]
+
+### 4225.c RSE Operational Monitoring and Processes
+
+[description of the programs and processes that must be monitored to ensure the RSE is operational]
+
+### 4225.d RSE Reset Procedures After Faults or Contingencies
+
+[detailed procedures for resetting RSE after a fault or a RSE -initiated contingency response]
+
+### 4225.e Fault Descriptions and Reset Requirements
+
+[detailed descriptions of all reported or indicated faults (with the corresponding cause or causes) and any specific action required to resetting RSE prior to resuming operations]
+
+### 4225.f Safety Precautions, Hazard Identification, and Procedures
+
+[any precautions, hazard identification, safety considerations and/or criteria, including any pertinent emergency procedures; and]
+
+### 4225.g Detailed description of operating controls and displays
+
+[complete descriptions of the location, style, color, and function of all operating controls, indicators, and displays]
+
+## 4226 Contractor Must Submit Maintenance and Service Manual
+
+[Prior to the City’s Final Acceptance of First Site Installation and Integration Test (FSIIT), the Contractor must provide a RSE Maintenance and Service Manual to the City for review and Approval.]
+
+## 4227 RSE Maintenance and Service Manual Requirements
+
+[The Contractor must develop a RSE Maintenance and Service Manual for use by the Contractor’s Maintenance personnel. The RSE Maintenance and Service Manual must be sufficiently detailed to be used for training and ongoing reference for all Maintenance responsibilities by the Contractor’s Maintenance personnel in all areas of RSE functions and Maintenance operations.]
+
+## 4228 RSE Maintenance Manual Structure Requirements
+
+[The RSE Maintenance and Service Manual must be prepared as a single manual that is logical divided into sections covering the following elements, as applicable:]
+
+### 4228.a Overview of the RSE framework
+
+[description of the RSE including an overview]
+
+### 4228.b Theory of Operation: Function and Dynamic Behavior
+
+[theory of operation for the RSE that identifies and describes the elements of the RSE along with detailed descriptions of how the RSE controls those elements to achieve the desired results; The theory of operation must describe behaviors that are implemented in software, firmware, hardware logic, and/or any other elements that contribute to the dynamic behavior of the RSE. For the avoidance of doubt, the description should function as a description of purpose rather than a description of components, that is to say, how the system functions not how it was built]
+
+### 4228.c Safety precautions, hazards, and emergency procedures
+
+[any precautions, hazard identification, safety considerations and/or criteria, including any pertinent emergency procedures or personal protective equipment (PPE) requirements]
+
+### 4228.d Safety Issues and Mitigation Strategies
+
+[description of any safety issues and mitigations]
+
+### 4228.e Hazardous Energy Control and Lockout Procedures
+
+[detailed procedures to control any hazardous energy, including any lockout/tagout (LOTO) practices and procedures to safeguard Maintenance personnel from hazardous energy releases]
+
+### 4228.f RSE Functionality Detailed Descriptions
+
+[detailed descriptions of RSE functions]
+
+### 4228.g Integrated System Circuits, Sensors, and Locations
+
+[detailed description of sensors and locations, interlocks, and how integrated system circuits perform]
+
+### 4228.h Logic-bearing systems responding to RSE events
+
+[detailed description of how logic-bearing (e.g., readable, writeable, and/or programmable) hardware, firmware, and software or hard-wired system logic respond to RSE events and operation]
+
+### 4228.i Routine Checks and Inspection Requirements and Recommendations
+
+[detailed description of all routine checks and inspections required or recommended]
+
+### 4228.j RSE Operational Maintenance Schedule and Procedures
+
+[a comprehensive list of scheduled maintenance activities to keep the RSE operational, including the recommended schedule for such activities and detailed corrective maintenance procedures]
+
+### 4228.k Error Code Troubleshooting Guide and Solutions
+
+[a comprehensive list of error codes or messages, their meaning, and potential associated problems, along with step-by-step activities to troubleshoot and correct the problem, both temporary and permanent]
+
+### 4228.l Diagnostic codes, meaning, and repair procedures
+
+[a comprehensive list of diagnostic codes or messages, their meaning, and probable causes, along with step-by-step activities to correct the problem, both temporary and permanent]
+
+### 4228.m Detailed Guide to Alignment Procedures
+
+[detailed description of alignment procedures]
+
+### 4228.n Industrial lifting, rigging, and moving procedures
+
+[lifting, rigging, jacking, moving and related procedures, including any safety requirements]
+
+### 4228.o Detailed procedures for calibration and adjustment
+
+[detailed calibration, test and adjustment procedures, including location on RSE, tools required, detailed instructions, expected finished results and intervals]
+
+### 4228.p Firmware and software maintenance procedures and parameters
+
+[detailed firmware and software maintenance procedures, including any set up of parameters]
+
+### 4228.q Support Services for RSE Components and Parts
+
+[location and availability of support services for all major components, subassemblies, and parts of the RSE]
+
+### 4228.r Detailed assembly and disassembly instructions with diagrams
+
+[detailed assembly and disassembly procedures with the help of any diagrams, schematics, drawings, or images, including exploded view drawings]
+
+### 4228.s Safety and Special Care Component Controls List
+
+[list of special care parts, or other safety related components that must be controlled]
+
+### 4228.t Special tools and equipment for automotive repair
+
+[list of special tools (e.g. any tool that is non-standard in an automotive garage-type toolbox), test equipment or fixtures, calibration equipment or fixtures or ancillary support equipment necessary to troubleshoot and/or perform the general service requirements; and]
+
+### 4228.u Technical and component catalogue information requirement
+
+[all component catalogue cut sheets and technical information, any reduced copies must remain legible]
+
+## 4229 RSE Manual Requirements: Parameters and Set Points
+
+[The RSE Maintenance and Service Manual must include detailed description and procedures for all configurable parameters and set points within the RSE including, but not limited to:]
+
+### 4229.a Initial settings for configurable parameters
+
+[the initial and/or intended state setting for each configurable parameters and set points]
+
+### 4229.b Parameter Adjustment Criteria for System Life
+
+[detailed criteria or other processes for changing parameters and set points that are foreseen as requiring adjustment over the projected life and use of the RSE]
+
+### 4229.c Instructions for Uploading Configurable Controller Parameters
+
+[for controllers that have the ability to upload and download configurable parameters and set-points using an electronic file transfer method, detailed step-by- step instructions of how to upload the electronic configurable parameters and set- points files including a copy of the installed configurable parameters and set-points files; and]
+
+### 4229.d Documenting hardware and physical configurations
+
+[for hardware and physical configurations (e.g. cards, modules, boards, etc.) tuning and or set-points devices (e.g. dip switches, jumpers, trim potentiometers, etc.), clearly documented final installed configurations]
+
+## 4230 Explicitly Excluding Unused RSE Parameters and Features
+
+[When a standard parameters or feature that is available on the RSE is not used and or not required, the Contractor must explicitly state the exclusion in the RSE Maintenance and Service Manual (e.g. not used or not applicable).]
+
+## 4231 Contractor Must Supply Equipment Manuals and Instructions
+
+[As part of the RSE Maintenance and Service Manual, the Contractor must provide any applicable installation, operation, adjustment, and maintenance manuals, instruction sheets, and/or overhaul and repair manuals available from the Original Equipment Manufacturer for all purchased items and components.]
+
+## 4232 Contractor Documentation Management Requirements
+
+[The Contractor must provide and maintain all third-party Documentation in a standard and organized format, with appropriate labels, tabs, and cross-references in an Approved open format on a shared drive that one or more Authorized Users can access remotely.]
+
+## 4233 Electronic Documentation for Third-Party Assets
+
+[The Contractor must provide and maintain updated Documentation for third party provided Hardware, Equipment, and Software in an electronic version on a shared drive that one or more Authorized Users can access remotely.]
+
+## 4234 Marking Non-Applicable Documentation Clearly
+
+[The Contractor must neatly encircle and crosshatch any non-applicable portions of third- party Documentation to clearly indicate that these sections are not applicable.]
+
+## 4235 Contractor Installation Meeting and Progress Reporting
+
+[The Contractor must schedule, manage, facilitate, and attend regular installation meetings during the Implementation phase of the Project and report on the progress of the installation to the City.]
+
+## 4236 Contractor Obligation: Managing Installation Issues
+
+[The Contractor must ensure that all issues that arise during the installation activities are brought to the attention of the City and addressed or placed on an action item list and scheduled for prompt resolution.]
+
+## 4237 Contractor Adherence to All Regulatory Standards
+
+[The Contractor is responsible for adherence to all applicable local, state, and federal standards, laws, ordinances, and/or codes in its installation, including but not limited to building, electrical, safety, environmental, and installation.]
+
+## 4238 Contractor Responsible for Permits and Inspections
+
+[The Contractor is responsible for acquiring and maintaining all required permits, plan reviews, and inspections.]
+
+## 4239 Contractor's Duty to Provide Installation Documentation
+
+[The Contractor is responsible for producing all Documentation and drawings required to install and to adhere to the required installation standards, laws, ordinances, and/or codes.]
+
+## 4240 Installation Checklist Requirements for Project System
+
+[The Contractor must develop an installation checklist that tracks the progress and completion of all installation activities for the System. The checklist must detail those items required to complete the installation process for all Hardware, Software, Equipment, and Interfaces and communications provided as part of the Project, including terminations and connections.]
+
+## 4241 Installation Checklist: Identifying and Correcting Discrepancies
+
+[After the installation activities are completed, including checkout and inspection, the completed installation checklist must identify all discrepancies, deficiencies, and exceptions. The Contractor will be responsible for correcting all discrepancies and deficiencies.]
+
+## 4242 Final Inspection and City Witness Requirement
+
+[The Contractor must conduct a final inspection of all installations and certify the installation. The City must have the right to witness the Contractor’s inspection.]
+
+## 4243 City Reserves Inspection Rights and Corrective Action
+
+[Without relieving the Contractor of any of its responsibilities under the Project Contract and the Conformed Scope of Work and Requirements Documents (CSWRD), the City reserves the right to perform any inspection, verification, or testing to verify the installation. Without limitation, and at the City’s sole discretion, the City may perform independent inspection of all installations. The Contractor will be responsible for correcting all discrepancies and deficiencies identified by the City.]
+
+## 4244 Installation Checklist Approval Required for Payment
+
+[Upon the completion of all installation activities, the Contractor must provide to the City for review and Approval a copy of the installation checklist, signed and certified by the Contractor, attesting to the completeness of the installation. Such completion and Approval are a condition for payment of milestones related to installation.]
+
+[This section provides a high-level overview of the testing Plans required for the Project. The testing will be conducted in various phases and stages, as detailed below, to systematically and thoroughly validate System and RSE integrity, reliability, functionality, and compliance to the Conformed Scope of Work and Requirements Documents (CSWRD). The Contractor must define Demonstration, Testing, and Commissioning Plans for the System and all RSE introduced at any time throughout the Contract Term. No RSE may be installed without a defined Plan and the Contractor’s execution of said Plan. The Contractor must provide the City clear and convincing justification, through a process of design, field verification, and documentation, that the System and RSE meets the requirements of the Conformed Scope of Work and Requirements Documents (CSWRD). The first City-witnessed System testing will be a demonstration that the developed System is on a path to meet the Requirements. Upon completing the demonstration, the Contractor will demonstrate to the City that all functional elements of the System meet the Requirements (“System Component Testing”), all Interfaces meet the Requirements (“System Interface Testing”), and all Interfaces and functional elements of the System are full integrated (“Software Integration Testing”). Once the City Approves, the Contractor may install the Hardware, Equipment, and Software in accordance with the Approved Project Implementation Schedule. When the Contractor completes the installation activities at the System’s primary production and Disaster Recovery environments, the Contractor will demonstrate to the City that all Interfaces and functional elements of the System meet the Requirements (“Onsite System Integration Testing”) and the System is installed and completely operational, including the successful completion of the Approved Transition and Data Migration Plan (“Onsite System Installation and Commissioning Testing”). Regarding testing of the RSE functionality, the City is requiring RSE that has been operating in a production capacity at a similarly sized facility for at least one year, and the City believes it has no unique or unusual RSE requirements. As such, the City is willing to waive traditional Factory Acceptance Testing. In place of a traditional Factory Acceptance Testing, the City requires the Contractor to perform a First Site Installation and Integration Test (FSIIT) at the City-selected enforcement zone which will be the first to be transitioned to the Contractor’s RSE. The System must be installed in its final primary production environment must have completed Onsite System Integration Testing and ready prior to the start of the FSIIT. Upon completing the FSIIT, the City will approve the Contractor to install the remaining RSE. The proper installation and operation of each will be validated during each enforcement zone’s respective Site Installation and Commissioning Test (SICT), which is anticipated to be a subset of the FSIIT. For the first enforcement zone the FSIIT will last 60 consecutive days. For the remainder of the enforcement zones, SICT will last 14 days. Upon completing the Onsite System Installation and Commissioning Testing, the City will Approve the Contractor to Go-Live for the primary production System environment and begin the System Acceptance Testing. During System Acceptance Testing, the Contractor will demonstrate to the City that the System functions in the primary production System environment over a period of sixty (60) consecutive Days in accordance with all functionalities, availability, accuracy, and performance Requirements. If any anomalies or defects with a high severity are discovered during the System Acceptance Testing, the System Acceptance Testing must be restarted.]
+
+## 4245 Contractor Demonstrates Compliance Through Testing
+
+[The Contractor must conduct a series of tests, described in the Approved Master Test Plan, to clearly and convincingly demonstrate that:]
+
+### 4245.a System and RSE meet Conformed Scope Requirements
+
+[the System and RSE can meet all Requirements in the Conformed Scope of Work and Requirements Documents (CSWRD) (“functional testing”]
+
+### 4245.b System and RSE Meets Commissioning Requirements
+
+[The installed System and RSE satisfies all Requirements in the Conformed Scope of Work and Requirements Documents (CSWRD) (“commissioning”]
+
+## 4246 Contractor Testing Strategy Requirements
+
+[The Contractor’s testing strategy must include:]
+
+### 4246.a Pre-functional testing for equipment and system readiness
+
+[pre-functional testing to validate individual equipment or component readiness to work in conjunction with the associated system as a whole; and]
+
+### 4246.b Testing Equipment Performance Against Design Specifications
+
+[functional performance testing to evaluate equipment or component performance under operating conditions for compliance with the Approved Detailed Design Document(s) and the Conformed Scope of Work and Requirements Documents (CSWRD]
+
+## 4247 Contractor Testing Augments OEM Startup Procedures
+
+[The Contractor’s pre-functional testing strategy must augment original equipment manufacturer start-up checklists. Completion and Approval of the pre-functional testing should allow the Contractor to ensure that the overall installation reflects the original equipment manufacturer’s installation requirements, the Approved Detailed Design Document(s), the Conformed Scope of Work and Requirements Documents (CSWRD).]
+
+## 4248 Dynamic Testing Procedures for Contractor Performance
+
+[The Contractor’s functional performance testing strategy must present dynamic testing procedures for equipment and systems under any credible combination of operating conditions.]
+
+## 4249 City retains discretion over test plan merging
+
+[Based on the Contractor’s Approved Software Development Plan and Approved Master Test Plan, the City may Approve combining some of the tests described; however, the City is under no obligation to do so.]
+
+## 4250 Testing Plan Revisions Required During Implementation Phase
+
+[The City anticipates that as Design and development activities take place, testing strategies and plans may change and require revisions. As such, throughout the Implementation Phase, the Contractor must revise the Master Test Plan and Test Plans and provide these updated Plans to the City for review and Approval. In this way, the Master Test Plan will represent a record of all testing performed during the Implementation Phase.]
+
+## 4251 Contractor Must Provide All Test Requirements
+
+[The Contractor must provide all necessary Hardware, Equipment, Software, connectivity, and human resources required to conduct all tests.]
+
+## 4252 Software and System Performance Monitoring Requirements
+
+[During testing, the Contractor must employ automated testing Software and System application performance and response monitoring tools. The City expects that these will be the same applications and tools incorporated into the PMMS during the Operations and Maintenance Phase.]
+
+## 4253 Defect Tracking System Requirements for Contractors
+
+[The Contractor must provide a browser-based, best-in-class, and commercially available defect tracking system, that is continuously viewable by Authorized Users, to document and track all defects, issues, clarifications, or deviations from the Detailed Design Document(s) and Requirements identified as part of testing, and any subsequent actions taken to correct those defects, including but not limited to:]
+
+### 4253.a Prioritizing and categorizing technical defects
+
+[categorizing and prioritizing defects]
+
+### 4253.b Defect tracking: date and time logging
+
+[logging the date and time the defect was reported]
+
+### 4253.c Name of the Defect Reporter
+
+[the name of the individual who reported the defect]
+
+### 4253.d Description of erroneous system behavior
+
+[description of the erroneous behavior]
+
+### 4253.e Defect Reproduction Details and Instructions
+
+[details on how to reproduce the defect]
+
+### 4253.f Developers who worked on the defect
+
+[the developers who worked on the defect]
+
+### 4253.g Defect life-cycle tracking and management
+
+[defect life-cycle tracking; and]
+
+### 4253.h Defect Status Reporting and Analysis
+
+[reporting on the status of all defects]
+
+## 4254 Contractor's Defect Handling Approach in Test Plan
+
+[The Master Test Plan must include the Contractor’s approach to handling issues or defects discovered from the tests in accordance with the defect priority ratings shown in Table F - 9, at the end of this section.]
+
+## 4255 Required Stakeholder Participation in Testing and Review
+
+[Throughout testing, the Contractor should expect and must facilitate the participation of the City, the Roadside Equipment Contractors, and any required Third-Party Service Providers, in all applicable meetings, testing, and test plan reviews.]
+
+## 4256 Contractor Role in Roadside Equipment Testing
+
+[The Contractor must participate in the testing of the Roadside Equipment Contractors provided functionality and to work with the respective contractor to incorporate these elements into the overall test plan and procedures.]
+
+## 4257 City Oversight of Testing and Compliance
+
+[The City must be invited to attend, participate, and witness each test. The Contractor must make all information and results of the test available to the City during the test to ensure strict compliance with the Conformed Scope of Work and Requirements Documents (CSWRD).]
+
+## 4258 Updating Project Documents After Each Test
+
+[After each test and prior to the subsequent test, the Contractor must update the Requirements Traceability Matrix, the Detailed Design Document(s), and/or Business Rules Document, as required based on the results of the test.]
+
+## 4259 Pre-test contractor approval verification checklist
+
+[Prior to the start of any test, the Contractor must verify that the City has Approved, at minimum:]
+
+### 4259.a Pre-Test Requirements and Defect Resolution
+
+[all tests required to be completed before starting the test, including successful resolution of all outstanding issues and defects]
+
+### 4259.b Test procedures and parts assessment
+
+[test procedures for each part of the test; and]
+
+### 4259.c Test Schedule and Detailed Timing
+
+[the detailed schedule for the test]
+
+## 4260 Contractor Pre-Test Verification Requirements
+
+[Prior to the start of any test, the Contractor must verify, at minimum:]
+
+### 4260.a Entry Criteria Met
+
+[all entry criteria are satisfied]
+
+### 4260.b Testing environment ready for deployment
+
+[the testing environment is ready for the test; and]
+
+### 4260.c Preliminary test results delivered to the City
+
+[a preliminary test was conducted, and the results were provided to the City]
+
+## 4261 Test Report Submission and Approval Requirement
+
+[After the completion of each test, the Contractor must submit a Test Report that documents the results of the test to the City for review and Approval.]
+
+## 4262 Required Contents of the Test Report
+
+[The Test Report must include, at minimum:]
+
+### 4262.a Test Data Evaluation and Analysis
+
+[the test data]
+
+### 4262.b Test results for each part
+
+[the results for each part of the test]
+
+### 4262.c Repeated testing and quality assurance procedures
+
+[a detailed description of any tests that had to be performed again to successfully complete each test]
+
+### 4262.d Test Defects, Issues, and Corrective Actions Report
+
+[a list of any issues or defects discovered from the test, including any corrective action taken to address each item]
+
+### 4262.e Contractor's Interpretation of Test Results
+
+[the Contractor’s interpretation of the test results]
+
+### 4262.f City Comments During or After Testing
+
+[comments provided by the City during or after testing]
+
+### 4262.g Contractor Comments Providing Test Results Context
+
+[comments from the Contractor that provide important context for the results of the test; and]
+
+### 4262.h Contractor's Follow-up Notes and Action Items
+
+[notes from the Contractor for any pending follow-up actions]
+
+## 4263 Categorizing Defects by Priority Ratings
+
+[The Test Report must categorize each issue or defect discovered from the test in accordance with the defect priority ratings shown Table F - 9, at the end of this section.]
+
+## 4264 Contractor Must Re-Test Until Approved
+
+[If any issues or defects were discovered during the test, the Contractor must perform the full test again, and submit an updated a Test Report that documents the results of the re- test to the City for review and Approval. The City will not consider a test complete until all issues, defects, or other “punch-list” items are resolved, and the results clearly and convincingly demonstrate the test was successful.]
+
+## 4265 City Mandated Testing Sequence Order
+
+[The City expects that testing will occur in the following order, or as otherwise Approved by the City’s in the Master Test Plan:]
+
+### 4265.a Exemplifying a demonstration
+
+[demonstration]
+
+### 4265.b Testing System Components
+
+[System component testing]
+
+### 4265.c System Interface Testing Evaluation
+
+[System Interface testing]
+
+### 4265.d Software integration testing evaluation
+
+[Software integration testing]
+
+### 4265.e Onsite System Integration Testing
+
+[onsite System integration testing]
+
+### 4265.f Onsite Installation and Commissioning Testing Services
+
+[onsite installation and commissioning testing]
+
+### 4265.g Data Migration and Transition Testing
+
+[transition and data migration testing]
+
+### 4265.h Site Installation and Integration Testing
+
+[First Site Installation and Integration Test (FSIIT]
+
+### 4265.i Site Installation and Commissioning Testing
+
+[Site Installation and Commissioning Test (SCIT); and]
+
+### 4265.j System Acceptance Testing Protocol
+
+[System Acceptance testing]
+
+## 4266 Contractor Demonstrates System Progress to Meet Design
+
+[The Contractor must conduct a demonstration at a location Approved the City. This demonstration must validate that the developed System is on a path to meet the Approved Detailed Design Document(s) and the Conformed Scope of Work and Requirements Documents (CSWRD).]
+
+## 4267 Demonstrating all system functional components
+
+[The demonstration must include, at minimum, all functional components of the System using a combination of existing, production software, Software that has been developed or Configured for the Project, and demonstration (“mock-ups”) of Software that will be developed.]
+
+## 4268 Contractor System Component Testing Location Requirements
+
+[The Contractor must conduct System component testing at a location Approved the City.]
+
+## 4269 Two-Part System Component Testing Procedure
+
+[The Contractor may conduct the System component testing in two parts, as Approved by the City in the Approved Test Plan. The first System component test must test a minimum of at least seventy-five percent (75%) of the System components. The second System component test must include the remaining System components.]
+
+## 4270 System Testing Requirements for Conformance and Compliance
+
+[The System component testing must include testing of all functional elements of the System for conformance with the Conformed Scope of Work and Requirements Documents (CSWRD), the Approved Detailed Design Document(s), and the Approved Business Rules.]
+
+## 4271 System Component Testing: Module-Level Verification
+
+[The System component testing must include testing each module of the System, at minimum:]
+
+### 4271.a Compliance with Security and Work Requirements
+
+[for compliance with security specifications, standards, policies, laws, requirements of the Conformed Scope of Work and Requirements Documents (CSWRD]
+
+### 4271.b Compliance with Role-Based Access Controls
+
+[for compliance with the Approved role-based access controls]
+
+### 4271.c Configuration Changes and Settings Management
+
+[for Configuration changes]
+
+### 4271.d Browser Compatibility and UI Validation
+
+[for compatibility with browser navigation and UI validation; and]
+
+### 4271.e Integrating Errors and Failures with PMMS
+
+[for integration with the PMMS for all errors, exceptions, and failures]
+
+## 4272 System Component Testing Data Requirements
+
+[The System component testing must use actual data generated by the City’s existing systems to the largest extent possible. If using existing data is impractical, the Contractor may use simulated data as Approved by the City in the Approved Test Plan.]
+
+## 4273 System Component Testing Validation and Reconciliation
+
+[The System component testing must validate the test activities using System reports, as applicable. Reports that are expected to reconcile to one another must be validated together.]
+
+## 4274 Contractor Must Conduct System Interface Testing
+
+[The Contractor must conduct System Interface testing at a location Approved the City.]
+
+## 4275 Interface Testing Conformance to Scope and Requirements
+
+[The System Interface testing must include testing of all Interfaces for conformance with the Conformed Scope of Work and Requirements Documents (CSWRD), the Approved Detailed Design Document(s), and the Approved Business Rules.]
+
+## 4276 System Interface Testing Requirements
+
+[The System Interface testing must include testing each Interface, at minimum:]
+
+### 4276.a Compliance with Security and Operational Requirements
+
+[for compliance with security specifications, standards, policies, laws, requirements of the Conformed Scope of Work and Requirements Documents (CSWRD]
+
+### 4276.a Configuration Change Management
+
+[for Configuration changes]
+
+### 4276.b Notifications to Authorized Users via PMMS
+
+[for notifications to Authorized Users via the PMMS; and]
+
+### 4276.c PMMS Integration for Error and Failure Reporting
+
+[for integration with the PMMS for all errors, exceptions, and failures]
+
+## 4277 Pre-System Interface Documentation Requirements and Conformity
+
+[Before System Interface testing, the Contractor must provide all Interface Control Document(s) required to confirm that both sides of the interface conform with the Conformed Scope of Work and Requirements Documents (CSWRD), the Approved Detailed Design Document(s), and the Approved Business Rules.]
+
+## 4278 System Interface Testing: Live or Simulated
+
+[During System Interface testing, the Contractor must interface to test environment systems provided by the City, the MTA ACE contractor, the WIM System contractor, or Third-Party Service Providers, if available. In the event any of the City, the Roadside Equipment Contractors, or Third-Party Service Providers test environment systems are not available, the Contractor must use simulated Interfaces and data to validate the data exchange.]
+
+## 4279 System Testing Data Requirements and Procedures
+
+[The System component testing must use actual data generated by the City’s existing systems to the largest extent possible. If using existing data is impractical, the Contractor may use simulated data as Approved by the City in the Approved Test Plan.]
+
+## 4280 System Component Testing Report Validation
+
+[The System component testing must validate the test activities using System reports, as applicable. Reports that are expected to reconcile to one another must be validated together.]
+
+## 4281 City-Approved Location for System Testing
+
+[The Contractor must conduct System integration testing at a location Approved the City.]
+
+## 4282 System Integration Testing Requirements and Scope
+
+[The System integration testing must include testing, at minimum:]
+
+### 4282.a Fully Integrated System Interfaces and Functionality
+
+[all Interfaces and functional elements of the System are full integrated; and]
+
+### 4282.b Cybersecurity Standards, Policies, and Testing Requirements
+
+[all cyber security specifications, standards, policies, laws, requirements vulnerability testing]
+
+## 4283 System Stress Testing Beyond Operational Limits
+
+[The System integration testing must include stress testing the System beyond normal anticipated operational limits, at minimum, for:]
+
+### 4283.a Authorized User Access and Activity Log
+
+[Authorized User access and activity]
+
+### 4283.b Respondent Access and Activity Analysis
+
+[Respondent access and activity; and]
+
+### 4283.c Event Processing Observed and Monitored
+
+[observed event processing]
+
+## 4284 Testing duration must demonstrate all time-dependent processes
+
+[The System integration testing must run over a long enough period of time to clearly and convincingly demonstrate all time-dependent processes, as Approved by the City in the Approved Test Plan.]
+
+## 4285 Simulated Testing for System Integration Validation
+
+[During System integration testing, the Contractor must interface to test environment systems provided by the City, the MTA ACE contractor, the WIM System contractor, or Third- Party Service Providers, if available. In the event any of the City, the Roadside Equipment Contractors, or Third-Party Service Providers test environment systems are not available, the Contractor must use simulated Interfaces and data to validate the data exchange.]
+
+## 4286 System Integration Testing Requires Real City Data
+
+[The System integration testing must use actual data generated by the City’s existing systems.]
+
+## 4287 Validating System Reports and Test Activities
+
+[The System component testing must validate the test activities using System reports, as applicable. Reports that are expected to reconcile to one another must be validated together.]
+
+## 4288 Required Onsite System Integration Testing Cycles
+
+[The Contractor must conduct onsite System integration testing at the System’s primary production and Disaster Recovery environments. The City may require multiple onsite System integration testing cycles depending on defects found and their severity.]
+
+## 4289 System Integration Testing Requirements and Scope
+
+[The onsite System integration testing must include testing all Interfaces and functional elements of the System in accordance with the Approved System integration Test Plan demonstrating conformance with the Conformed Scope of Work and Requirements Documents (CSWRD), the Approved Detailed Design Document(s), and the Approved Business Rules.]
+
+## 4290 Contractor must compress logical days during system testing
+
+[The Contractor must provide the capability to compress logical Days as required to accommodate process escalation and observed event aging during the onsite System integration testing.]
+
+## 4291 Sustained System Performance Testing Requirements
+
+[The onsite System integration testing must run over a long enough period of time to clearly and convincingly demonstrate sustained System performance during normal Operations, as Approved by the City in the Approved Test Plan.]
+
+## 4292 Onsite System Integration Testing Requirements
+
+[The onsite System integration testing must include testing, at minimum:]
+
+### 4292.a Production System Disaster Recovery Testing
+
+[Disaster Recovery environment failover and recovery to the primary production System environment testing]
+
+### 4292.b PMMS comprehensive configuration and testing
+
+[comprehensive testing of the PMMS, including Configuration and setup]
+
+### 4292.c Data Archiving and Purging Process Testing
+
+[data archiving and purging process testing; and]
+
+### 4292.d Third-Party Penetration Testing and Vulnerability Assessment
+
+[penetration, vulnerability, and exploitation tests by a City Approved scanning Third- Party Service Provider]
+
+## 4293 System Integration and Load Testing Requirements
+
+[The onsite System integration testing must include load testing the System at normal anticipated operational limits, at minimum, for:]
+
+### 4293.a Authorized User Access and Activity Log
+
+[Authorized User access and activity]
+
+### 4293.b Respondent Access and Activity Tracking
+
+[Respondent access and activity; and]
+
+### 4293.c Observing Event Processing Operations
+
+[observed event processing]
+
+## 4294 Stress testing limits beyond anticipated operational capacity
+
+[The onsite System integration testing must include stress testing the System beyond normal anticipated operational limits, at minimum, for:]
+
+### 4294.a Authorized User Access and Activity Log
+
+[Authorized User access and activity; and]
+
+### 4294.b Respondent access and activity analysis
+
+[Respondent access and activity]
+
+## 4295 System Integration Test Validation Requirements
+
+[The System integration testing must validate the test activities using System reports, as applicable. Reports that are expected to reconcile to one another must be validated together.]
+
+## 4296 Simulating System Interfaces When Live Environments Are Unavailable
+
+[During System integration testing, the Contractor must interface to test environment systems provided by the City, the MTA ACE contractor, the WIM System contractor, or Third- Party Service Providers, if available. In the event any of the City, the MTA ACE contractor, the WIM System contractor, or Third-Party Service Providers test environment systems are not available, the Contractor must use simulated Interfaces and data to validate the data exchange.]
+
+## 4297 System Integration Testing Requires Real-Time Data
+
+[The System integration testing must use actual data generated in real time, as if in the real intended primary production System environment by the City’s existing systems.]
