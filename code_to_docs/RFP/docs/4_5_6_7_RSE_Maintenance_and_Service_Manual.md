@@ -67,71 +67,71 @@
 
 [detailed description of all routine checks and inspections required or recommended]
 
-### 4228.j RSE Operational Maintenance Schedule and Procedures
+### 4228.j Maintenance Schedule
 
 [a comprehensive list of scheduled maintenance activities to keep the RSE operational, including the recommended schedule for such activities and detailed corrective maintenance procedures]
 
-### 4228.k Error Code Troubleshooting Guide and Solutions
+### 4228.k Error Codes
 
 [a comprehensive list of error codes or messages, their meaning, and potential associated problems, along with step-by-step activities to troubleshoot and correct the problem, both temporary and permanent]
 
-### 4228.l Diagnostic codes, meaning, and repair procedures
+### 4228.l Diagnostic Codes
 
 [a comprehensive list of diagnostic codes or messages, their meaning, and probable causes, along with step-by-step activities to correct the problem, both temporary and permanent]
 
-### 4228.m Detailed Guide to Alignment Procedures
+### 4228.m Alignment Procedures
 
 [detailed description of alignment procedures]
 
-### 4228.n Industrial lifting, rigging, and moving procedures
+### 4228.n Procedures for Lifting, Rigging, or Otherwise Moving Equipment
 
 [lifting, rigging, jacking, moving and related procedures, including any safety requirements]
 
-### 4228.o Detailed procedures for calibration and adjustment
+### 4228.o Calibration Procedures
 
 [detailed calibration, test and adjustment procedures, including location on RSE, tools required, detailed instructions, expected finished results and intervals]
 
-### 4228.p Firmware and software maintenance procedures and parameters
+### 4228.p Firmware and Software Maintenance Procedures
 
 [detailed firmware and software maintenance procedures, including any set up of parameters]
 
-### 4228.q Support Services for RSE Components and Parts
+### 4228.q Support Services
 
 [location and availability of support services for all major components, subassemblies, and parts of the RSE]
 
-### 4228.r Detailed assembly and disassembly instructions with diagrams
+### 4228.r Detailed Assembly and Disassembly Instructions
 
 [detailed assembly and disassembly procedures with the help of any diagrams, schematics, drawings, or images, including exploded view drawings]
 
-### 4228.s Safety and Special Care Component Controls List
+### 4228.s Special Care Parts and Safety-Related Component Controls
 
 [list of special care parts, or other safety related components that must be controlled]
 
-### 4228.t Special tools and equipment for automotive repair
+### 4228.t Special Tools
 
 [list of special tools (e.g. any tool that is non-standard in an automotive garage-type toolbox), test equipment or fixtures, calibration equipment or fixtures or ancillary support equipment necessary to troubleshoot and/or perform the general service requirements; and]
 
-### 4228.u Technical and component catalogue information requirement
+### 4228.u Component Catalogue Cut Sheets
 
 [all component catalogue cut sheets and technical information, any reduced copies must remain legible]
 
-## 4229 RSE Manual Requirements: Parameters and Set Points
+## 4229 Parameters and Set Points
 
 [The RSE Maintenance and Service Manual must include detailed description and procedures for all configurable parameters and set points within the RSE including, but not limited to:]
 
-### 4229.a Initial settings for configurable parameters
+### 4229.a Initial Settings for Configurable Parameters
 
 [the initial and/or intended state setting for each configurable parameters and set points]
 
-### 4229.b Parameter Adjustment Criteria for System Life
+### 4229.b Parameter Adjustment Criteria
 
 [detailed criteria or other processes for changing parameters and set points that are foreseen as requiring adjustment over the projected life and use of the RSE]
 
-### 4229.c Instructions for Uploading Configurable Controller Parameters
+### 4229.c Uploading Configurable Controller Parameters
 
 [for controllers that have the ability to upload and download configurable parameters and set-points using an electronic file transfer method, detailed step-by- step instructions of how to upload the electronic configurable parameters and set- points files including a copy of the installed configurable parameters and set-points files; and]
 
-### 4229.d Documenting hardware and physical configurations
+### 4229.d Hardware and Physical Configurations
 
 [for hardware and physical configurations (e.g. cards, modules, boards, etc.) tuning and or set-points devices (e.g. dip switches, jumpers, trim potentiometers, etc.), clearly documented final installed configurations]
 
@@ -139,6 +139,6 @@
 
 [When a standard parameters or feature that is available on the RSE is not used and or not required, the Contractor must explicitly state the exclusion in the RSE Maintenance and Service Manual (e.g. not used or not applicable).]
 
-## 4231 Contractor Must Supply Equipment Manuals and Instructions
+## 4231 Equipment Manuals
 
 [As part of the RSE Maintenance and Service Manual, the Contractor must provide any applicable installation, operation, adjustment, and maintenance manuals, instruction sheets, and/or overhaul and repair manuals available from the Original Equipment Manufacturer for all purchased items and components.]
