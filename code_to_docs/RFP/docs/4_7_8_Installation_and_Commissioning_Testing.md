@@ -19,6 +19,10 @@
 
 ---
 
+## Overview
+
+Data Migration Testing and Validation will be accomplished over two distinct steps, an initial data migration and a final migration of data. The initial data migration is meant to identify any anomalies, inconsistencies, or other problems with the adequacy of the data migration and test procedures. The initial data migration will be performed using a full snapshot of the existing system data. Once initial data migration testing has been successfully performed and Approved by the City, the final migration of data to migrate all remaining current and historical data from the existing AEU system to the new System not captured using the full snapshot of the existing system data.
+
 ## 4298 Installation and Commissioning Testing Requirements
 
 [The Contractor must conduct installation and Commissioning testing at the System’s primary production and Disaster Recovery environments.]
