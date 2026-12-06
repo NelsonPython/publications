@@ -23,15 +23,15 @@
 
 [Prior to the City’s Final Acceptance of the RSE and System and along with the Training Plan, the Contractor must provide an Auditor Manual to the City for review and Approval.]
 
-## 4218 Auditor Manual for City System Review
+## 4218 Auditor Manual Overview
 
 [The Auditor Manual will be used by the City and its designated auditors’ staff and to understand and audit the System.]
 
-## 4219 Auditor Manual Structure: Logical Sections and Areas
+## 4219 Auditor Manual Organization
 
 [The Auditor Manual must be prepared as a single manual that is logical divided into sections covering each functional area of the System.]
 
-## 4220 Auditor Manual Details Operational Audit Responsibilities
+## 4220 Auditor Manual 
 
 [The Auditor Manual must be sufficiently detailed to be used for training and ongoing reference for all operational responsibilities by the City and its designated auditors’ staff in all areas of System and RSE audit functions and operations.]
 
