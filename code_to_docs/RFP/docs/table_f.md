@@ -1,4 +1,4 @@
-# Table F-9 Defect priority ratings and their definitions
+# Table F-9:  Defect priority ratings and their definitions
 
 | Defect Rating | Description |
 | :--- | :--- |
