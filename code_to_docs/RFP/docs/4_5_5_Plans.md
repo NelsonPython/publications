@@ -19,4 +19,4 @@
 
 ---
 
-[The Contractor will develop and submit the Plans listed below to the City for review and Approval. The City will review, and Approve all Plans submitted under the Contract.]
+The Contractor will develop and submit the Plans listed below to the City for review and Approval. The City will review, and Approve all Plans submitted under the Contract.
