@@ -19,11 +19,7 @@
 
 ---
 
-The Contractor will develop and submit the Plans listed below to the City for review and Approval. The City will review, and Approve all Plans submitted under the Contract.
-
 ## Plans
-
-[4.5.5 Plans](docs/4_5_5_Plans.md)
 
 [4.5.5.1 Software Development Plan](docs/4_5_5_1_Software_Development_Plan.md)
 
