@@ -42,8 +42,6 @@ Agency PIN: 84124MBTR648 | E-PIN: 84124P0012 | Release Date:  July 15, 2024
 
 ## Manuals
 
-[4.5.6 Manuals](docs/4_5_6_Manuals.md)
-
 [4.5.6.1 General Requirements for Manuals](docs/4_5_6_1_General_Requirements_for_Manuals.md)
 
 [4.5.6.2 System User Manual](docs/4_5_6_2_System_User_Manual.md)
