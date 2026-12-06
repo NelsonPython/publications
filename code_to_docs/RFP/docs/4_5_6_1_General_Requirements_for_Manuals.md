@@ -23,17 +23,17 @@
 
 [Manuals must provide information and data in a clearly accessible form including being provided in grammatically correct English.]
 
-[4.5.6.2 System User Manual](docs/4_5_6_2_System_User_Manual.md)
+[4.5.6.2 System User Manual](4_5_6_2_System_User_Manual.md)
 
-[4.5.6.3 System Administrator Manual](docs/4_5_6_3_System_Administrator_Manual.md)
+[4.5.6.3 System Administrator Manual](4_5_6_3_System_Administrator_Manual.md)
 
-[4.5.6.4 Auditor Manual](docs/4_5_6_4_Auditor_Manual.md)
+[4.5.6.4 Auditor Manual](4_5_6_4_Auditor_Manual.md)
 
-[4.5.6.5 System Maintenance and Service Manual](docs/4_5_6_5_System_Maintenance_and_Service_Manual.md)
+[4.5.6.5 System Maintenance and Service Manual](4_5_6_5_System_Maintenance_and_Service_Manual.md)
 
-[4.5.6.6 RSE Operations Manual](docs/4_5_6_6_RSE_Operations_Manual.md)
+[4.5.6.6 RSE Operations Manual](4_5_6_6_RSE_Operations_Manual.md)
 
-[4.5.6.7 RSE Maintenance and Service Manual](docs/4_5_6_7_RSE_Maintenance_and_Service_Manual.md)
+[4.5.6.7 RSE Maintenance and Service Manual](4_5_6_7_RSE_Maintenance_and_Service_Manual.md)
 
 ## 4206 Precise Descriptions for Repeatable Results
 
