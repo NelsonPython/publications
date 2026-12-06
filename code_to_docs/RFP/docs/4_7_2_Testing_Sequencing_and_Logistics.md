@@ -93,7 +93,7 @@
 
 ## 4263 Categorizing Defects by Priority Ratings
 
-[The Test Report must categorize each issue or defect discovered from the test in accordance with the defect priority ratings shown [Table F - 9](table_9.md), at the end of this section.]
+[The Test Report must categorize each issue or defect discovered from the test in accordance with the defect priority ratings shown [Table F - 9](table_f.md), at the end of this section.]
 
 ## 4264 Contractor Must Re-Test Until Approved
 
