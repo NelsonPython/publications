@@ -117,5 +117,8 @@ Agency PIN: 84124MBTR648 | E-PIN: 84124P0012 | Release Date:  July 15, 2024
 
 ## Tables
 
+[Glossary](docs/glossary.md)
+
 [Table F Defect Categories](docs/table_f.md)
+
 
