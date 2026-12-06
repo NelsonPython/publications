@@ -19,11 +19,11 @@
 
 ---
 
-## 4226 Contractor Must Submit Maintenance and Service Manual
+## 4226 Maintenance and Service Manual Submission and Approval
 
 [Prior to the City’s Final Acceptance of First Site Installation and Integration Test (FSIIT), the Contractor must provide a RSE Maintenance and Service Manual to the City for review and Approval.]
 
-## 4227 RSE Maintenance and Service Manual Requirements
+## 4227 RSE Maintenance and Service Manual Overview
 
 [The Contractor must develop a RSE Maintenance and Service Manual for use by the Contractor’s Maintenance personnel. The RSE Maintenance and Service Manual must be sufficiently detailed to be used for training and ongoing reference for all Maintenance responsibilities by the Contractor’s Maintenance personnel in all areas of RSE functions and Maintenance operations.]
 
