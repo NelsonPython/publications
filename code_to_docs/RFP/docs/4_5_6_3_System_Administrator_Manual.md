@@ -19,79 +19,35 @@
 
 ---
 
-## 4205 Accessible, Grammatically Correct Manuals Required
-
-[Manuals must provide information and data in a clearly accessible form including being provided in grammatically correct English.]
-
-## 4206 Precise Descriptions for Repeatable Results
-
-[Information descriptions and methods must be thorough and sufficiently detailed to provide consistent, repeatable results, examples must be given to allow a clear understanding of the written descriptions being conveyed.]
-
-## 4207 Contractor Required to Submit System User Manual
-
-[Prior to the City’s Final Acceptance of the RSE and System and along with the Training Plan, the Contractor must provide a System User Manual to the City for review and Approval.]
-
-## 4208 System User Manual: Operational Guide for City Staff
-
-[The System User Manual will be used by the City’s staff to understand, access, and operate the System, run reports, and perform all necessary job functions that require use of the System, excluding System monitoring and administration tasks covered in the System Administration Manual in Section 4.5.6.3 System Administrator Manual.]
-
-## 4209 Manual Structure and Functional Area Organization
-
-[The System User Manual must be prepared as a single manual that is logical divided into sections covering each functional area of the System.]
-
-## 4210 Detailed User Manual for City System Operations
-
-[The System User Manual must be sufficiently detailed to be used for training and ongoing reference for all operational responsibilities by the City’s staff in all areas of System functions and operations.]
-
-## 4211 Required components for system user manual
-
-[The System User Manual must include the step-by-step activities to, at minimum:]
-
-### 4211.a Utilize Every System Function
-
-[use each specific function of the System; and]
-
-### 4211.b Access and Deliver Ad-Hoc or Regular Reports
-
-[access or deliver ad-hoc or regularly scheduled reports]
-
-## 4212 System Manual Must Detail All AEU Elements
-
-[The System User Manual must include descriptions of all UIs, reports, and data fields using sample formats applicable to the AEU.]
-
-## 4213 Technical Manuals Require Detailed Graphic Illustrations
-
-[The System User Manual must include any flow diagrams, schematics, images that show the contents of the UI, or any other graphic illustrations necessary to illustrate the step-by-step instructions clearly.]
-
-## 4214 Contractor Must Submit System Administrator Manual
+## 4214 System Administrator Manual Submission and Approval
 
 [Prior to the City’s Final Acceptance of the RSE and System and along with the Training Plan, the Contractor must provide a System Administrator Manual to the City for review and Approval.]
 
-## 4215 System Manual for City Staff and Contractor
+## 4215 System Manual Overview
 
 [The System Administrator Manual will be used by the City’s staff and the Contractor’s Maintenance personnel to understand and manage the System.]
 
-## 4216 Minimum Requirements for System Administrator Manual
+## 4216 System Administrator Manual
 
 [The System Administrator Manual must include, at minimum:]
 
-### 4216.a Operational monitoring of system programs and processes
+### 4216.a System Programs and Processes
 
 [description of the programs and processes that must be monitored to ensure the System is operational]
 
-### 4216.b Task and Process Completion Validation Procedures
+### 4216.b Validation Procedures:  Task and Process Completion 
 
 [procedures to validate that tasks, processes, and jobs have been completed successfully, including a detailed explanation of any errors or exceptions that may be encountered]
 
-### 4216.c Validation procedures for information transfer interfaces
+### 4216.c Validation Procedures:  Information Transfer 
 
 [procedures to validate the successful transfer and receipt of information for all Interfaces, including a detailed explanation of any errors or exceptions that may be encountered]
 
-### 4216.d Database Maintenance and Operational Scheduling
+### 4216.d Database Maintenance
 
 [all database Maintenance activities required to keep the System operational, including the schedule for such activities]
 
-### 4216.e Data Warehouse Maintenance and Operation Schedule
+### 4216.e Data Warehouse Maintenance
 
 [all data warehouse Maintenance activities required to keep the System operational, including the schedule for such activities]
 
@@ -99,11 +55,11 @@
 
 [detailed procedures to access and use the data warehouse]
 
-### 4216.g Using ad-hoc reporting tools to generate custom reports
+### 4216.g Ad-hoc Reporting Procedures
 
 [detailed procedures to use the ad-hoc reporting tools to generate ad-hoc reports]
 
-### 4216.h System Security Access Controls and Data Integrity
+### 4216.h System Security Access Controls and Data Integrity Controls
 
 [descriptions of the security access Configurations, access privileges, controls, and processes to ensure System security and maintain data integrity]
 
