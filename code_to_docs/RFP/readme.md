@@ -82,7 +82,7 @@ Agency PIN: 84124MBTR648 | E-PIN: 84124P0012 | Release Date:  July 15, 2024
 
 [4.7.6 System Integration Testing](docs/4_7_6_System_Integration_Testing.md)
 
-[4.7.7 Ongoing System Integration Testing](4_7_7_Ongoing_System_Integration_Testing.md)
+[4.7.7 Onsite System Integration Testing](4_7_7_Onsite_System_Integration_Testing.md)
 
 [4.7.8 Installation and Commissioning Testing](docs/4_7_8_Installation_and_Commissioning_Testing.md)
 
