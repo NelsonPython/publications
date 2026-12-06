@@ -31,14 +31,14 @@
 
 [The Auditor Manual must be prepared as a single manual that is logical divided into sections covering each functional area of the System.]
 
-## 4220 Auditor Manual 
+## 4220 Multi-Purposed Reference 
 
 [The Auditor Manual must be sufficiently detailed to be used for training and ongoing reference for all operational responsibilities by the City and its designated auditors’ staff in all areas of System and RSE audit functions and operations.]
 
-## 4221 Auditor Manual must describe all AEU formats
+## 4221 Auditor Manual
 
 [The Auditor Manual must include descriptions of all UI, reports, and data fields using sample formats applicable to the AEU.]
 
-## 4222 Auditor Manual Must Include Visual Illustrations
+## 4222 Diagrams and Illustrations
 
 [The Auditor Manual must include any flow diagrams, schematics, images that show the contents of the UI, or any other graphic illustrations necessary to illustrate the step-by-step instructions clearly.]
