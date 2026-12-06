@@ -95,11 +95,11 @@
 
 [purpose, scope, location, and duration of the test]
 
-### 4159.c Linking Test Designators to Requirements
+### 4159.c Requirement to Test Case Traceability Matrix
 
 [reference designator that matches the Requirement(s) the test addresses]
 
-### 4159.d Reference Designator Matching Use Cases
+### 4159.d Use Case to Test Case Traceability Matrix
 
 [reference designator that matches the use case(s) the test addresses]
 
@@ -107,11 +107,11 @@
 
 [all test preparation activities]
 
-### 4159.f Data Set Creation and Replication Methodology
+### 4159.f Test Data Set Creation and Replication
 
 [detailed description for how data sets for the test will be created, with enough information that the City could replicate the data set]
 
-### 4159.g Software Testing Automation Tools Assessment
+### 4159.g Software Testing Automation Tools
 
 [any Software test automated tools used for the test, if applicable]
 
@@ -119,26 +119,26 @@
 
 [list of all necessary Hardware, Equipment, or Software to conduct the test]
 
-### 4159.i Necessary personnel listing for city operations
+### 4159.i Necessary personnel
 
 [list of all necessary personnel, including City personnel]
 
-### 4159.j Comprehensive Test Activity Schedule
+### 4159.j Test Activity Schedule
 
 [a detailed schedule for the test including any activities, milestones, tasks, and sub- tasks]
 
-### 4159.k Testing status meeting schedule and requirements
+### 4159.k Testing status updates
 
 [schedule of any periodic status meetings required in the course of testing, if applicable]
 
-### 4159.l Measuring Test Success: Essential Metrics and Data
+### 4159.l Essential Metrics and Data
 
 [test success measures; and]
 
-### 4159.m Planned Test Reporting Procedures
+### 4159.m Test Reporting Procedures
 
 [planned test reporting]
 
-## 4160 Integrating Tasks into the Project Implementation Schedule
+## 4160 Project Implementation Schedule Updates for Testing
 
 [Along with each Test Plan, the Contractor must incorporate and update any activities, milestones, tasks, and sub-tasks into the Approved Project Implementation Schedule.]
