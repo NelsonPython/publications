@@ -19,7 +19,7 @@
 
 ---
 
-## 4205 Accessible, Grammatically Correct Manuals Required
+## 4205 Manuals
 
 [Manuals must provide information and data in a clearly accessible form including being provided in grammatically correct English.]
 
