@@ -93,29 +93,29 @@
 
 ## 4263 Categorizing Defects by Priority Ratings
 
-[The Test Report must categorize each issue or defect discovered from the test in accordance with the defect priority ratings shown [Table F - 9](table_f.md), at the end of this section.]
+[The Test Report must categorize each issue or defect discovered from the test in accordance with the defect priority ratings shown [Table F-9: Defect priority ratings and their definitions](table_f.md), at the end of this section.]
 
-## 4264 Contractor Must Re-Test Until Approved
+## 4264 Re-Testing
 
 [If any issues or defects were discovered during the test, the Contractor must perform the full test again, and submit an updated a Test Report that documents the results of the re- test to the City for review and Approval. The City will not consider a test complete until all issues, defects, or other “punch-list” items are resolved, and the results clearly and convincingly demonstrate the test was successful.]
 
-## 4265 City Mandated Testing Sequence Order
+## 4265 Testing Sequence Order
 
 [The City expects that testing will occur in the following order, or as otherwise Approved by the City’s in the Master Test Plan:]
 
-### 4265.a Exemplifying a demonstration
+### 4265.a Demonstration
 
 [demonstration]
 
-### 4265.b Testing System Components
+### 4265.b System Components Testing
 
 [System component testing]
 
-### 4265.c System Interface Testing Evaluation
+### 4265.c System Interface Testing
 
 [System Interface testing]
 
-### 4265.d Software integration testing evaluation
+### 4265.d Software Integration Testing
 
 [Software integration testing]
 
@@ -123,22 +123,22 @@
 
 [onsite System integration testing]
 
-### 4265.f Onsite Installation and Commissioning Testing Services
+### 4265.f Onsite Installation and Commissioning Testing
 
 [onsite installation and commissioning testing]
 
-### 4265.g Data Migration and Transition Testing
+### 4265.g  Transition and Data Migration Testing
 
 [transition and data migration testing]
 
-### 4265.h Site Installation and Integration Testing
+### 4265.h First Site Installation and Integration Testing (FSITT)
 
 [First Site Installation and Integration Test (FSIIT]
 
-### 4265.i Site Installation and Commissioning Testing
+### 4265.i Site Installation and Commissioning Testing (SCIT)
 
 [Site Installation and Commissioning Test (SCIT); and]
 
-### 4265.j System Acceptance Testing Protocol
+### 4265.j System Acceptance Testing
 
 [System Acceptance testing]
