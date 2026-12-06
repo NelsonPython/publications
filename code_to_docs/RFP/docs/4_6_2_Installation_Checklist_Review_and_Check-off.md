@@ -35,6 +35,6 @@
 
 [Without relieving the Contractor of any of its responsibilities under the Project Contract and the Conformed Scope of Work and Requirements Documents (CSWRD), the City reserves the right to perform any inspection, verification, or testing to verify the installation. Without limitation, and at the City’s sole discretion, the City may perform independent inspection of all installations. The Contractor will be responsible for correcting all discrepancies and deficiencies identified by the City.]
 
-## 4244 Installation Checklist Submission and Approval
+## 4244 Final Installation Checklist Submission and Approval
 
 [Upon the completion of all installation activities, the Contractor must provide to the City for review and Approval a copy of the installation checklist, signed and certified by the Contractor, attesting to the completeness of the installation. Such completion and Approval are a condition for payment of milestones related to installation.]
