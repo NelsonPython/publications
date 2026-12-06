@@ -22,19 +22,19 @@
 
 [The Contractor must develop and submit a Safety Plan to the City for review and Approval within thirty (30) Days of the Notice to Proceed.]
 
-## 4148 Contractor Safety Plan Requirements and Responsibilities
+## 4148 Ensuring Public Safety
 
 [The Safety Plan must describe the Contractor’s comprehensive approach to ensuring the safety of the public, Contractor’s personnel, and City personnel during the Implementation Phase and Operations and Maintenance phase in accordance with all applicable laws and safety standards. The Contractor is always responsible for the safety of all its personnel.]
 
-## 4149 Compliance Requirements for Safety Plans
+## 4149 Compliance Requirements
 
 [The Safety Plan must describe how the Contractor’s personnel will comply with all applicable laws, rules, regulations, and authorities having jurisdiction, including OSHA, NECA, FHWA.]
 
-## 4150 Contractor Safety Training Plan Requirements
+## 4150 Safety Training Plan
 
 [The Safety Plan must describe the Contractor’s approach to training all its personnel on the necessary Safety practices and procedures prior to beginning any Work.]
 
-## 4151 Minimum requirements for safety plans
+## 4151 Safety Plan
 
 [The Safety Plan must, at minimum:]
 
@@ -42,7 +42,7 @@
 
 [ensure the safety of all its personnel and maintain the safety required and provide safety equipment and procedures for the protection of its personnel, City personnel, and the public throughout the Work area(s]
 
-### 4151.b Equipment Maintenance Compliance and Safety Standards
+### 4151.b Equipment Maintenance and Safety Standards
 
 [ensure that all equipment used must be maintained in a safe and efficient manner in accordance with all Laws, safety organizations, regulations, and guidelines pertaining to the Work]
 
@@ -62,14 +62,14 @@
 
 [ensure adequate precautions are taken to avoid high voltage catenary wires]
 
-### 4151.g Contractor Safety Procedures and Compliance Details
+### 4151.g Safety Procedures
 
 [describe in detail, all Contractor procedures for ensuring safety; and]
 
-### 4151.h Compliance and Regulation Requirements for Work Performed
+### 4151.h Regulations
 
 [reference all applicable Federal, State, and Local Codes and Regulations, including any OSHA, ANSI, NFA, and any other codes or regulations applicable to the work being performed]
 
-## 4152 Contractor Safety Plan Update and Compliance
+## 4152 Safety Plan Updates
 
 [The Contractor must notify the City when conditions affecting the Safety Plan change and update the Safety Plan within fourteen (14) Days to reflect any changes. At a minimum, the Safety Plan must be reviewed and updated every year for review and Approval by the City.]
