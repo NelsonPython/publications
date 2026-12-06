@@ -26,7 +26,7 @@
 
 [The Safety Plan must describe the Contractor’s comprehensive approach to ensuring the safety of the public, Contractor’s personnel, and City personnel during the Implementation Phase and Operations and Maintenance phase in accordance with all applicable laws and safety standards. The Contractor is always responsible for the safety of all its personnel.]
 
-## 4149 Compliance Requirements
+## 4149 Regulatory Compliance
 
 [The Safety Plan must describe how the Contractor’s personnel will comply with all applicable laws, rules, regulations, and authorities having jurisdiction, including OSHA, NECA, FHWA.]
 
