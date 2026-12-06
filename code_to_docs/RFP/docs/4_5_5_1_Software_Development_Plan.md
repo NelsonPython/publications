@@ -21,7 +21,7 @@
 
 [The Contractor will develop and submit the Plans listed below to the City for review and Approval. The City will review, and Approve all Plans submitted under the Contract.]
 
-## 4129 Contractor Must Submit Software Development Plan
+## 4129 Software Development Plan Submission and Approval
 
 [The Contractor must develop and submit a Software Development Plan to the City for review and Approval within forty-five (45) Days of the Notice to Proceed.]
 
