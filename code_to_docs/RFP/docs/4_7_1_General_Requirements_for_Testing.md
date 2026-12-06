@@ -24,7 +24,7 @@
 
 ## 4245 Testing Overview
 
-[The Contractor must conduct a series of tests, described in the Approved Master Test Plan, to clearly and convincingly demonstrate that:]
+[The Contractor must conduct a series of tests, described in the Approved [4155 Master Test Plan](Master Test Plan), to clearly and convincingly demonstrate that:]
 
 ### 4245.a System and RSE meet Conformed Scope Requirements
 
