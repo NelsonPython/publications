@@ -19,23 +19,23 @@
 
 ---
 
-## 4153 Master Test Plan Submission Requirement
+## 4153 Master Test Plan Submission and Approval
 
 [At least ninety (90) Days prior to the start of testing, the Contractor must provide a Master Test Plan to the City for review and Approval.]
 
-## 4154 Master Test Plan: Requirements Verification
+## 4154 Testing Methodology
 
 [The Master Test Plan must detail the testing methodology used by the Contractor to clearly and convincingly demonstrate that the System and RSE satisfies all Requirements in the Conformed Scope of Work and Requirements Documents (CSWRD).]
 
-## 4155 Master Test Plan Requirements and Components
+## 4155 Master Test Plan
 
 [The Master Test Plan must include, at minimum:]
 
-### 4155.a Contractor's Testing Approach and Methodology
+### 4155.a Testing Approach and Methodology
 
 [description of the Contractor’s overall approach to testing]
 
-### 4155.b Contractor Defect Management and Resolution Process
+### 4155.b Defect Management and Resolution Process
 
 [the Contractor’s process for managing defects discovered during testing, including documenting, triaging, tracking, reporting, resolving, and retesting]
 
@@ -51,11 +51,11 @@
 
 [an index with a logical division of all tests within the Master Test Plan]
 
-## 4156 Master Test Plan: Procedure and Methodology
+## 4156 Master Test Plan: Procedures
 
 [The Master Test Plan must describe the procedures and methodology for each test in the Master Test Plan including, but not limited to:]
 
-### 4156.a Test eligibility and completion criteria
+### 4156.a Test criteria
 
 [entry and exit criteria for the test, including which tests must be completed before starting the test]
 
@@ -63,19 +63,19 @@
 
 [purpose, scope, location, and duration of the test]
 
-### 4156.c Requirement-Matching Reference Designator Selection
+### 4156.c Requirement to Test Case Traceability Matrix
 
 [reference designator that matches the Requirement(s) the test addresses]
 
-### 4156.d Test Use Case Reference Designation
+### 4156.d Use Case to Test Case Traceability Matrix
 
 [reference designator that matches the use case(s) the test addresses]
 
-### 4156.e Data Set Creation and Testing Methodology
+### 4156.e Test Data
 
 [description for how data sets for the test will be created]
 
-## 4157 Contractor Testing Methodology for System Performance
+## 4157 System Performance
 
 [The Master Test Plan must also describe the Contractor’s methodology for testing the RSE and System’s adherence to the Performance Requirements (see Section 5 Performance Measurement for more details).]
 
