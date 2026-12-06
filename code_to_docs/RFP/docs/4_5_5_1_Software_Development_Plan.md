@@ -25,9 +25,9 @@
 
 [The Contractor must develop and submit a Software Development Plan to the City for review and Approval within forty-five (45) Days of the Notice to Proceed.]
 
-## 4130 Software Development Plan Requirements and Components
+## 4130 Software Development Plan
 
-[The Software Development Plan must include the following areas, at a minimum:]
+The Software Development Plan includes the following areas:
 
 ### 4130.a Software Development Approach: Architecture and Processes
 
@@ -41,15 +41,15 @@
 
 [development and integration approach for any major functional modules]
 
-### 4130.d Contractor Software Development and Maintenance Lifecycle
+### 4130.d Software Development and Maintenance Lifecycle
 
 [description of the Contractor’s Software development and Maintenance life cycle]
 
-### 4130.e Contractor's Approach to Environment Segregation
+### 4130.e Development Environment Segregation
 
 [the Contractor’s approach to segregation of environments including any development, test, staging, and production environments]
 
-### 4130.f Contractor Deployment Process Controls Evaluation
+### 4130.f Deployment Process Controls
 
 [the Contractor’s deployment process controls]
 
@@ -61,7 +61,7 @@
 
 [Software Configuration and change management approach]
 
-### 4130.i Software Patching: Validation and Release Strategy
+### 4130.i Software Patching Validation and Release Strategy
 
 [Software Updates and patching approach including validation and release notes]
 
@@ -73,7 +73,7 @@
 
 [problem reporting and defect tracking during the Implementation Phase and Operations and Maintenance Phase]
 
-### 4130.l Development team roles and responsibilities evaluation
+### 4130.l Development team roles and responsibilities
 
 [development resources and responsibilities, including but not limited to, Software developers, System engineers, test engineers, Quality Assurance and control personnel, Configuration management administrators, Documentation specialists, and Project management staff; and]
 
