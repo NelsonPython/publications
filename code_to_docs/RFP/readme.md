@@ -17,7 +17,6 @@ A technical writer can use a Technical Documentation AI Agent to speed up delive
 
 Including human review, the resulting 49 templates (including this index) were produced in ~40 work hours.  The actual run to generate the templates took 30 minutes.  Most of the time was spent understanding the content, co-authoring custom Python scripts with Gemini, and human review of templates.  
 
-*Note:  These templates contain only publicly available data.*
 
 ## 4.5.5 Plans
 
@@ -133,5 +132,10 @@ Including human review, the resulting 49 templates (including this index) were p
 [Glossary](docs/glossary.md)
 
 [Table F Defect Categories](docs/table_f.md)
+
+---
+
+*Note:  These templates contain only publicly available data.*
+
 
 
