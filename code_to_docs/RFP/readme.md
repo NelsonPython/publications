@@ -8,7 +8,15 @@ Agency PIN: 84124MBTR648 | E-PIN: 84124P0012 | Release Date:  July 15, 2024
 
 *Request For Proposals For Operation And Maintenance Of The New York City Automated Traffic Enforcement Programs (PDF)* contains Appendix F with 35 pages of requirements for technical documentation to support regulatory compliance, software development, and ongoing maintenance.  One approach for delivering this might be to update prior program documents.  If these are not available, then a technical writer can draft templates and work with Subject Matter Experts to fill in details.  
 
-A technical writer can use a Technical Documentation AI Agent to speed up delivery and improve template accuracy.  As a Proof of Concept, my AI Agent parsed the original PDF file to get raw text from Appendix F.  Then, it removed page headers and footers and converted the text into a standardized JSON format.  For each document, AI summarized section paragraphs into a short section title then copied the original text of the requirement.  Including human review, the resulting 49 templates (including this index) were produced in ~40 work hours.  These templates contain only publicly available data and are intended for demonstration purposes.   
+A technical writer can use a Technical Documentation AI Agent to speed up delivery and improve template accuracy.  As a Proof of Concept, my AI Agent automated these steps:
+
+1. Parse the original PDF file to get raw text from Appendix F.
+2. Remove page headers and footers and convert text into a standardized JSON format.
+3. For each document, summarize section paragraphs into a short section title and copy the original text of the requirement
+
+Including human review, the resulting 49 templates (including this index) were produced in ~40 work hours.  
+
+*Note:  These templates contain only publicly available data and are intended for demonstration purposes.*
 
 ## 4.5.5 Plans
 
