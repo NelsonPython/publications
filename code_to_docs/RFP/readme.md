@@ -1,10 +1,10 @@
 <img src="docs/nyc_stoplights.jpg" width=1000 height=250>
 
-# Project Name: Operation and Maintenance of NYC Automated Traffic Enforcement Programs
+### Project Name: Operation and Maintenance of NYC Automated Traffic Enforcement Programs
 
 Agency PIN: 84124MBTR648 | E-PIN: 84124P0012 | Release Date:  July 15, 2024
 
-## Task:  Draft Templates for Documentation Deliverables in Appendix F
+### Task:  Draft Templates for Documentation Deliverables in Appendix F
 
 *Request For Proposals For Operation And Maintenance Of The New York City Automated Traffic Enforcement Programs (PDF)* contains Appendix F with 35 pages of requirements for technical documentation to support regulatory compliance, software development, and ongoing maintenance of the Automated Traffic Enforcement Program.  One approach for delivering this documentation might be to copy existing documentation from a prior program and make the necessary updates.  It may be more efficient for a technical writer to draft templates and work with Subject Matter Experts to fill in the details.  Using a Technical Documentation AI Agent can speed up delivery and improve accuracy.  As a Proof of Concept, the AI Agent parsed the original Appendix F PDF file to get raw text, then removed page headers and footers and converted the text into a standardized JSON format.  For each document, AI evaluated and summarized section paragraphs into a short section title then copied the original text of the requirement.  Including human review, the resulting 49 templates (including this index) were produced in ~40 work hours.  These templates contain only publicly available data and are intended for demonstration purposes.   
 
