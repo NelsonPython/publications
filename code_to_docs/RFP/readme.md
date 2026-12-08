@@ -13,7 +13,7 @@ A technical writer can use a Technical Documentation AI Agent to speed up delive
 1. Parse the original PDF file to get raw text from Appendix F.
 2. Remove page headers and footers and convert text into a standardized JSON format.
 3. For each document, AI reads the original requirement and generates a section title.
-4. Generate templates in markdown format and save them to a github repository
+4. Format templates and save them to a github repository
 
 Including human review, the resulting 49 templates (including this index) were produced in ~40 work hours.  
 
