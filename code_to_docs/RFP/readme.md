@@ -16,7 +16,7 @@ A technical writer can use a Technical Documentation AI Agent to speed up delive
 
 Including human review, the resulting 49 templates (including this index) were produced in ~40 work hours.  
 
-*Note:  These templates contain only publicly available data and are intended for demonstration purposes.*
+*Note:  These templates contain only publicly available data and are intended for demonstrating the AI Agent.*
 
 ## 4.5.5 Plans
 
