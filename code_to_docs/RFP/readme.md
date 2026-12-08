@@ -1,7 +1,5 @@
 <img src="docs/nyc_stoplights.jpg" width=1000 height=250>
 
-## Project Name: 
-
 ## Operation and Maintenance of NYC Automated Traffic Enforcement Programs
 
 Agency PIN: 84124MBTR648 | E-PIN: 84124P0012 | Release Date:  July 15, 2024
