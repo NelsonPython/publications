@@ -135,7 +135,7 @@ Including human review, the resulting 49 templates (including this index) were p
 
 ---
 
-*Note:  These templates only contain publicly available data and published for the purposes of demonstrating the Technical Documentation AI Agent capabilities.*
+*Note:  These templates only contain publicly available data and were published for the purposes of demonstrating the Technical Documentation AI Agent capabilities.*
 
 
 
