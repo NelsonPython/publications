@@ -8,34 +8,55 @@ by Stacy D. Nelson (nickname: Cy "the Hat Guy" Nelson)
 
 ### Code The Docs
 
-* Auto-generated [Cybersecurity Maturity Model Certification (CMMC 2.0)](code_to_docs/CMMC/readme.md) compliance templates
-
 * [AI Prompt Engineering for Code to Docs](code_to_docs/agentic_docs/readme.md)
+
+* Auto-generated [Cybersecurity Maturity Model Certification (CMMC 2.0)](code_to_docs/CMMC/readme.md) compliance templates
 
 * [Jupyter Notebooks](code_to_docs/ipynb/readme.md) with interactive documentation.  More at [NelsonData Kaggle Notebooks](https://www.kaggle.com/nelsondata)
 
-* [Maintaining Web Links:  Can AI uncover broken links in your website?](https://github.com/NelsonPython/ai_prompts/blob/main/articles/part_1_can_ai_uncover_broken_links.md)
+* [Maintaining Web Links Part 1:  Can AI Uncover Broken Links in your Website?](https://github.com/NelsonPython/ai_prompts/blob/main/articles/part_1_can_ai_uncover_broken_links.md)
 
-* [Maintaining Web Links: Can AI Resolve 403 and 405 Errors?](https://github.com/NelsonPython/ai_prompts/blob/main/articles/part_2_ai_advice_for_handling_http_403_405.md)
+* [Maintaining Web Links Part 2: Can AI Resolve 403 and 405 Errors?](https://github.com/NelsonPython/ai_prompts/blob/main/articles/part_2_ai_advice_for_handling_http_403_405.md)
 
 # Publications
 
-## AI for Project Management
+## Project Management
+
+### AI for Project Management
 
 * [2023 PMI PDU course: Can AI be a Member of Your Team?](courses/pmi_course_AI_team_member/readme.md)
 
 * [2021 PMI PDU course: Learning to Learn: How Techniques for Human and Machine-Learning Can Accelerate Project Team Growth](courses/pmi_course_learning_to_learn/readme.md)
 
-## Project Management Guidance
-
-* [It’s Chinese to Me, the PMP® (Project Management Institute 2016)](https://www.projectmanagement.com/articles/356283/it-s-chinese-to-me--the-pmp-sup----sup-#_)
-
-* [Applying PMI Project Management Framework to Software Validation of LC/MS Systems (PMI Pharmaceutical Community of Practice Case Study 2011)](published/applying_pmi_project_management_framework_to_software_validation_of_lc_ms_systems.pdf)
+### Project Management Guidance
 
 * Applying PMI Project Management Framework to Software Validation for GLP Laboratories (PMI Pharmaceutical Community of Practice Case Study)
 
+* [Applying PMI Project Management Framework to Software Validation of LC/MS Systems (PMI Pharmaceutical Community of Practice Case Study 2011)](published/applying_pmi_project_management_framework_to_software_validation_of_lc_ms_systems.pdf)
 
-## Software Training Courses
+* [It’s Chinese to Me, the PMP® (Project Management Institute 2016)](https://www.projectmanagement.com/articles/356283/it-s-chinese-to-me--the-pmp-sup----sup-#_)
+
+---
+
+## Software Developers Training Courses
+
+### API Documentation
+
+* [IOTA JSON-RPC Reference Version 1.0](https://docs.iota.org/iota-api-ref)
+
+### Blockchain Training Materials
+
+* [Connecting an IoT Device to I3 and IOTA.](https://blog.iota.org/connecting-an-iot-device-to-i3-and-iota-ddb724f2a662/)
+
+* [Introduction to IoT, I3, and IOTA.](https://blog.iota.org/intro-to-iot-i3-iota-633c1a2f0125/)
+
+* [USC Trojan Blockchain Society 2019 Speaker Event featuring the IOTA Coffee Supply Chain with the IOTA Data Marketplace](https://github.com/NelsonPython/USCTrojanBlockchainSocietyApr2019Meetup)
+
+### Capture The Flag (CTF) Challenges
+
+* Challenges for forensic analysis of Modbus network traffic (2025)
+
+### Online Courses
 
 * [IOTA Documentation – Version 1.0](https://docs.iota.org)
 
@@ -54,22 +75,6 @@ by Stacy D. Nelson (nickname: Cy "the Hat Guy" Nelson)
 * Setting up a Development Environment with Virtual Machines (Amazon in-house 2023)
 
 * Train the Trainer: Developing Text and Video Training for Hybrid Workplaces (Amazon in-house 2023)
-
-### API documentation
-
-* [IOTA JSON-RPC Reference Version 1.0](https://docs.iota.org/iota-api-ref)
-
-### Blockchain training materials
-
-* [Connecting an IoT Device to I3 and IOTA.](https://blog.iota.org/connecting-an-iot-device-to-i3-and-iota-ddb724f2a662/)
-
-* [Introduction to IoT, I3, and IOTA.](https://blog.iota.org/intro-to-iot-i3-iota-633c1a2f0125/)
-
-* [USC Trojan Blockchain Society 2019 Speaker Event featuring the IOTA Coffee Supply Chain with the IOTA Data Marketplace](https://github.com/NelsonPython/USCTrojanBlockchainSocietyApr2019Meetup)
-
-### Capture The Flag (CTF) challenges
-
-* Challenges for forensic analysis of Modbus network traffic (2025)
 
 ---
 
