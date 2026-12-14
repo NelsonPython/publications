@@ -24,6 +24,14 @@ by Stacy D. Nelson (nickname: Cy "the Hat Guy" Nelson)
 
 *Throughout my career, from NASA to PromptMelodic, I have focused on translating high-consequence technical systems into high-impact documentation. My technical reports have directly secured industry awards and competitive funding.  My regulatory packages have passed every compliance audit without exception.*
 
+
+## Project Management Continuing Education Courses
+
+* [2023 PMI PDU course: Can AI be a Member of Your Team?](courses/pmi_course_AI_team_member/readme.md)
+
+* [2021 PMI PDU course: Learning to Learn: How Techniques for Human and Machine-Learning Can Accelerate Project Team Growth](courses/pmi_course_learning_to_learn/readme.md)
+
+
 ## Software Training Courses
 
 *My methodology relies upon deep technical immersion:  I don't just interview developers, I collaborate with subject matter experts to stand up sandboxes and independently try-out software to understand the learner's perspective while gathering screen captures or making videos of key points.  This exhaustive research and hands-on validation allows me to strip away ambiguity and deliver succinct, accurate, and meaningful how-to guides and training videos.*
@@ -61,12 +69,6 @@ by Stacy D. Nelson (nickname: Cy "the Hat Guy" Nelson)
 ### Capture The Flag (CTF) challenges
 
 * Challenges for forensic analysis of Modbus network traffic (2025)
-
-### Continuing education courses
-
-* [2023 PMI PDU course: Can AI be a Member of Your Team?](courses/pmi_course_AI_team_member/readme.md)
-
-* [2021 PMI PDU course: Learning to Learn: How Techniques for Human and Machine-Learning Can Accelerate Project Team Growth](courses/pmi_course_learning_to_learn/readme.md)
 
 ---
 
