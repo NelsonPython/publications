@@ -1,6 +1,6 @@
 ### I'm your instructor, Cy Nelson, a PMP® certified project manager
 
-2017: As Director of Programs, I started the Project Management Institute Chapter Inland Empire - Coachella Valley (PMICIE-CV) chapter 
+2017: As Director of Programs, I started the Project Management Institute Chapter Inland Empire - Coachella Valley (PMICIE-CV)
 
 2008-2016: As a PMP, I led software QA projects in 30 countries
 
