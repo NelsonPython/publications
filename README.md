@@ -25,7 +25,7 @@ by Stacy D. Nelson (nickname: Cy "the Hat Guy" Nelson)
 *Throughout my career, from NASA to PromptMelodic, I have focused on translating high-consequence technical systems into high-impact documentation. My technical reports have directly secured industry awards and competitive funding.  My regulatory packages have passed every compliance audit without exception.*
 
 
-## Project Management Continuing Education Courses
+## AI for Project Management
 
 * [2023 PMI PDU course: Can AI be a Member of Your Team?](courses/pmi_course_AI_team_member/readme.md)
 
