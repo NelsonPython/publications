@@ -2,8 +2,6 @@
 
 by Stacy D. Nelson (nickname: Cy "the Hat Guy" Nelson)
 
-*I approach technical writing through a modern lens, focusing on Human-AI co-authoring.  By combining my background in software validation and linguistics with practical AI prompt engineering, I don't just write faster.  I work with optimized prompting workflows that unlock a much deeper, more comprehensive research base. This allows me to accelerate documentation timelines while elevating the overall precision and quality of the final output.*
-
 ### BLOG
 
 * [The AI Prompt Investigator](https://github.com/NelsonPython/ai_prompts) 
@@ -22,19 +20,22 @@ by Stacy D. Nelson (nickname: Cy "the Hat Guy" Nelson)
 
 # Publications
 
-*Throughout my career, from NASA to PromptMelodic, I have focused on translating high-consequence technical systems into high-impact documentation. My technical reports have directly secured industry awards and competitive funding.  My regulatory packages have passed every compliance audit without exception.*
-
-
 ## AI for Project Management
 
 * [2023 PMI PDU course: Can AI be a Member of Your Team?](courses/pmi_course_AI_team_member/readme.md)
 
 * [2021 PMI PDU course: Learning to Learn: How Techniques for Human and Machine-Learning Can Accelerate Project Team Growth](courses/pmi_course_learning_to_learn/readme.md)
 
+## Project Management Guidance
+
+* [It’s Chinese to Me, the PMP® (Project Management Institute 2016)](https://www.projectmanagement.com/articles/356283/it-s-chinese-to-me--the-pmp-sup----sup-#_)
+
+* [Applying PMI Project Management Framework to Software Validation of LC/MS Systems (PMI Pharmaceutical Community of Practice Case Study 2011)](published/applying_pmi_project_management_framework_to_software_validation_of_lc_ms_systems.pdf)
+
+* Applying PMI Project Management Framework to Software Validation for GLP Laboratories (PMI Pharmaceutical Community of Practice Case Study)
+
 
 ## Software Training Courses
-
-*My methodology relies upon deep technical immersion:  I don't just interview developers, I collaborate with subject matter experts to stand up sandboxes and independently try-out software to understand the learner's perspective while gathering screen captures or making videos of key points.  This exhaustive research and hands-on validation allows me to strip away ambiguity and deliver succinct, accurate, and meaningful how-to guides and training videos.*
 
 * [IOTA Documentation – Version 1.0](https://docs.iota.org)
 
@@ -148,15 +149,6 @@ by Stacy D. Nelson (nickname: Cy "the Hat Guy" Nelson)
 * [The OT Zero Trust Handbook (TXOne Networks 202205)](published/The-OT-Zero-Trust-Handbook-TXOne-Networks-202205.pdf)
 
 * [To Secure Oil and Gas Critical Infrastructure, Nordics Shall Strengthen Defenses in Cyberspace (TXOne Networks Blog 2022)](published/ToSecureOil_GasCriticalInfrastructure_NordicsShallStrengthenDefensesinCyberspace.pdf)
-
-
-## Project Management Guidance
-
-* [It’s Chinese to Me, the PMP® (Project Management Institute 2016)](https://www.projectmanagement.com/articles/356283/it-s-chinese-to-me--the-pmp-sup----sup-#_)
-
-* [Applying PMI Project Management Framework to Software Validation of LC/MS Systems (PMI Pharmaceutical Community of Practice Case Study 2011)](published/applying_pmi_project_management_framework_to_software_validation_of_lc_ms_systems.pdf)
-
-* Applying PMI Project Management Framework to Software Validation for GLP Laboratories (PMI Pharmaceutical Community of Practice Case Study)
 
 ---
 
