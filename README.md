@@ -36,8 +36,6 @@ by Stacy D. Nelson (nickname: Cy "the Hat Guy" Nelson)
 
 * [It’s Chinese to Me, the PMP® (Project Management Institute 2016)](https://www.projectmanagement.com/articles/356283/it-s-chinese-to-me--the-pmp-sup----sup-#_)
 
----
-
 ## Software Developers Training Courses
 
 ### API Documentation
@@ -76,13 +74,9 @@ by Stacy D. Nelson (nickname: Cy "the Hat Guy" Nelson)
 
 * Train the Trainer: Developing Text and Video Training for Hybrid Workplaces (Amazon in-house 2023)
 
----
-
-
 ## System Guides for Intel® 
 
 * *Intel® System Health Inspector User Guide*. Intel® Customer Guide (2022)
-
 
 ## Intel® Processor Tuning Guides
 
@@ -109,8 +103,6 @@ by Stacy D. Nelson (nickname: Cy "the Hat Guy" Nelson)
 * [La Guía para optimizar el LAMMPS en la Plataforma de Procesadores Escalables Intel® Xeon® de 3a Generación](espanol/la_guia_para_optimizar_LAMMPS.pdf)
 
 * [La Guía para optimizar el WordPress* en la Plataforma de Procesadores Escalables Intel® Xeon® de 3 a Generación](espanol/la_guia_para_optimizar_WordPress.pdf)
-
----
 
 ## Regulatory Compliance Guides
 
@@ -144,7 +136,6 @@ by Stacy D. Nelson (nickname: Cy "the Hat Guy" Nelson)
 
 * [Managing Security for the Analyst® Software on Stand Alone Windows 7 Workstations](published/managing_security_for_the_analyst_software_on_stand_alone_windows_7_workstations.pdf)
 
-
 ### GLP Software Validation Documentation
 
 * SCIEX Analyst® Software Risk Assessment
@@ -169,7 +160,6 @@ by Stacy D. Nelson (nickname: Cy "the Hat Guy" Nelson)
 
 * Cybersecurity Policy and Procedure Recommendations for the GLP Laboratory
 
-
 ### Standard Operating Procedures
 
 * Standard Operating Procedures for Analyst® Software
@@ -177,7 +167,6 @@ by Stacy D. Nelson (nickname: Cy "the Hat Guy" Nelson)
 * Standard Operating Procedures for GLP Lab Cybersecurity
 
 * ISMS Mobile SOP for Mobile Device Security Template
-
 
 ### ISO/IEC 27001 Information Security Management System (ISMS) for Mobile Devices
 
@@ -198,8 +187,6 @@ by Stacy D. Nelson (nickname: Cy "the Hat Guy" Nelson)
 * ISMS Mobile Password Policy Template
 
 * Overview ISMS for Mobile Devices – presentation
-
----
 
 ## NASA Technical Reports – Software Quality
 
@@ -262,8 +249,6 @@ by Stacy D. Nelson (nickname: Cy "the Hat Guy" Nelson)
 * [NASA/TR 2004-212805 Survey of Software Assurance Techniques for Highly Reliable Systems. NASA Ames Research Center.](https://ntrs.nasa.gov/search?title=Survey%20of%20Software%20Assurance%20Techniques%20for%20Highly%20Reliable%20Systems&author=Nelson,%20Stacy&page=%7B%22from%22:0,%22size%22:25%7D)
 
 * [What Makes Code Review Trustworthy? Nelson and Schumann, Hawaii International Conference On System Sciences, HICSS 04.](https://ui.adsabs.harvard.edu/abs/2004hics.conf..594N/abstract)
-
----
 
 ## Cybersecurity
 
@@ -388,3 +373,4 @@ by Stacy D. Nelson (nickname: Cy "the Hat Guy" Nelson)
 * What are Cyber Threats and Vulnerabilities? (TXOne Networks 2024)
 
 * Zero Trust Philosophy Demystified (NIST SP 800-207 explained) (TXOne Networks 2024)
+
