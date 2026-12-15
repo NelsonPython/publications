@@ -1,6 +1,6 @@
 ## Autogenerating Regulatory Compliance Templates
 
-As a technical writer, I was tasked with writing compliance documentation for each requirement in the [CMMC Assessment Guide Level 2](https://dodcio.defense.gov/Portals/0/Documents/CMMC/AssessmentGuideL2v2.pdf).  The guide was published in PDF format with detailed security requirements, for example, here's a partial list of Access Controls.
+As a technical writer, I was tasked with writing compliance documentation for each requirement in the [CMMC Assessment Guide Level 2](https://dodcio.defense.gov/Portals/0/Documents/CMMC/AssessmentGuideL2v2.pdf).  The guide was published in PDF format with detailed security requirements.  For example, here's a partial list of Access Controls from the Table of Contents.
 
 <img src="access_control.jpg" width="600" alt="CMMC Access Controls">
 
