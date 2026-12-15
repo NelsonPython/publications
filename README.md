@@ -14,10 +14,6 @@ by Stacy D. Nelson (nickname: Cy "the Hat Guy" Nelson)
 
 * [Jupyter Notebooks](code_to_docs/ipynb/readme.md) with interactive documentation.  More at [NelsonData Kaggle Notebooks](https://www.kaggle.com/nelsondata)
 
-* [Maintaining Web Links Part 1:  Can AI Uncover Broken Links in your Website?](https://github.com/NelsonPython/ai_prompts/blob/main/articles/part_1_can_ai_uncover_broken_links.md)
-
-* [Maintaining Web Links Part 2: Can AI Resolve 403 and 405 Errors?](https://github.com/NelsonPython/ai_prompts/blob/main/articles/part_2_ai_advice_for_handling_http_403_405.md)
-
 ## Project Management
 
 ### AI for Project Management
