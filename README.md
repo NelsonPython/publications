@@ -12,7 +12,7 @@ by Stacy D. Nelson (nickname: Cy "the Hat Guy" Nelson)
 
 * [Auto-generating Regulatory Compliance Templates](code_to_docs/CMMC/readme.md)
 
-* [Jupyter Notebooks](code_to_docs/ipynb/readme.md) with interactive documentation.  More at [NelsonData Kaggle Notebooks](https://www.kaggle.com/nelsondata)
+* [Jupyter Notebooks](code_to_docs/ipynb/readme.md) for data science.  More at [NelsonData Kaggle Notebooks](https://www.kaggle.com/nelsondata)
 
 ## Project Management
 
