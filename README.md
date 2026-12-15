@@ -8,7 +8,7 @@ by Stacy D. Nelson (nickname: Cy "the Hat Guy" Nelson)
 
 ### Code The Docs
 
-* [Agentic AI Code to Docs](code_to_docs/agentic_docs/readme.md)
+* [Code to Docs AI Agent](code_to_docs/agentic_docs/readme.md)
 
 * Auto-generated [regulatory compliance](code_to_docs/CMMC/readme.md) templates
 
