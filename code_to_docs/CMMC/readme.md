@@ -10,11 +10,9 @@ When I read it, I realized that each security requirement had a section header w
 
 This format made it possible for me to write a python script to parse the content from the guide and generate templates in HTML format. Not only did this save hours of re-typing, it ensured accuracy and completeness.
 
-About the same time, I was working on another project called "Gearing up for Compliance".  Graphics of wheels and gears inspired this easy-to-read user interface that provides quick access to each template.
-
 <img src="cmmc_circle.png" width="600" alt="CMMC User Interface">
 
-Users click on a piece of the CMMC pie to drill down to a list of templates, then, click on a link to select a template.
+About the same time, I was working on another project called "Gearing up for Compliance".  Graphics of wheels and gears inspired this easy-to-read user interface that provides quick access to each template.  Users click on a piece of the CMMC pie to drill down to a list of templates, then, click on a link to select a template.
 
 <img src="access_control.png" width="600" alt="CMMC Access Controls">
 
