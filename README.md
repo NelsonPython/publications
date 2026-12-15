@@ -42,7 +42,7 @@ by Stacy D. Nelson (nickname: Cy "the Hat Guy" Nelson)
 
 * [Introduction to IoT, I3, and IOTA.](https://blog.iota.org/intro-to-iot-i3-iota-633c1a2f0125/)
 
-* [USC Trojan Blockchain Society 2019 Speaker Event featuring the IOTA Data Marketplace](https://github.com/NelsonPython/USCTrojanBlockchainSocietyApr2019Meetup)
+* [USC Trojan Blockchain Society Speaker Event - IOTA Data Marketplace](https://github.com/NelsonPython/USCTrojanBlockchainSocietyApr2019Meetup)
 
 ### Capture The Flag (CTF) Challenges
 
