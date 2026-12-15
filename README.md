@@ -308,7 +308,7 @@ by Stacy D. Nelson (nickname: Cy "the Hat Guy" Nelson)
 
 * TXOne Networks/Trend Micro Portable Security™ 3
 
-### [Sales Support Research](https://www.txone.com)
+### [Research Supporting Sales](https://www.txone.com)
 
 * Better than Hindsight – OT Foresight (TXOne Networks 2024)
 
