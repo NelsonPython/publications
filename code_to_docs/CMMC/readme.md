@@ -8,6 +8,8 @@ When I read it, I realized that each security requirement had a section header w
 
 <img src="access_control_sec_req.jpg" width="600" alt="Sample of CMMC Access Controls security requirements">
 
+**Partial Security Requirement for Access Controls**
+
 This made it possible for me to write a python script to parse the content from the guide and generate templates in HTML format. Not only did this save hours of re-typing, it ensured accuracy and completeness.
 
 About the same time, I was working on another project called "Gearing up for Compliance".  Graphics of wheels and gears inspired this easy-to-read user interface that provides quick access to each template.
