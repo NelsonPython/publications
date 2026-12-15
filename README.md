@@ -10,7 +10,7 @@ by Stacy D. Nelson (nickname: Cy "the Hat Guy" Nelson)
 
 * [Code to Docs AI Agent](code_to_docs/agentic_docs/readme.md)
 
-* Auto-generating [regulatory compliance](code_to_docs/CMMC/readme.md) templates
+* [Auto-generating Regulatory Compliance Templates](code_to_docs/CMMC/readme.md)
 
 * [Jupyter Notebooks](code_to_docs/ipynb/readme.md) with interactive documentation.  More at [NelsonData Kaggle Notebooks](https://www.kaggle.com/nelsondata)
 
