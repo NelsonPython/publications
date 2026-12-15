@@ -4,11 +4,9 @@ As a technical writer, I was tasked with writing compliance documentation for ea
 
 <img src="access_control.jpg" width="600" alt="CMMC Access Controls">
 
-When I read it, I realized that each security requirement had a section header with requirement number, name, and a statement defining the requirement.  Each security requirement also had assessment objectives, potential assessment methods and objects, a discussion from NIST SP 800-171 plus further discussion topics that included examples.  Finally, each section ended with a list of references.  
+When I read it, I realized that each security requirement had a section header with requirement number, name, and a statement defining the requirement.  Each security requirement also had assessment objectives, potential assessment methods and objects, a discussion from NIST SP 800-171 plus further discussion topics that included examples.  Finally, each section ended with a list of references.  Here is a partial list of the security requirements.  
 
 <img src="access_control_sec_req.jpg" width="600" alt="Sample of CMMC Access Controls security requirements">
-
-**Partial Security Requirement for Access Controls**
 
 This made it possible for me to write a python script to parse the content from the guide and generate templates in HTML format. Not only did this save hours of re-typing, it ensured accuracy and completeness.
 
