@@ -4,7 +4,7 @@ As a technical writer, I was tasked with writing compliance documentation for ea
 
 <img src="access_control.jpg" width="600" alt="CMMC Access Controls">
 
-When I read it, I realized that each security requirement had a section header with requirement number, name, and a statement defining the requirement.  Each security requirement also had assessment objectives, potential assessment methods and objects, a discussion from NIST SP 800-171 plus further discussion topics that included examples.  Finally, each section ended with a list of references.  Here is a partial list of the security requirements.  
+When I read it, I realized that each security requirement had a section header with requirement number, name, and a statement defining the requirement.  Each security requirement also had assessment objectives, potential assessment methods and objects, a discussion from NIST SP 800-171 plus further discussion topics that included examples.  Finally, each section ended with a list of references.  Here is a snap shot of the key security requirements for Access Controls.  
 
 <img src="access_control_sec_req.jpg" width="600" alt="Sample of CMMC Access Controls security requirements">
 
