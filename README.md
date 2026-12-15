@@ -8,9 +8,9 @@ by Stacy D. Nelson (nickname: Cy "the Hat Guy" Nelson)
 
 ### Code The Docs
 
-* [AI Prompt Engineering for Code to Docs](code_to_docs/agentic_docs/readme.md)
+* [Agentic AI Code to Docs](code_to_docs/agentic_docs/readme.md)
 
-* Auto-generated [Cybersecurity Maturity Model Certification (CMMC 2.0)](code_to_docs/CMMC/readme.md) compliance templates
+* Auto-generated [regulatory compliance](code_to_docs/CMMC/readme.md) templates
 
 * [Jupyter Notebooks](code_to_docs/ipynb/readme.md) with interactive documentation.  More at [NelsonData Kaggle Notebooks](https://www.kaggle.com/nelsondata)
 
