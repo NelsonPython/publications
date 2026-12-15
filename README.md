@@ -308,7 +308,7 @@ by Stacy D. Nelson (nickname: Cy "the Hat Guy" Nelson)
 
 * TXOne Networks/Trend Micro Portable Security™ 3
 
-### [Market Research and Sales Support Documentation](https://www.txone.com)
+### [Sales Support Research](https://www.txone.com)
 
 * Better than Hindsight – OT Foresight (TXOne Networks 2024)
 
@@ -325,6 +325,8 @@ by Stacy D. Nelson (nickname: Cy "the Hat Guy" Nelson)
 * Cyber Threats to Smart Cities
 
 * Growing Cyber Threats from Farm to Plate (TXOne Networks 2024)
+
+* TXOne Networks Market Research
 
 * ML CTI 101 (Machine Learning – Cyber Threat Intelligence) (TXOne Networks 2024)
 
