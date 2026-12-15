@@ -18,8 +18,6 @@ by Stacy D. Nelson (nickname: Cy "the Hat Guy" Nelson)
 
 * [Maintaining Web Links Part 2: Can AI Resolve 403 and 405 Errors?](https://github.com/NelsonPython/ai_prompts/blob/main/articles/part_2_ai_advice_for_handling_http_403_405.md)
 
-# Publications
-
 ## Project Management
 
 ### AI for Project Management
