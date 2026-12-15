@@ -4,7 +4,7 @@ As a technical writer, I was tasked with writing compliance documentation for ea
 
 <img src="access_control.jpg" width="600" alt="CMMC Access Controls">
 
-When I read it, I realized that each security requirement had a section header with requirement number, name, and a statement defining the requirement.  Below that there were assessment objectives, potential assessment methods and objects, a discussion from NIST SP 800-171, and further discussion topics that included examples.  Finally, each section ended with a list of references.  This made it possible for me to write a python script to parse the content from the guide and generate templates in HTML format. Not only did this save hours of re-typing, it ensured accuracy and completeness.
+When I read it, I realized that each security requirement had a section header with requirement number, name, and a statement defining the requirement.  Each security requirement also had assessment objectives, potential assessment methods and objects, a discussion from NIST SP 800-171, and further discussion topics that included examples.  Finally, each section ended with a list of references.  This made it possible for me to write a python script to parse the content from the guide and generate templates in HTML format. Not only did this save hours of re-typing, it ensured accuracy and completeness.
 
 About the same time, I was working on another project called "Gearing up for Compliance".  Graphics of wheels and gears inspired this easy-to-read user interface that provides quick access to each template.
 
