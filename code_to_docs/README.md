@@ -4,6 +4,8 @@ Developing templates for regulatory compliance projects takes time.  Traditional
 
 ## Traditional Programming Tools
 
-As a technical writer, I was tasked with writing compliance documentation for each requirement in the CMMC Assessment Guide Level 2 (CMMC 2.0).  The guide was published in PDF format.  When I read it, I realized that the content had been standardized.  Each section was organized first by domain and then by individual security requirements. Furthermore, the description of each requirement contained the same elements. This made it possible for me to write a python script to parse the content from the guide and generate templates in HTML format. Not only did this save hours of re-typing, it ensured accuracy and completeness.  
+As a technical writer, I was tasked with writing compliance documentation for each requirement in the CMMC Assessment Guide Level 2 (CMMC 2.0).  Because the guide had a well-organized and consistent structure, I was able to parse the content and output templates in HTML format.  
 
 ## AI Enhanced Tools
+
+Because the CMMC 2.0 templates were successful, I extended this approach when writing templates for the RFP.
