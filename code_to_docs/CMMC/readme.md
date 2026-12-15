@@ -12,7 +12,7 @@ This format made it possible for me to write a python script to parse the conten
 
 <img src="cmmc_circle.png" width="600" alt="CMMC User Interface">
 
-About the same time, I was working on another project called "Gearing up for Compliance".  Graphics of wheels and gears inspired this easy-to-read user interface that provides quick access to each template.  Users click on a piece of the CMMC pie to drill down to a list of templates, then, click on a link to select a template.
+About the same time, I was working on another project called "Gearing up for Compliance".  Graphics of wheels and gears inspired this easy-to-read user interface that provides quick access to each template.  Users click on a piece of the "CMMC pie" to drill down to a list of templates, then, click on a link to select a template.
 
 <img src="access_control.png" width="600" alt="CMMC Access Controls">
 
