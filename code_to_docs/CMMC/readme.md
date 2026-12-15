@@ -1,4 +1,4 @@
-## Cybersecurity Maturity Model Certification (CMMC) Compliance Templates
+## Autogenerating Regulatory Compliance Templates
 
 As a technical writer, I was tasked with writing compliance documentation for each requirement in the [CMMC Assessment Guide Level 2](https://dodcio.defense.gov/Portals/0/Documents/CMMC/AssessmentGuideL2v2.pdf).  
 
