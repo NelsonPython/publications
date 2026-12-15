@@ -1,6 +1,6 @@
 <img src="images/agent_code_docs.jpg" width=1000 height=250>
 
-## Agentic AI Code-to-Docs
+## Code-to-Docs AI Agent
 
 Explaining how code works has been a challenge for years.  Using AI to write user guides is the latest trend.  Powerful AI tools such as Gemini can easily explain algorithms, but you must expose your code.  Leaking safety critical programs or proprietary code may not be prudent.  
 
