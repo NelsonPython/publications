@@ -134,7 +134,7 @@ by Stacy D. Nelson (nickname: Cy "the Hat Guy" Nelson)
 
 * [Managing Security for the Analyst® Software on Stand Alone Windows 7 Workstations](published/managing_security_for_the_analyst_software_on_stand_alone_windows_7_workstations.pdf)
 
-### GLP Software Validation Documentation
+### GLP Software Validation Toolkit
 
 * SCIEX Analyst® Software Risk Assessment
 
@@ -158,7 +158,7 @@ by Stacy D. Nelson (nickname: Cy "the Hat Guy" Nelson)
 
 * Cybersecurity Policy and Procedure Recommendations for the GLP Laboratory
 
-### Standard Operating Procedures
+### Standard Operating Procedures (SOP)
 
 * Standard Operating Procedures for Analyst® Software
 
@@ -166,7 +166,7 @@ by Stacy D. Nelson (nickname: Cy "the Hat Guy" Nelson)
 
 * ISMS Mobile SOP for Mobile Device Security Template
 
-### ISO/IEC 27001 Information Security Management System (ISMS) for Mobile Devices
+### ISO/IEC 27001 Templates
 
 * Information Security Management System (ISMS) Mobile Policy
 
@@ -186,7 +186,7 @@ by Stacy D. Nelson (nickname: Cy "the Hat Guy" Nelson)
 
 * Overview ISMS for Mobile Devices – presentation
 
-## NASA Technical Reports – Software Quality
+## NASA Technical Reports – Software Safety
 
 ### Technical Advisory
 
@@ -238,7 +238,7 @@ by Stacy D. Nelson (nickname: Cy "the Hat Guy" Nelson)
 
 * [Contingency Software in Autonomous Systems](https://ntrs.nasa.gov/search?title=Contingency%20software%20in%20autonomous%20systems&author=Nelson,%20Stacy&page=%7B%22from%22:0,%22size%22:25%7D)
 
-### Technical Reports about Software Quality (NASA)
+### Technical Reports about Software Trustworthiness (NASA)
                                                                      
 * [From Research to Industry: The Role of Software Engineering Standards. Tutorial presented at the 17th IEEE International Conference in Automated Software Engineering Conference in Edinburgh, Scotland.](https://www.se.cs.uni-saarland.de/conferences/ASE/ase2002/tutorials.html)
 
@@ -250,7 +250,7 @@ by Stacy D. Nelson (nickname: Cy "the Hat Guy" Nelson)
 
 ## Cybersecurity
 
-### Cybersecurity Guides
+### Cybersecurity Defenders (Blue Team) Guides
 
 * [3 OT Zero Trust Defenses for SMB Manufacturing (TXOne Networks White Paper Design 4p 180722)](https://media.txone.com/prod/uploads/2022/08/3-OT-Zero-Trust-Defenses-for-SMB-Manufacturing-TXOne-WP-2208.pdf)
 
@@ -308,7 +308,7 @@ by Stacy D. Nelson (nickname: Cy "the Hat Guy" Nelson)
 
 * TXOne Networks/Trend Micro Portable Security™ 3
 
-### [Research Supporting Sales](https://www.txone.com)
+### [Research](https://www.txone.com)
 
 * Better than Hindsight – OT Foresight (TXOne Networks 2024)
 
