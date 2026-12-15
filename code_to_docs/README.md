@@ -8,4 +8,5 @@ As a technical writer, I was tasked with writing compliance documentation for ea
 
 ## AI Enhanced Tools
 
-Because the CMMC 2.0 templates were successful, I extended this approach when writing templates for the RFP.
+Because the CMMC 2.0 templates were successful, when tasked with drafting templates for documentation deliverables in Appendix F of the Request For Proposals For Operation And Maintenance Of The New York City Automated Traffic Enforcement Programs, I enhanced the Python code with an AI prompt.  Appendix F contained tables, but no section headers.  AI summarized the text and added headers.  [Sample RFP Templates](RFP/readme.md)  
+
