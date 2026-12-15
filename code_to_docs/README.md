@@ -1,4 +1,4 @@
-# Auto-generating Templates
+# Auto-generating Regulatory Compliance Templates
 
 Developing templates for regulatory compliance projects takes time.  Traditional programming tools and AI can speed up template generation while improving accuracy and completeness.
 
