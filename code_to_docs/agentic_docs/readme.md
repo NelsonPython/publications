@@ -2,11 +2,11 @@
 
 ## Code-to-Docs AI Agent
 
-Explaining how code works has been a challenge from the first computer program.  Using AI to write user guides is the latest trend.  When using AI, it is important to fully understand how to safeguard critical programs or proprietary code.  You may not want to copy your code into a public web browser and ask generative AI to write the docs.  
+One may argue that software user guides are obsolete now that AI is guiding developers with real-time feedback.  While this is true, in a regulated environment where code can impact human safety, a software user guide may still be needed for audit and certification.  Even in non-regulated environments, software user guides may still be valuable for conveying best practices.  
 
-The Ollama model `qwen2.5-coder:1.5b` runs locally.  It can code and it can also write software user guides.  One may argue that software user guides are obsolete now that AI is guiding developers with real-time feedback.  While this is true, in a regulated environment where code can impact human safety, a software user guide may still be needed for audit and certification.  Even in non-regulated environments, software user guides may still be valuable for conveying best practices.  
+Explaining code has been a challenge since 1843 when [Ada Lovelace](https://en.wikipedia.org/wiki/Ada_Lovelace) wrote an algorithm for calculating Bernoulli numbers.  Using AI to write user guides is the latest trend.  When using AI, it is important to fully understand how to safeguard critical programs or proprietary code.  You may not want to copy your code into a public web browser and ask generative AI to write the docs.  
 
-This prompt is part of a code-to-docs pipeline for the **[Agentic Job Search](overview_job_search_agentic.md)** application.  The pipeline is very simple.  When a developer completes a Python script, AI reads the script and writes a user guide.  Both the new script and the user guide are stored in a local GitHub repo and pushed at the same time so reviewers of the pull request can check them.
+The Ollama model `qwen2.5-coder:1.5b` runs locally.  It can code and it can also write software user guides.  The following prompt is part of a code-to-docs pipeline for the **[Agentic Job Search](overview_job_search_agentic.md)** application.  The pipeline is very simple.  When a developer completes a Python script, AI reads the script and writes a user guide.  Both the new script and the user guide are stored in a local GitHub repo and pushed at the same time so reviewers of the pull request can check them.
 
 Here is the prompt given to `qwen2.5-coder:1.5b`  
 
