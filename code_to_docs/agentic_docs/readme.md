@@ -1,6 +1,6 @@
 <img src="images/agent_code_docs.jpg" width=1000 height=250>
 
-## Code-to-Docs AI Agent
+# Code-to-Docs AI Agent
 
 One may argue that software user guides are obsolete now that AI is guiding developers with real-time feedback.  While this is true, in a regulated environment where code can impact human safety, a software user guide may still be needed for audit and certification.  Even in non-regulated environments, software user guides may still be valuable for conveying best practices.  
 
